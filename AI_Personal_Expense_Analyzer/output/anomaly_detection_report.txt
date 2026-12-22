@@ -1,0 +1,111 @@
+====================================================================================
+AI PERSONAL EXPENSE & SPENDING PATTERN ANALYZER
+ISOLATION FOREST ANOMALY DETECTION REPORT - STEP 3
+====================================================================================
+
+1. MODEL CONFIGURATION
+------------------------------------------------------------------------------------
+Algorithm              : Scikit-learn Isolation Forest (Unsupervised)
+Input Dataset          : dataset/processed_expense_dataset.csv
+Expense Rows Analysed  : 930
+Income Rows Excluded   : 70 (excluded from anomaly detection)
+Raw Features Used      : Amount, Month, Day, Is_Weekend, Day_of_Week, Category, Payment_Method
+Preprocessing          : StandardScaler on Amount, Month, Day, Is_Weekend;
+                         OrdinalEncoder(handle_unknown='use_encoded_value',
+                         unknown_value=-1) on Day_of_Week, Category, Payment_Method
+                         (log1p was evaluated and omitted because it amplified
+                         routine low-value fares like INR 30 parking fees)
+Encoded Feature Count  : 7
+n_estimators           : 200
+contamination          : 0.03 (3.0% expected unusual rate)
+max_samples            : auto
+random_state           : 42 (reproducible)
+
+2. ANOMALY DETECTION SUMMARY
+------------------------------------------------------------------------------------
+Normal Transactions    :  902 (96.99%) | Total: INR    803,919.52
+Unusual Transactions   :   28 (3.01%) | Total: INR    774,295.47
+Total Expense Analysed :  930 (100.00%)
+
+IMPORTANT NOTICE: Flagging a transaction as 'Unusual Transaction' does NOT mean it
+is fraud. It only indicates that its combination of amount, timing, category, or
+payment method differs significantly from typical spending patterns and REQUIRES
+HUMAN REVIEW (e.g., it may be a legitimate laptop purchase, medical bill, or fee).
+
+3. ANOMALY SCORE DISTRIBUTION (decision_function)
+------------------------------------------------------------------------------------
+Convention: Scores < 0.0 => Unusual (-1) | Scores >= 0.0 => Normal (1)
+Group         Count        Min   Q1 (25%)     Median       Mean   Q3 (75%)        Max
+------------------------------------------------------------------------------------
+All             930    -0.0814     0.0491     0.0725     0.0711     0.0974     0.1474
+Normal          902     0.0002     0.0515     0.0737     0.0744     0.0981     0.1474
+Unusual          28    -0.0814    -0.0586    -0.0395    -0.0366    -0.0085    -0.0013
+
+4. UNUSUAL TRANSACTIONS BY CATEGORY
+------------------------------------------------------------------------------------
+  Bills          :  13 flagged transaction(s)
+  Shopping       :   4 flagged transaction(s)
+  Healthcare     :   3 flagged transaction(s)
+  Education      :   2 flagged transaction(s)
+  Travel         :   2 flagged transaction(s)
+  Others         :   2 flagged transaction(s)
+  Food           :   1 flagged transaction(s)
+  Entertainment  :   1 flagged transaction(s)
+
+5. DETECTED UNUSUAL TRANSACTIONS (SORTED BY MOST ANOMALOUS SCORE FIRST)
+------------------------------------------------------------------------------------
+TXN ID   Date        Category        Amount (INR) Method           Score  Description
+------------------------------------------------------------------------------------
+TXN0586  2026-07-25  Education          53,600.00 Net Banking    -0.0814  Data Science Bootcamp Fee
+TXN0872  2026-11-10  Travel             76,100.00 Credit Card    -0.0810  International Flight Booking
+TXN0188  2026-02-27  Healthcare         65,700.00 Credit Card    -0.0802  Emergency Hospitalization Bill
+TXN0061  2026-01-16  Education          52,400.00 Net Banking    -0.0744  Annual College Tuition Fee
+TXN0181  2026-02-25  Bills              35,500.00 Net Banking    -0.0726  Annual Vehicle & Health Insurance
+TXN0826  2026-10-26  Shopping           59,600.00 Credit Card    -0.0713  Flagship Smartphone Purchase
+TXN0217  2026-03-10  Shopping           82,700.00 Credit Card    -0.0685  MacBook / Laptop Purchase
+TXN0688  2026-09-05  Travel             35,300.00 Credit Card    -0.0554  Goa Group Resort & Flight Booking
+TXN0352  2026-05-04  Bills              34,000.00 Net Banking    -0.0479  Home Security Deposit Top-Up
+TXN0476  2026-06-14  Shopping           39,700.00 Debit Card     -0.0472  Home Appliance - Split AC
+TXN0031  2026-01-04  Bills               9,500.00 Net Banking    -0.0430  Monthly Hostel / PG Rent
+TXN0150  2026-02-13  Healthcare         41,400.00 Credit Card    -0.0405  Dental Root Canal & Crown Surgery
+TXN0954  2026-12-05  Bills               9,500.00 UPI            -0.0401  Monthly Hostel / PG Rent
+TXN0592  2026-07-27  Others             41,500.00 Debit Card     -0.0395  Wedding Gift & Gold Coin Purchase
+TXN0533  2026-07-05  Bills               9,500.00 Net Banking    -0.0395  Monthly Hostel / PG Rent
+TXN0851  2026-11-04  Bills               9,500.00 UPI            -0.0301  Monthly Hostel / PG Rent
+TXN0176  2026-02-21  Bills               1,145.54 Cash           -0.0232  LPG Gas Cylinder Refill
+TXN0283  2026-04-03  Bills               9,500.00 UPI            -0.0145  Monthly Hostel / PG Rent
+TXN0024  2025-12-31  Healthcare          3,384.52 Credit Card    -0.0141  Optical Store / Spectacles
+TXN0125  2026-02-04  Bills               9,500.00 Net Banking    -0.0127  Monthly Hostel / PG Rent
+TXN0408  2026-05-24  Bills               2,818.00 Credit Card    -0.0086  Electricity Bill Payment
+TXN0049  2026-01-12  Food               18,000.00 Credit Card    -0.0081  Family Celebration Banquet Dinner
+TXN0158  2026-02-16  Others             23,200.00 UPI            -0.0074  Laptop Motherboard Replacement
+TXN0111  2026-01-30  Shopping            1,328.48 Cash           -0.0068  Zudio Clothing Store
+TXN0609  2026-08-04  Entertainment      27,800.00 Credit Card    -0.0057  Live Music Festival VIP Pass & Trip
+TXN0259  2026-03-28  Bills               3,118.93 UPI            -0.0050  Electricity Bill Payment
+TXN0676  2026-09-03  Bills               9,500.00 Net Banking    -0.0046  Monthly Hostel / PG Rent
+TXN0776  2026-10-06  Bills               9,500.00 UPI            -0.0013  Monthly Hostel / PG Rent
+
+6. EVALUATION LIMITATIONS (IMPORTANT FOR ACADEMIC RIGOR)
+------------------------------------------------------------------------------------
+- No Verified Ground-Truth Labels: The dataset does not contain verified
+  anomaly/fraud ground-truth labels. Therefore, supervised metrics such as
+  Accuracy, Precision, Recall, or F1-Score are intentionally NOT computed
+  or claimed.
+- Unsupervised Contamination Assumption: Isolation Forest relies on the
+  configured contamination parameter (0.03) to set the decision
+  threshold near the lower tail of anomaly scores.
+- Context vs. Fraud: High-value legitimate purchases (e.g., tuition fees,
+  laptops, medical emergencies) naturally appear unusual and still require
+  human judgment to verify.
+- Single-Year History: Training on 12 months of synthetic records may not
+  capture multi-year seasonality or rare legitimate annual expenses.
+
+7. SAVED ARTIFACTS & OUTPUT FILES
+------------------------------------------------------------------------------------
+- models/isolation_forest_model.pkl
+- models/feature_encoder.pkl
+- output/anomaly_detection_results.csv
+- output/anomaly_detection_report.txt
+- output/anomaly_detection_chart.png
+
+====================================================================================

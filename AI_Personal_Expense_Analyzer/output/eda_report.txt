@@ -1,0 +1,100 @@
+==============================================================================
+AI PERSONAL EXPENSE & SPENDING PATTERN ANALYZER
+EXPLORATORY DATA ANALYSIS (EDA) REPORT - STEP 2
+==============================================================================
+
+1. DATASET DIMENSIONS & DATA QUALITY SUMMARY
+------------------------------------------------------------------------------
+Source File            : dataset/processed_expense_dataset.csv
+Dimensions             : 1,000 rows x 14 columns
+Date Range             : 2025-12-21 to 2026-12-20
+Missing Values (Total) : 0
+Full Duplicate Rows    : 0
+Duplicate TXN IDs      : 0
+
+2. OVERALL FINANCIAL SUMMARY (INR)
+------------------------------------------------------------------------------
+Total Income           : INR   1,675,316.49
+Total Expenses         : INR   1,578,214.99
+Net Savings            : INR      97,101.50
+Savings Rate           :          5.80%
+Average Expense        : INR       1,697.01
+Median Expense         : INR         652.50
+Maximum Expense        : INR      82,700.00 (TXN0217 | 2026-03-10 | Shopping | MacBook / Laptop Purchase)
+Minimum Expense        : INR          27.00 (TXN0186 | 2026-02-26 | Travel | Two-Wheeler Parking Fee)
+
+3. TRANSACTION-TYPE DISTRIBUTION
+------------------------------------------------------------------------------
+Expense   :  930 records ( 93.0%) | Total: INR  1,578,214.99 | Avg: INR   1,697.01
+Income    :   70 records (  7.0%) | Total: INR  1,675,316.49 | Avg: INR  23,933.09
+
+4. CATEGORY-WISE EXPENSE ANALYSIS (EXPENSE TRANSACTIONS ONLY)
+------------------------------------------------------------------------------
+Category         Count    Total (INR)    Share   Mean (INR)  Median (INR)    Max (INR)
+------------------------------------------------------------------------------
+Shopping           123     348,728.99    22.1%     2,835.20      1,155.00    82,700.00
+Bills               83     260,989.33    16.5%     3,144.45        943.00    35,500.00
+Travel             172     225,782.15    14.3%     1,312.69        509.38    76,100.00
+Education           79     203,814.93    12.9%     2,579.94      1,090.00    53,600.00
+Healthcare          60     185,457.44    11.8%     3,090.96      1,266.49    65,700.00
+Food               264     157,463.62    10.0%       596.45        366.43    18,000.00
+Others              52     109,649.39     6.9%     2,108.64        613.96    41,500.00
+Entertainment       97      86,329.14     5.5%       889.99        578.00    27,800.00
+
+5. MONTHLY INCOME & EXPENSE SUMMARY
+------------------------------------------------------------------------------
+Month       Exp Txns    Income (INR)   Expense (INR)       Net (INR)
+------------------------------------------------------------------------------
+2025-12           25            0.00       24,390.66      -24,390.66
+2026-01           79      164,885.75      139,196.43       25,689.32
+2026-02           77       98,000.00      239,089.64     -141,089.64
+2026-03           71      206,175.92      158,901.97       47,273.95
+2026-04           66      129,936.45       70,607.34       59,329.11
+2026-05           81      146,214.43      115,365.78       30,848.65
+2026-06           83      117,559.81      111,117.54        6,442.27
+2026-07           78      128,827.24      167,998.25      -39,171.01
+2026-08           61      132,648.00       80,979.22       51,668.78
+2026-09           77      191,532.92      106,825.59       84,707.33
+2026-10           80      126,847.00      136,345.62       -9,498.62
+2026-11           93      122,688.97      166,984.47      -44,295.50
+2026-12           59      110,000.00       60,412.48       49,587.52
+
+6. PAYMENT METHOD ANALYSIS
+------------------------------------------------------------------------------
+Payment Method   All Txns    Share  Exp Txns  Exp Total (INR)
+------------------------------------------------------------------------------
+UPI                   469    46.9%       444       407,653.82
+Credit Card           187    18.7%       183       607,859.09
+Cash                  131    13.1%       128        50,788.37
+Debit Card            130    13.0%       130       220,383.34
+Net Banking            83     8.3%        45       291,530.37
+
+7. DAILY SPENDING SUMMARY
+------------------------------------------------------------------------------
+Average Daily Spend    : INR 4,323.88
+Weekday Avg Daily Spend: INR 4,623.87
+Weekend Avg Daily Spend: INR 3,581.04
+Zero-Spend Days        : 22 days
+Peak Spending Day      : 2026-03-10 (INR 82,773.00)
+Highest Spend Weekday  : Tuesday (INR 324,626.57 cumulative)
+
+8. IMPORTANT OBSERVATIONS (COMPUTED FROM ACTUAL DATA)
+------------------------------------------------------------------------------
+- Positive/Negative Net Balance: Over the analyzed period, net savings stood at INR 97,101.50 (5.80% of total income).
+- Top Spending Categories: 'Shopping' accounts for the largest share of expenses at INR 348,728.99 (22.1%), followed by 'Bills' (16.5%).
+- Mean vs. Median Skew: The mean expense (INR 1,697.01) is substantially higher than the median (INR 652.50), indicating right-skewness driven by large transactions.
+- Potential High-Value Outliers: 57 expense records exceed the IQR upper fence of INR 2,664.51. These are strong candidates for Machine Learning anomaly detection in a later step.
+- Peak vs. Lowest Month: Highest spending occurred in 2026-02 (INR 239,089.64); lowest occurred in 2025-12 (INR 24,390.66).
+- Dominant Payment Method: 'UPI' is the most frequently used payment method (46.9% of all transactions).
+- Weekday vs. Weekend: Weekday daily spending (INR 4,623.87) is higher than weekend daily spending (INR 3,581.04).
+
+9. GENERATED VISUALIZATIONS
+------------------------------------------------------------------------------
+- output/eda_charts/01_category_wise_expense.png
+- output/eda_charts/02_monthly_expense_trend.png
+- output/eda_charts/03_income_vs_expense_comparison.png
+- output/eda_charts/04_payment_method_distribution.png
+- output/eda_charts/05_daily_spending_trend.png
+- output/eda_charts/06_expense_amount_distribution.png
+
+==============================================================================

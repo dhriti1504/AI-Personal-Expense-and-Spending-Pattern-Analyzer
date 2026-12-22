@@ -1,0 +1,931 @@
+Transaction_ID,Date,Description,Category,Amount,Payment_Method,Anomaly_Prediction,Anomaly_Score,Transaction_Status
+TXN0001,2025-12-21,Swiggy Food Delivery,Food,944.0,UPI,1,0.069703,Normal Transaction
+TXN0002,2025-12-21,Gym Monthly Membership,Others,2307.36,Credit Card,1,0.020494,Normal Transaction
+TXN0003,2025-12-21,Petrol Pump Fuel Refill,Travel,2105.26,UPI,1,0.029753,Normal Transaction
+TXN0004,2025-12-22,Intercity Volvo Bus Ticket,Travel,1896.81,UPI,1,0.056102,Normal Transaction
+TXN0005,2025-12-24,Gaming Store Purchase,Entertainment,1096.0,UPI,1,0.0609,Normal Transaction
+TXN0006,2025-12-24,Ola Auto / Mini Ride,Travel,396.0,UPI,1,0.048234,Normal Transaction
+TXN0007,2025-12-25,Reference Textbooks Purchase,Education,1247.0,Credit Card,1,0.046148,Normal Transaction
+TXN0008,2025-12-25,Swiggy Food Delivery,Food,316.0,UPI,1,0.095298,Normal Transaction
+TXN0009,2025-12-25,Amazon Online Order,Shopping,626.0,Debit Card,1,0.054001,Normal Transaction
+TXN0010,2025-12-27,Fresh Fruits & Vegetables,Food,225.0,UPI,1,0.055286,Normal Transaction
+TXN0011,2025-12-27,Blinkit Grocery Order,Food,420.75,Credit Card,1,0.045485,Normal Transaction
+TXN0012,2025-12-27,Bakery & Breakfast,Food,241.35,Cash,1,0.010093,Normal Transaction
+TXN0013,2025-12-27,Footwear Store Purchase,Shopping,1616.0,Credit Card,1,0.027567,Normal Transaction
+TXN0014,2025-12-27,Stationery & Notebooks,Shopping,616.0,UPI,1,0.048189,Normal Transaction
+TXN0015,2025-12-28,BookMyShow Movie Tickets,Entertainment,464.0,Debit Card,1,0.035861,Normal Transaction
+TXN0016,2025-12-28,YouTube Premium Plan,Entertainment,223.0,UPI,1,0.048108,Normal Transaction
+TXN0017,2025-12-28,Chai & Snacks Stall,Food,169.56,UPI,1,0.061092,Normal Transaction
+TXN0018,2025-12-28,Swiggy Food Delivery,Food,918.0,UPI,1,0.060265,Normal Transaction
+TXN0019,2025-12-28,IRCTC Train Ticket,Travel,861.0,UPI,1,0.039689,Normal Transaction
+TXN0020,2025-12-29,Gaming Store Purchase,Entertainment,876.0,Debit Card,1,0.059192,Normal Transaction
+TXN0021,2025-12-29,Intercity Volvo Bus Ticket,Travel,694.0,UPI,1,0.053188,Normal Transaction
+TXN0022,2025-12-29,IRCTC Train Ticket,Travel,1191.0,UPI,1,0.046464,Normal Transaction
+TXN0023,2025-12-30,Netflix Monthly Subscription,Entertainment,581.0,Credit Card,1,0.037994,Normal Transaction
+TXN0024,2025-12-31,Optical Store / Spectacles,Healthcare,3384.52,Credit Card,-1,-0.014119,Unusual Transaction
+TXN0025,2025-12-31,Petrol Pump Fuel Refill,Travel,975.05,Credit Card,1,0.001383,Normal Transaction
+TXN0027,2026-01-02,Spotify Premium Renewal,Entertainment,148.0,UPI,1,0.050429,Normal Transaction
+TXN0028,2026-01-02,College Canteen Lunch,Food,189.85,UPI,1,0.064484,Normal Transaction
+TXN0029,2026-01-03,Udemy Online Course,Education,561.0,Credit Card,1,0.012458,Normal Transaction
+TXN0030,2026-01-03,Optical Store / Spectacles,Healthcare,1143.0,Debit Card,1,0.022244,Normal Transaction
+TXN0031,2026-01-04,Monthly Hostel / PG Rent,Bills,9500.0,Net Banking,-1,-0.042998,Unusual Transaction
+TXN0032,2026-01-04,Stationery & Notebooks,Shopping,365.0,UPI,1,0.039514,Normal Transaction
+TXN0033,2026-01-04,FASTag Toll Recharge,Travel,456.36,Credit Card,1,0.021415,Normal Transaction
+TXN0034,2026-01-05,Laundry & Dry Cleaning,Others,251.74,Cash,1,0.040069,Normal Transaction
+TXN0035,2026-01-06,Electricity Bill Payment,Bills,2350.84,UPI,1,0.037866,Normal Transaction
+TXN0036,2026-01-07,Fresh Fruits & Vegetables,Food,457.0,UPI,1,0.088702,Normal Transaction
+TXN0037,2026-01-07,Local Restaurant Dinner,Food,648.77,UPI,1,0.090091,Normal Transaction
+TXN0038,2026-01-08,Uber Cab Ride,Travel,229.63,UPI,1,0.076292,Normal Transaction
+TXN0039,2026-01-08,Uber Cab Ride,Travel,532.53,UPI,1,0.080268,Normal Transaction
+TXN0040,2026-01-10,Amazon Prime Subscription,Entertainment,562.0,Credit Card,1,0.044287,Normal Transaction
+TXN0041,2026-01-10,Uber Cab Ride,Travel,485.0,UPI,1,0.042943,Normal Transaction
+TXN0042,2026-01-11,Footwear Store Purchase,Shopping,2928.0,Debit Card,1,0.016486,Normal Transaction
+TXN0043,2026-01-11,Mobile Phone Case & Charger,Shopping,307.0,UPI,1,0.055539,Normal Transaction
+TXN0044,2026-01-11,City Bus Ticket,Travel,66.0,Cash,1,0.004874,Normal Transaction
+TXN0045,2026-01-11,FASTag Toll Recharge,Travel,704.76,Net Banking,1,0.035097,Normal Transaction
+TXN0046,2026-01-11,Ola Auto / Mini Ride,Travel,398.0,UPI,1,0.04971,Normal Transaction
+TXN0047,2026-01-12,Electricity Bill Payment,Bills,1676.0,UPI,1,0.048729,Normal Transaction
+TXN0048,2026-01-12,Water Utility Bill,Bills,270.0,UPI,1,0.058883,Normal Transaction
+TXN0049,2026-01-12,Family Celebration Banquet Dinner,Food,18000.0,Credit Card,-1,-0.008078,Unusual Transaction
+TXN0050,2026-01-12,Fresh Fruits & Vegetables,Food,479.0,Cash,1,0.067801,Normal Transaction
+TXN0051,2026-01-13,Broadband Wi-Fi Bill,Bills,943.0,Credit Card,1,0.048739,Normal Transaction
+TXN0052,2026-01-13,Fresh Fruits & Vegetables,Food,539.0,UPI,1,0.123592,Normal Transaction
+TXN0053,2026-01-13,Intercity Volvo Bus Ticket,Travel,612.0,Net Banking,1,0.071972,Normal Transaction
+TXN0054,2026-01-14,Water Utility Bill,Bills,734.76,Debit Card,1,0.041903,Normal Transaction
+TXN0055,2026-01-14,College Exam Registration Fee,Education,2653.0,Net Banking,1,0.030394,Normal Transaction
+TXN0056,2026-01-14,Home Essentials & Decor,Shopping,1761.0,UPI,1,0.060991,Normal Transaction
+TXN0057,2026-01-14,Metro Card Recharge,Travel,508.75,Debit Card,1,0.052529,Normal Transaction
+TXN0058,2026-01-15,Petrol Pump Fuel Refill,Travel,535.0,UPI,1,0.092336,Normal Transaction
+TXN0059,2026-01-16,Water Utility Bill,Bills,733.0,Net Banking,1,0.03542,Normal Transaction
+TXN0060,2026-01-16,Jio / Airtel Mobile Recharge,Bills,809.0,UPI,1,0.051731,Normal Transaction
+TXN0061,2026-01-16,Annual College Tuition Fee,Education,52400.0,Net Banking,-1,-0.074427,Unusual Transaction
+TXN0062,2026-01-16,Bakery & Breakfast,Food,283.0,UPI,1,0.103321,Normal Transaction
+TXN0063,2026-01-16,Two-Wheeler Parking Fee,Travel,32.45,Cash,1,0.019972,Normal Transaction
+TXN0064,2026-01-17,Fresh Fruits & Vegetables,Food,201.0,UPI,1,0.065104,Normal Transaction
+TXN0065,2026-01-17,DMart Supermarket Groceries,Food,452.0,Credit Card,1,0.056897,Normal Transaction
+TXN0066,2026-01-17,Miscellaneous Household Item,Others,135.0,Credit Card,1,0.039365,Normal Transaction
+TXN0067,2026-01-18,Fresh Fruits & Vegetables,Food,315.0,UPI,1,0.073028,Normal Transaction
+TXN0069,2026-01-19,Jio / Airtel Mobile Recharge,Bills,242.0,UPI,1,0.056455,Normal Transaction
+TXN0070,2026-01-20,Electricity Bill Payment,Bills,1374.23,UPI,1,0.06008,Normal Transaction
+TXN0071,2026-01-20,College Canteen Lunch,Food,102.0,Cash,1,0.070679,Normal Transaction
+TXN0072,2026-01-20,Mobile Phone Case & Charger,Shopping,1085.44,Credit Card,1,0.072254,Normal Transaction
+TXN0075,2026-01-21,Library Membership Renewal,Education,860.93,Net Banking,1,0.050937,Normal Transaction
+TXN0076,2026-01-21,DMart Supermarket Groceries,Food,1752.0,Debit Card,1,0.063042,Normal Transaction
+TXN0077,2026-01-21,FASTag Toll Recharge,Travel,486.0,UPI,1,0.063866,Normal Transaction
+TXN0078,2026-01-21,Uber Cab Ride,Travel,729.56,UPI,1,0.062413,Normal Transaction
+TXN0079,2026-01-22,Bakery & Breakfast,Food,177.0,UPI,1,0.111746,Normal Transaction
+TXN0080,2026-01-23,Cloud Lab & Coding Subscription,Education,810.0,Credit Card,1,0.054735,Normal Transaction
+TXN0081,2026-01-23,Zomato Dinner Order,Food,384.68,Credit Card,1,0.083551,Normal Transaction
+TXN0082,2026-01-23,Flipkart Electronics Accessories,Shopping,1072.0,UPI,1,0.06364,Normal Transaction
+TXN0084,2026-01-24,Society Maintenance Charges,Bills,1339.0,UPI,1,0.012635,Normal Transaction
+TXN0085,2026-01-24,IRCTC Train Ticket,Travel,1444.0,UPI,1,0.02288,Normal Transaction
+TXN0086,2026-01-25,YouTube Premium Plan,Entertainment,291.33,UPI,1,0.049041,Normal Transaction
+TXN0087,2026-01-25,Badminton Court Booking,Entertainment,892.0,Credit Card,1,0.036069,Normal Transaction
+TXN0088,2026-01-25,Chai & Snacks Stall,Food,169.0,Cash,1,0.016173,Normal Transaction
+TXN0089,2026-01-25,Mobile Phone Case & Charger,Shopping,651.0,UPI,1,0.043552,Normal Transaction
+TXN0092,2026-01-26,LPG Gas Cylinder Refill,Bills,867.89,Credit Card,1,0.026405,Normal Transaction
+TXN0093,2026-01-26,Bank SMS / Annual Card Fee,Others,598.0,Credit Card,1,0.065055,Normal Transaction
+TXN0094,2026-01-27,Reference Textbooks Purchase,Education,924.0,Cash,1,0.03044,Normal Transaction
+TXN0095,2026-01-27,Photocopy & Lab Printouts,Education,313.0,UPI,1,0.060419,Normal Transaction
+TXN0096,2026-01-27,Badminton Court Booking,Entertainment,524.15,Debit Card,1,0.066741,Normal Transaction
+TXN0097,2026-01-27,Blinkit Grocery Order,Food,728.53,Credit Card,1,0.078902,Normal Transaction
+TXN0098,2026-01-27,Flipkart Electronics Accessories,Shopping,1936.95,UPI,1,0.050614,Normal Transaction
+TXN0099,2026-01-27,Personal Care & Toiletries,Shopping,929.0,UPI,1,0.07036,Normal Transaction
+TXN0100,2026-01-27,Amazon Online Order,Shopping,1834.0,Credit Card,1,0.049756,Normal Transaction
+TXN0101,2026-01-27,IRCTC Train Ticket,Travel,503.19,UPI,1,0.068965,Normal Transaction
+TXN0104,2026-01-28,Swiggy Food Delivery,Food,324.0,Credit Card,1,0.047786,Normal Transaction
+TXN0105,2026-01-28,Dental Checkup & Cleaning,Healthcare,1664.0,UPI,1,0.044836,Normal Transaction
+TXN0107,2026-01-29,Flipkart Electronics Accessories,Shopping,3611.65,Credit Card,1,0.011252,Normal Transaction
+TXN0108,2026-01-29,City Bus Ticket,Travel,59.31,UPI,1,0.052515,Normal Transaction
+TXN0109,2026-01-30,Amazon Prime Subscription,Entertainment,322.0,Credit Card,1,0.046955,Normal Transaction
+TXN0110,2026-01-30,Zomato Dinner Order,Food,1077.67,UPI,1,0.057956,Normal Transaction
+TXN0111,2026-01-30,Zudio Clothing Store,Shopping,1328.48,Cash,-1,-0.006769,Unusual Transaction
+TXN0112,2026-01-30,Uber Cab Ride,Travel,573.0,UPI,1,0.031638,Normal Transaction
+TXN0113,2026-01-31,YouTube Premium Plan,Entertainment,173.0,UPI,1,0.019573,Normal Transaction
+TXN0114,2026-01-31,Amazon Prime Subscription,Entertainment,686.0,UPI,1,0.026889,Normal Transaction
+TXN0116,2026-02-01,Amazon Prime Subscription,Entertainment,977.48,Debit Card,1,0.026226,Normal Transaction
+TXN0117,2026-02-01,Zomato Dinner Order,Food,483.44,Credit Card,1,0.034867,Normal Transaction
+TXN0118,2026-02-01,Optical Store / Spectacles,Healthcare,3009.0,UPI,1,0.000724,Normal Transaction
+TXN0119,2026-02-01,Zudio Clothing Store,Shopping,1062.0,Debit Card,1,0.015579,Normal Transaction
+TXN0120,2026-02-02,DMart Supermarket Groceries,Food,1434.0,Credit Card,1,0.071085,Normal Transaction
+TXN0121,2026-02-03,YouTube Premium Plan,Entertainment,288.0,UPI,1,0.100315,Normal Transaction
+TXN0122,2026-02-03,Birthday Gift for Friend,Others,472.0,Cash,1,0.056435,Normal Transaction
+TXN0123,2026-02-03,Gym Monthly Membership,Others,1790.33,UPI,1,0.064493,Normal Transaction
+TXN0125,2026-02-04,Monthly Hostel / PG Rent,Bills,9500.0,Net Banking,-1,-0.01268,Unusual Transaction
+TXN0126,2026-02-04,Spotify Premium Renewal,Entertainment,134.0,UPI,1,0.085373,Normal Transaction
+TXN0127,2026-02-04,College Canteen Lunch,Food,180.0,UPI,1,0.099456,Normal Transaction
+TXN0128,2026-02-04,IRCTC Train Ticket,Travel,2245.0,UPI,1,0.031493,Normal Transaction
+TXN0129,2026-02-05,Blinkit Grocery Order,Food,1111.0,UPI,1,0.117264,Normal Transaction
+TXN0130,2026-02-05,Fresh Fruits & Vegetables,Food,460.47,UPI,1,0.122829,Normal Transaction
+TXN0131,2026-02-06,College Canteen Lunch,Food,120.69,UPI,1,0.099413,Normal Transaction
+TXN0132,2026-02-06,Birthday Gift for Friend,Others,431.0,Debit Card,1,0.069987,Normal Transaction
+TXN0133,2026-02-07,LPG Gas Cylinder Refill,Bills,1017.0,UPI,1,0.023732,Normal Transaction
+TXN0134,2026-02-07,Intercity Volvo Bus Ticket,Travel,1034.0,UPI,1,0.039578,Normal Transaction
+TXN0135,2026-02-08,Broadband Wi-Fi Bill,Bills,943.0,UPI,1,0.030319,Normal Transaction
+TXN0136,2026-02-08,Netflix Monthly Subscription,Entertainment,376.26,UPI,1,0.072939,Normal Transaction
+TXN0137,2026-02-08,Bakery & Breakfast,Food,98.0,UPI,1,0.072501,Normal Transaction
+TXN0138,2026-02-09,Stand-up Comedy Show Ticket,Entertainment,758.0,UPI,1,0.110177,Normal Transaction
+TXN0139,2026-02-09,Zomato Dinner Order,Food,1000.0,UPI,1,0.116708,Normal Transaction
+TXN0140,2026-02-09,Local Chemist Purchase,Healthcare,418.14,UPI,1,0.102724,Normal Transaction
+TXN0141,2026-02-10,Netflix Monthly Subscription,Entertainment,606.0,Credit Card,1,0.102635,Normal Transaction
+TXN0142,2026-02-10,Doctor Consultation Fee,Healthcare,716.0,UPI,1,0.115385,Normal Transaction
+TXN0143,2026-02-11,DMart Supermarket Groceries,Food,1198.0,UPI,1,0.109947,Normal Transaction
+TXN0144,2026-02-11,Footwear Store Purchase,Shopping,2792.0,Debit Card,1,0.051755,Normal Transaction
+TXN0145,2026-02-11,Footwear Store Purchase,Shopping,3304.0,UPI,1,0.044182,Normal Transaction
+TXN0146,2026-02-12,DTH / Cable TV Recharge,Bills,455.0,UPI,1,0.083949,Normal Transaction
+TXN0147,2026-02-13,Chai & Snacks Stall,Food,149.0,Cash,1,0.067792,Normal Transaction
+TXN0148,2026-02-13,Bakery & Breakfast,Food,144.0,UPI,1,0.114691,Normal Transaction
+TXN0149,2026-02-13,Bakery & Breakfast,Food,130.0,UPI,1,0.114319,Normal Transaction
+TXN0150,2026-02-13,Dental Root Canal & Crown Surgery,Healthcare,41400.0,Credit Card,-1,-0.040467,Unusual Transaction
+TXN0151,2026-02-13,IRCTC Train Ticket,Travel,932.0,UPI,1,0.079956,Normal Transaction
+TXN0152,2026-02-14,DTH / Cable TV Recharge,Bills,257.63,UPI,1,0.030535,Normal Transaction
+TXN0153,2026-02-14,Spotify Premium Renewal,Entertainment,153.72,Credit Card,1,0.054463,Normal Transaction
+TXN0154,2026-02-15,Coursera Certification Fee,Education,3111.0,UPI,1,0.020621,Normal Transaction
+TXN0155,2026-02-15,Reference Textbooks Purchase,Education,914.0,UPI,1,0.052983,Normal Transaction
+TXN0156,2026-02-15,Bakery & Breakfast,Food,346.0,UPI,1,0.085939,Normal Transaction
+TXN0157,2026-02-16,Jio / Airtel Mobile Recharge,Bills,398.0,UPI,1,0.076752,Normal Transaction
+TXN0158,2026-02-16,Laptop Motherboard Replacement,Others,23200.0,UPI,-1,-0.00737,Unusual Transaction
+TXN0159,2026-02-16,Home Essentials & Decor,Shopping,1810.0,Debit Card,1,0.079667,Normal Transaction
+TXN0160,2026-02-16,FASTag Toll Recharge,Travel,637.0,UPI,1,0.095557,Normal Transaction
+TXN0161,2026-02-17,Swiggy Food Delivery,Food,614.0,UPI,1,0.136333,Normal Transaction
+TXN0162,2026-02-17,Miscellaneous Household Item,Others,556.0,UPI,1,0.112671,Normal Transaction
+TXN0163,2026-02-17,Footwear Store Purchase,Shopping,1072.0,Credit Card,1,0.096125,Normal Transaction
+TXN0164,2026-02-17,Footwear Store Purchase,Shopping,2720.0,Credit Card,1,0.067027,Normal Transaction
+TXN0165,2026-02-17,Ola Auto / Mini Ride,Travel,273.0,Debit Card,1,0.086965,Normal Transaction
+TXN0166,2026-02-18,Workshop / Hackathon Fee,Education,1346.0,Credit Card,1,0.060649,Normal Transaction
+TXN0167,2026-02-18,College Canteen Lunch,Food,116.0,UPI,1,0.110938,Normal Transaction
+TXN0168,2026-02-18,Two-Wheeler Parking Fee,Travel,51.0,Cash,1,0.037871,Normal Transaction
+TXN0169,2026-02-19,Bakery & Breakfast,Food,308.0,Cash,1,0.093881,Normal Transaction
+TXN0170,2026-02-19,Fresh Fruits & Vegetables,Food,160.0,Cash,1,0.0926,Normal Transaction
+TXN0171,2026-02-19,College Canteen Lunch,Food,97.62,UPI,1,0.132186,Normal Transaction
+TXN0172,2026-02-19,Chai & Snacks Stall,Food,143.0,UPI,1,0.133113,Normal Transaction
+TXN0173,2026-02-19,Auto Rickshaw Ride,Travel,118.0,UPI,1,0.09924,Normal Transaction
+TXN0174,2026-02-20,College Canteen Lunch,Food,145.31,UPI,1,0.110784,Normal Transaction
+TXN0175,2026-02-20,Auto Rickshaw Ride,Travel,188.0,Cash,1,0.034519,Normal Transaction
+TXN0176,2026-02-21,LPG Gas Cylinder Refill,Bills,1145.54,Cash,-1,-0.023202,Unusual Transaction
+TXN0177,2026-02-22,College Canteen Lunch,Food,158.0,UPI,1,0.073776,Normal Transaction
+TXN0178,2026-02-23,DMart Supermarket Groceries,Food,1985.0,UPI,1,0.096894,Normal Transaction
+TXN0179,2026-02-23,Fresh Fruits & Vegetables,Food,330.0,Cash,1,0.079757,Normal Transaction
+TXN0180,2026-02-24,Coursera Certification Fee,Education,4142.0,Credit Card,1,0.025538,Normal Transaction
+TXN0181,2026-02-25,Annual Vehicle & Health Insurance,Bills,35500.0,Net Banking,-1,-0.072611,Unusual Transaction
+TXN0182,2026-02-25,Local Chemist Purchase,Healthcare,341.0,Cash,1,0.042326,Normal Transaction
+TXN0183,2026-02-25,IRCTC Train Ticket,Travel,2107.0,Net Banking,1,0.028721,Normal Transaction
+TXN0184,2026-02-25,Two-Wheeler Parking Fee,Travel,47.0,UPI,1,0.060278,Normal Transaction
+TXN0185,2026-02-26,Zomato Dinner Order,Food,772.0,UPI,1,0.114267,Normal Transaction
+TXN0186,2026-02-26,Two-Wheeler Parking Fee,Travel,27.0,UPI,1,0.081144,Normal Transaction
+TXN0187,2026-02-26,Intercity Volvo Bus Ticket,Travel,2068.0,UPI,1,0.065395,Normal Transaction
+TXN0188,2026-02-27,Emergency Hospitalization Bill,Healthcare,65700.0,Credit Card,-1,-0.080212,Unusual Transaction
+TXN0189,2026-02-27,Courier & Parcel Charges,Others,145.0,UPI,1,0.075149,Normal Transaction
+TXN0190,2026-02-27,Home Essentials & Decor,Shopping,2520.0,Credit Card,1,0.040062,Normal Transaction
+TXN0191,2026-02-27,Personal Care & Toiletries,Shopping,573.01,Credit Card,1,0.067347,Normal Transaction
+TXN0192,2026-02-27,Petrol Pump Fuel Refill,Travel,1537.0,UPI,1,0.051208,Normal Transaction
+TXN0193,2026-02-28,Chai & Snacks Stall,Food,88.0,UPI,1,0.061797,Normal Transaction
+TXN0194,2026-03-01,Zomato Dinner Order,Food,1032.0,Credit Card,1,0.033475,Normal Transaction
+TXN0195,2026-03-01,Chai & Snacks Stall,Food,133.0,UPI,1,0.0443,Normal Transaction
+TXN0197,2026-03-02,Electricity Bill Payment,Bills,2923.0,Net Banking,1,0.031449,Normal Transaction
+TXN0198,2026-03-02,Personal Care & Toiletries,Shopping,1028.39,UPI,1,0.074308,Normal Transaction
+TXN0201,2026-03-03,Monthly Hostel / PG Rent,Bills,9500.0,Net Banking,1,0.000195,Normal Transaction
+TXN0202,2026-03-03,Apollo Pharmacy Medicines,Healthcare,583.0,UPI,1,0.102332,Normal Transaction
+TXN0203,2026-03-03,Flipkart Electronics Accessories,Shopping,1526.0,Credit Card,1,0.071047,Normal Transaction
+TXN0204,2026-03-04,Amazon Prime Subscription,Entertainment,578.0,Credit Card,1,0.080123,Normal Transaction
+TXN0205,2026-03-04,Footwear Store Purchase,Shopping,3560.0,UPI,1,0.02673,Normal Transaction
+TXN0206,2026-03-04,Ola Auto / Mini Ride,Travel,546.0,Credit Card,1,0.050769,Normal Transaction
+TXN0207,2026-03-05,BookMyShow Movie Tickets,Entertainment,1138.0,UPI,1,0.116995,Normal Transaction
+TXN0208,2026-03-05,Spotify Premium Renewal,Entertainment,134.0,UPI,1,0.11819,Normal Transaction
+TXN0209,2026-03-05,Dental Checkup & Cleaning,Healthcare,1616.0,Credit Card,1,0.085006,Normal Transaction
+TXN0210,2026-03-05,Personal Care & Toiletries,Shopping,519.0,Debit Card,1,0.089022,Normal Transaction
+TXN0211,2026-03-06,Workshop / Hackathon Fee,Education,983.26,UPI,1,0.077288,Normal Transaction
+TXN0212,2026-03-07,Personal Care & Toiletries,Shopping,373.0,UPI,1,0.057429,Normal Transaction
+TXN0213,2026-03-07,Mobile Phone Case & Charger,Shopping,848.0,UPI,1,0.055876,Normal Transaction
+TXN0214,2026-03-09,Zomato Dinner Order,Food,877.0,UPI,1,0.129547,Normal Transaction
+TXN0215,2026-03-09,FASTag Toll Recharge,Travel,349.0,Credit Card,1,0.074487,Normal Transaction
+TXN0217,2026-03-10,MacBook / Laptop Purchase,Shopping,82700.0,Credit Card,-1,-0.068456,Unusual Transaction
+TXN0218,2026-03-10,Two-Wheeler Parking Fee,Travel,73.0,Cash,1,0.05537,Normal Transaction
+TXN0219,2026-03-11,Broadband Wi-Fi Bill,Bills,943.0,Credit Card,1,0.0529,Normal Transaction
+TXN0220,2026-03-11,Fresh Fruits & Vegetables,Food,294.97,Cash,1,0.076355,Normal Transaction
+TXN0221,2026-03-11,Stationery & Notebooks,Shopping,568.44,Cash,1,0.059035,Normal Transaction
+TXN0222,2026-03-12,Spotify Premium Renewal,Entertainment,148.37,Debit Card,1,0.112073,Normal Transaction
+TXN0223,2026-03-12,Chai & Snacks Stall,Food,54.52,Cash,1,0.09003,Normal Transaction
+TXN0224,2026-03-12,College Canteen Lunch,Food,132.0,Cash,1,0.093198,Normal Transaction
+TXN0225,2026-03-12,Local Chemist Purchase,Healthcare,115.43,UPI,1,0.119167,Normal Transaction
+TXN0227,2026-03-13,IRCTC Train Ticket,Travel,1129.0,Credit Card,1,0.061894,Normal Transaction
+TXN0228,2026-03-14,FASTag Toll Recharge,Travel,1054.0,UPI,1,0.054259,Normal Transaction
+TXN0229,2026-03-15,Local Restaurant Dinner,Food,462.0,Credit Card,1,0.077729,Normal Transaction
+TXN0230,2026-03-16,Local Restaurant Dinner,Food,1808.25,UPI,1,0.121539,Normal Transaction
+TXN0231,2026-03-16,Cafe Coffee Day,Food,549.0,UPI,1,0.140784,Normal Transaction
+TXN0232,2026-03-17,Ola Auto / Mini Ride,Travel,439.0,UPI,1,0.106375,Normal Transaction
+TXN0233,2026-03-18,Home Essentials & Decor,Shopping,909.0,Credit Card,1,0.084281,Normal Transaction
+TXN0234,2026-03-18,IRCTC Train Ticket,Travel,2288.25,Debit Card,1,0.053442,Normal Transaction
+TXN0236,2026-03-19,Society Maintenance Charges,Bills,1935.0,Debit Card,1,0.067543,Normal Transaction
+TXN0237,2026-03-19,Footwear Store Purchase,Shopping,2935.4,Debit Card,1,0.074642,Normal Transaction
+TXN0238,2026-03-20,BookMyShow Movie Tickets,Entertainment,815.0,Credit Card,1,0.092688,Normal Transaction
+TXN0239,2026-03-20,Gym Monthly Membership,Others,2273.0,Debit Card,1,0.071792,Normal Transaction
+TXN0240,2026-03-21,Birthday Gift for Friend,Others,2078.0,UPI,1,0.047507,Normal Transaction
+TXN0241,2026-03-21,Mobile Phone Case & Charger,Shopping,1337.0,Debit Card,1,0.054355,Normal Transaction
+TXN0242,2026-03-21,Ola Auto / Mini Ride,Travel,601.22,UPI,1,0.058561,Normal Transaction
+TXN0243,2026-03-21,Uber Cab Ride,Travel,478.0,Debit Card,1,0.048683,Normal Transaction
+TXN0244,2026-03-22,LPG Gas Cylinder Refill,Bills,993.0,UPI,1,0.033938,Normal Transaction
+TXN0245,2026-03-22,Personal Care & Toiletries,Shopping,330.0,Debit Card,1,0.057601,Normal Transaction
+TXN0247,2026-03-23,Amazon Prime Subscription,Entertainment,440.0,UPI,1,0.119408,Normal Transaction
+TXN0248,2026-03-23,Dental Checkup & Cleaning,Healthcare,1824.0,UPI,1,0.097728,Normal Transaction
+TXN0249,2026-03-24,Project Hardware Components,Education,2066.0,Debit Card,1,0.074126,Normal Transaction
+TXN0250,2026-03-24,Bakery & Breakfast,Food,296.0,Cash,1,0.085268,Normal Transaction
+TXN0251,2026-03-25,Local Restaurant Dinner,Food,1798.0,UPI,1,0.08858,Normal Transaction
+TXN0253,2026-03-26,Local Restaurant Dinner,Food,1165.0,UPI,1,0.118364,Normal Transaction
+TXN0254,2026-03-26,City Bus Ticket,Travel,72.0,UPI,1,0.086013,Normal Transaction
+TXN0255,2026-03-26,IRCTC Train Ticket,Travel,1004.0,UPI,1,0.087064,Normal Transaction
+TXN0256,2026-03-26,Two-Wheeler Parking Fee,Travel,35.91,Cash,1,0.04772,Normal Transaction
+TXN0257,2026-03-27,Gaming Store Purchase,Entertainment,432.0,UPI,1,0.091983,Normal Transaction
+TXN0258,2026-03-27,Home Essentials & Decor,Shopping,2851.0,Credit Card,1,0.0408,Normal Transaction
+TXN0259,2026-03-28,Electricity Bill Payment,Bills,3118.93,UPI,-1,-0.005012,Unusual Transaction
+TXN0260,2026-03-28,Fresh Fruits & Vegetables,Food,516.0,UPI,1,0.083093,Normal Transaction
+TXN0261,2026-03-28,College Canteen Lunch,Food,131.0,UPI,1,0.073856,Normal Transaction
+TXN0262,2026-03-28,Cafe Coffee Day,Food,511.0,UPI,1,0.083093,Normal Transaction
+TXN0263,2026-03-28,Zomato Dinner Order,Food,400.0,UPI,1,0.08203,Normal Transaction
+TXN0265,2026-03-29,Doctor Consultation Fee,Healthcare,369.0,UPI,1,0.055418,Normal Transaction
+TXN0266,2026-03-29,Stationery & Notebooks,Shopping,723.0,Cash,1,0.019051,Normal Transaction
+TXN0267,2026-03-29,Stationery & Notebooks,Shopping,322.0,Cash,1,0.019807,Normal Transaction
+TXN0268,2026-03-29,Petrol Pump Fuel Refill,Travel,1127.83,Debit Card,1,0.032518,Normal Transaction
+TXN0269,2026-03-30,BookMyShow Movie Tickets,Entertainment,527.0,Credit Card,1,0.078305,Normal Transaction
+TXN0270,2026-03-30,College Canteen Lunch,Food,206.0,UPI,1,0.098371,Normal Transaction
+TXN0271,2026-03-30,Gym Monthly Membership,Others,1662.11,Credit Card,1,0.059787,Normal Transaction
+TXN0272,2026-03-31,Amazon Prime Subscription,Entertainment,848.0,Credit Card,1,0.063785,Normal Transaction
+TXN0273,2026-03-31,Badminton Court Booking,Entertainment,765.69,Cash,1,0.037285,Normal Transaction
+TXN0274,2026-04-01,Amazon Prime Subscription,Entertainment,1498.25,Credit Card,1,0.064694,Normal Transaction
+TXN0275,2026-04-01,Bakery & Breakfast,Food,230.0,Cash,1,0.051036,Normal Transaction
+TXN0276,2026-04-01,College Canteen Lunch,Food,179.0,UPI,1,0.090867,Normal Transaction
+TXN0277,2026-04-01,Swiggy Food Delivery,Food,556.0,UPI,1,0.095107,Normal Transaction
+TXN0278,2026-04-01,Personal Care & Toiletries,Shopping,298.0,UPI,1,0.056285,Normal Transaction
+TXN0279,2026-04-01,IRCTC Train Ticket,Travel,1748.0,Credit Card,1,0.030683,Normal Transaction
+TXN0281,2026-04-02,Badminton Court Booking,Entertainment,425.83,UPI,1,0.11067,Normal Transaction
+TXN0282,2026-04-02,Swiggy Food Delivery,Food,443.86,UPI,1,0.12133,Normal Transaction
+TXN0283,2026-04-03,Monthly Hostel / PG Rent,Bills,9500.0,UPI,-1,-0.01447,Unusual Transaction
+TXN0284,2026-04-03,Fresh Fruits & Vegetables,Food,366.0,Cash,1,0.065324,Normal Transaction
+TXN0285,2026-04-04,Amazon Prime Subscription,Entertainment,619.0,Credit Card,1,0.053334,Normal Transaction
+TXN0286,2026-04-04,College Canteen Lunch,Food,216.0,UPI,1,0.074219,Normal Transaction
+TXN0287,2026-04-05,Stand-up Comedy Show Ticket,Entertainment,1036.75,Credit Card,1,0.047979,Normal Transaction
+TXN0288,2026-04-05,Auto Rickshaw Ride,Travel,78.14,Cash,1,0.015052,Normal Transaction
+TXN0289,2026-04-05,Two-Wheeler Parking Fee,Travel,75.0,Cash,1,0.015052,Normal Transaction
+TXN0290,2026-04-06,College Canteen Lunch,Food,168.36,UPI,1,0.131249,Normal Transaction
+TXN0291,2026-04-06,Mobile Phone Case & Charger,Shopping,372.0,Debit Card,1,0.093733,Normal Transaction
+TXN0292,2026-04-06,FASTag Toll Recharge,Travel,707.0,UPI,1,0.098965,Normal Transaction
+TXN0293,2026-04-07,Bakery & Breakfast,Food,343.0,UPI,1,0.139493,Normal Transaction
+TXN0294,2026-04-08,Cloud Lab & Coding Subscription,Education,1669.0,Credit Card,1,0.072764,Normal Transaction
+TXN0295,2026-04-08,DMart Supermarket Groceries,Food,1142.0,UPI,1,0.120768,Normal Transaction
+TXN0296,2026-04-08,Zudio Clothing Store,Shopping,1538.0,Credit Card,1,0.082332,Normal Transaction
+TXN0297,2026-04-10,Project Hardware Components,Education,2170.0,UPI,1,0.075777,Normal Transaction
+TXN0298,2026-04-10,Fresh Fruits & Vegetables,Food,304.93,Cash,1,0.081889,Normal Transaction
+TXN0299,2026-04-10,Intercity Volvo Bus Ticket,Travel,1454.0,Net Banking,1,0.060118,Normal Transaction
+TXN0300,2026-04-12,Reference Textbooks Purchase,Education,1415.03,Debit Card,1,0.041406,Normal Transaction
+TXN0301,2026-04-12,Chai & Snacks Stall,Food,43.0,UPI,1,0.079607,Normal Transaction
+TXN0302,2026-04-13,LPG Gas Cylinder Refill,Bills,916.0,UPI,1,0.097458,Normal Transaction
+TXN0303,2026-04-13,Udemy Online Course,Education,1143.2,Credit Card,1,0.096417,Normal Transaction
+TXN0304,2026-04-13,Coursera Certification Fee,Education,3051.0,Debit Card,1,0.070594,Normal Transaction
+TXN0305,2026-04-13,Zudio Clothing Store,Shopping,1941.0,UPI,1,0.096508,Normal Transaction
+TXN0306,2026-04-14,Broadband Wi-Fi Bill,Bills,943.0,Net Banking,1,0.083837,Normal Transaction
+TXN0307,2026-04-14,Society Maintenance Charges,Bills,1603.82,Net Banking,1,0.075654,Normal Transaction
+TXN0308,2026-04-14,Project Hardware Components,Education,1488.0,UPI,1,0.105296,Normal Transaction
+TXN0309,2026-04-14,Blinkit Grocery Order,Food,1021.0,UPI,1,0.142671,Normal Transaction
+TXN0310,2026-04-14,Optical Store / Spectacles,Healthcare,2830.04,Credit Card,1,0.079277,Normal Transaction
+TXN0311,2026-04-14,Uber Cab Ride,Travel,732.72,Debit Card,1,0.099412,Normal Transaction
+TXN0312,2026-04-15,Fresh Fruits & Vegetables,Food,249.32,UPI,1,0.125309,Normal Transaction
+TXN0313,2026-04-16,Metro Card Recharge,Travel,798.14,Debit Card,1,0.096093,Normal Transaction
+TXN0314,2026-04-17,Jio / Airtel Mobile Recharge,Bills,767.0,UPI,1,0.07436,Normal Transaction
+TXN0315,2026-04-17,Fresh Fruits & Vegetables,Food,210.91,Cash,1,0.086111,Normal Transaction
+TXN0316,2026-04-17,Petrol Pump Fuel Refill,Travel,2129.54,UPI,1,0.070461,Normal Transaction
+TXN0317,2026-04-18,Apollo Pharmacy Medicines,Healthcare,831.75,Cash,1,0.039686,Normal Transaction
+TXN0318,2026-04-18,City Bus Ticket,Travel,101.0,Cash,1,0.01802,Normal Transaction
+TXN0319,2026-04-19,Blinkit Grocery Order,Food,851.0,Debit Card,1,0.074981,Normal Transaction
+TXN0320,2026-04-19,Myntra Apparel Purchase,Shopping,3150.91,Credit Card,1,0.032037,Normal Transaction
+TXN0321,2026-04-20,Society Maintenance Charges,Bills,2276.0,UPI,1,0.068709,Normal Transaction
+TXN0322,2026-04-20,Uber Cab Ride,Travel,211.0,Debit Card,1,0.088753,Normal Transaction
+TXN0323,2026-04-20,IRCTC Train Ticket,Travel,773.0,Debit Card,1,0.088732,Normal Transaction
+TXN0325,2026-04-21,Cafe Coffee Day,Food,342.08,UPI,1,0.135464,Normal Transaction
+TXN0326,2026-04-21,Ola Auto / Mini Ride,Travel,312.5,UPI,1,0.1025,Normal Transaction
+TXN0329,2026-04-23,Vitamins & Supplements,Healthcare,1065.0,UPI,1,0.113737,Normal Transaction
+TXN0331,2026-04-24,DTH / Cable TV Recharge,Bills,456.0,Credit Card,1,0.041708,Normal Transaction
+TXN0332,2026-04-24,Fresh Fruits & Vegetables,Food,366.0,Cash,1,0.078089,Normal Transaction
+TXN0333,2026-04-24,Local Restaurant Dinner,Food,839.0,Credit Card,1,0.103864,Normal Transaction
+TXN0334,2026-04-24,Blinkit Grocery Order,Food,899.0,Debit Card,1,0.100767,Normal Transaction
+TXN0335,2026-04-25,College Exam Registration Fee,Education,2461.0,Debit Card,1,0.024116,Normal Transaction
+TXN0336,2026-04-25,Bakery & Breakfast,Food,304.0,Cash,1,0.039235,Normal Transaction
+TXN0337,2026-04-26,Salon / Haircut Service,Others,300.0,Cash,1,0.032943,Normal Transaction
+TXN0338,2026-04-26,Miscellaneous Household Item,Others,433.0,Cash,1,0.035266,Normal Transaction
+TXN0339,2026-04-27,Stand-up Comedy Show Ticket,Entertainment,915.26,UPI,1,0.109068,Normal Transaction
+TXN0340,2026-04-27,Swiggy Food Delivery,Food,185.0,UPI,1,0.119289,Normal Transaction
+TXN0341,2026-04-27,Flipkart Electronics Accessories,Shopping,2636.0,UPI,1,0.065571,Normal Transaction
+TXN0342,2026-04-29,Zomato Dinner Order,Food,978.0,Debit Card,1,0.074486,Normal Transaction
+TXN0343,2026-04-29,Fresh Fruits & Vegetables,Food,545.0,Cash,1,0.046826,Normal Transaction
+TXN0344,2026-04-30,Zomato Dinner Order,Food,955.0,Debit Card,1,0.081066,Normal Transaction
+TXN0345,2026-05-01,Stationery & Notebooks,Shopping,695.85,Cash,1,0.030118,Normal Transaction
+TXN0346,2026-05-01,Two-Wheeler Parking Fee,Travel,85.0,UPI,1,0.061088,Normal Transaction
+TXN0348,2026-05-02,College Canteen Lunch,Food,179.0,UPI,1,0.062136,Normal Transaction
+TXN0349,2026-05-03,Vitamins & Supplements,Healthcare,1038.0,UPI,1,0.057703,Normal Transaction
+TXN0350,2026-05-03,Dental Checkup & Cleaning,Healthcare,1613.0,UPI,1,0.04732,Normal Transaction
+TXN0351,2026-05-03,Uber Cab Ride,Travel,744.15,UPI,1,0.050674,Normal Transaction
+TXN0352,2026-05-04,Home Security Deposit Top-Up,Bills,34000.0,Net Banking,-1,-0.047893,Unusual Transaction
+TXN0353,2026-05-04,Monthly Hostel / PG Rent,Bills,9500.0,Net Banking,1,0.014307,Normal Transaction
+TXN0354,2026-05-04,Uber Cab Ride,Travel,452.0,UPI,1,0.104368,Normal Transaction
+TXN0355,2026-05-04,FASTag Toll Recharge,Travel,523.0,UPI,1,0.105163,Normal Transaction
+TXN0356,2026-05-05,Workshop / Hackathon Fee,Education,315.5,UPI,1,0.107922,Normal Transaction
+TXN0357,2026-05-05,Bowling / Arcade Outing,Entertainment,702.0,UPI,1,0.129842,Normal Transaction
+TXN0358,2026-05-05,YouTube Premium Plan,Entertainment,180.0,Credit Card,1,0.114084,Normal Transaction
+TXN0359,2026-05-05,College Canteen Lunch,Food,179.13,UPI,1,0.134133,Normal Transaction
+TXN0360,2026-05-05,Diagnostic Lab Blood Test,Healthcare,1274.0,Credit Card,1,0.106595,Normal Transaction
+TXN0361,2026-05-06,Zomato Dinner Order,Food,638.0,UPI,1,0.123544,Normal Transaction
+TXN0362,2026-05-07,Photocopy & Lab Printouts,Education,183.0,Cash,1,0.072124,Normal Transaction
+TXN0363,2026-05-07,Spotify Premium Renewal,Entertainment,163.0,UPI,1,0.130548,Normal Transaction
+TXN0364,2026-05-07,Uber Cab Ride,Travel,490.0,UPI,1,0.114799,Normal Transaction
+TXN0365,2026-05-07,Intercity Volvo Bus Ticket,Travel,1912.0,Net Banking,1,0.070782,Normal Transaction
+TXN0366,2026-05-08,Gym Monthly Membership,Others,1184.0,UPI,1,0.097976,Normal Transaction
+TXN0367,2026-05-09,College Canteen Lunch,Food,137.0,Cash,1,0.04666,Normal Transaction
+TXN0368,2026-05-09,Diagnostic Lab Blood Test,Healthcare,1576.0,Credit Card,1,0.064121,Normal Transaction
+TXN0369,2026-05-09,IRCTC Train Ticket,Travel,910.3,UPI,1,0.063016,Normal Transaction
+TXN0370,2026-05-10,Fresh Fruits & Vegetables,Food,479.0,Cash,1,0.054152,Normal Transaction
+TXN0371,2026-05-10,Amazon Online Order,Shopping,2573.0,UPI,1,0.040596,Normal Transaction
+TXN0372,2026-05-10,IRCTC Train Ticket,Travel,1033.0,Debit Card,1,0.062019,Normal Transaction
+TXN0373,2026-05-11,Broadband Wi-Fi Bill,Bills,943.0,Net Banking,1,0.07865,Normal Transaction
+TXN0374,2026-05-11,Bakery & Breakfast,Food,273.0,Cash,1,0.105216,Normal Transaction
+TXN0375,2026-05-11,Local Restaurant Dinner,Food,632.72,UPI,1,0.144064,Normal Transaction
+TXN0376,2026-05-11,Cafe Coffee Day,Food,585.0,Credit Card,1,0.131339,Normal Transaction
+TXN0377,2026-05-11,College Canteen Lunch,Food,166.09,UPI,1,0.139033,Normal Transaction
+TXN0378,2026-05-12,Fresh Fruits & Vegetables,Food,366.86,UPI,1,0.147409,Normal Transaction
+TXN0379,2026-05-12,Personal Care & Toiletries,Shopping,793.0,UPI,1,0.118756,Normal Transaction
+TXN0380,2026-05-12,Metro Card Recharge,Travel,755.76,UPI,1,0.113293,Normal Transaction
+TXN0381,2026-05-13,Dental Checkup & Cleaning,Healthcare,1151.0,UPI,1,0.113858,Normal Transaction
+TXN0382,2026-05-13,Salon / Haircut Service,Others,319.0,Debit Card,1,0.100308,Normal Transaction
+TXN0383,2026-05-14,Badminton Court Booking,Entertainment,494.0,UPI,1,0.136788,Normal Transaction
+TXN0384,2026-05-14,Blinkit Grocery Order,Food,1321.0,Debit Card,1,0.127084,Normal Transaction
+TXN0385,2026-05-14,Optical Store / Spectacles,Healthcare,2004.0,Cash,1,0.070942,Normal Transaction
+TXN0386,2026-05-14,Optical Store / Spectacles,Healthcare,1762.0,UPI,1,0.111448,Normal Transaction
+TXN0387,2026-05-14,Myntra Apparel Purchase,Shopping,1569.1,Net Banking,1,0.085812,Normal Transaction
+TXN0388,2026-05-15,Vitamins & Supplements,Healthcare,1578.0,Debit Card,1,0.100814,Normal Transaction
+TXN0389,2026-05-15,Diagnostic Lab Blood Test,Healthcare,1403.0,UPI,1,0.108698,Normal Transaction
+TXN0390,2026-05-16,Gym Monthly Membership,Others,2396.0,Credit Card,1,0.048974,Normal Transaction
+TXN0391,2026-05-17,Dental Checkup & Cleaning,Healthcare,1046.0,Debit Card,1,0.074115,Normal Transaction
+TXN0392,2026-05-18,Library Membership Renewal,Education,1377.0,UPI,1,0.112604,Normal Transaction
+TXN0393,2026-05-18,Chai & Snacks Stall,Food,72.78,UPI,1,0.142808,Normal Transaction
+TXN0394,2026-05-18,Chai & Snacks Stall,Food,104.0,UPI,1,0.14299,Normal Transaction
+TXN0396,2026-05-19,DMart Supermarket Groceries,Food,1518.0,Credit Card,1,0.122597,Normal Transaction
+TXN0397,2026-05-20,Library Membership Renewal,Education,1113.0,UPI,1,0.099443,Normal Transaction
+TXN0398,2026-05-21,College Canteen Lunch,Food,104.0,Cash,1,0.099289,Normal Transaction
+TXN0399,2026-05-21,Swiggy Food Delivery,Food,830.0,UPI,1,0.140523,Normal Transaction
+TXN0400,2026-05-22,Chai & Snacks Stall,Food,157.0,UPI,1,0.124843,Normal Transaction
+TXN0401,2026-05-22,Auto Rickshaw Ride,Travel,151.79,Cash,1,0.047689,Normal Transaction
+TXN0402,2026-05-23,DTH / Cable TV Recharge,Bills,453.0,Credit Card,1,0.032277,Normal Transaction
+TXN0403,2026-05-23,Udemy Online Course,Education,480.77,Credit Card,1,0.062049,Normal Transaction
+TXN0404,2026-05-23,Cafe Coffee Day,Food,240.0,Credit Card,1,0.085284,Normal Transaction
+TXN0405,2026-05-23,Miscellaneous Household Item,Others,403.6,Cash,1,0.042482,Normal Transaction
+TXN0406,2026-05-23,Amazon Online Order,Shopping,1689.71,UPI,1,0.052856,Normal Transaction
+TXN0407,2026-05-24,Jio / Airtel Mobile Recharge,Bills,507.01,UPI,1,0.035887,Normal Transaction
+TXN0408,2026-05-24,Electricity Bill Payment,Bills,2818.0,Credit Card,-1,-0.008594,Unusual Transaction
+TXN0409,2026-05-24,Salon / Haircut Service,Others,858.99,UPI,1,0.071295,Normal Transaction
+TXN0410,2026-05-24,Birthday Gift for Friend,Others,644.11,Credit Card,1,0.065578,Normal Transaction
+TXN0411,2026-05-24,Mobile Phone Case & Charger,Shopping,308.86,UPI,1,0.075163,Normal Transaction
+TXN0412,2026-05-24,Petrol Pump Fuel Refill,Travel,1428.0,Credit Card,1,0.042202,Normal Transaction
+TXN0413,2026-05-26,Dental Checkup & Cleaning,Healthcare,1328.0,Cash,1,0.062557,Normal Transaction
+TXN0414,2026-05-27,Gym Monthly Membership,Others,1895.0,UPI,1,0.065762,Normal Transaction
+TXN0415,2026-05-27,Myntra Apparel Purchase,Shopping,3139.0,Credit Card,1,0.037381,Normal Transaction
+TXN0416,2026-05-28,Reference Textbooks Purchase,Education,1303.46,UPI,1,0.081357,Normal Transaction
+TXN0417,2026-05-28,Library Membership Renewal,Education,1184.48,UPI,1,0.086888,Normal Transaction
+TXN0418,2026-05-28,Zudio Clothing Store,Shopping,1945.61,Credit Card,1,0.06391,Normal Transaction
+TXN0419,2026-05-29,Photocopy & Lab Printouts,Education,250.0,UPI,1,0.066935,Normal Transaction
+TXN0420,2026-05-29,Amazon Prime Subscription,Entertainment,698.0,Credit Card,1,0.083319,Normal Transaction
+TXN0421,2026-05-29,Stationery & Notebooks,Shopping,522.0,UPI,1,0.084672,Normal Transaction
+TXN0422,2026-05-30,DMart Supermarket Groceries,Food,820.0,Credit Card,1,0.060183,Normal Transaction
+TXN0423,2026-05-30,Swiggy Food Delivery,Food,424.0,UPI,1,0.071411,Normal Transaction
+TXN0424,2026-05-30,Mobile Phone Case & Charger,Shopping,1274.0,UPI,1,0.043819,Normal Transaction
+TXN0425,2026-05-31,Zomato Dinner Order,Food,600.0,Debit Card,1,0.04703,Normal Transaction
+TXN0426,2026-05-31,Gym Monthly Membership,Others,1990.15,Credit Card,1,0.020336,Normal Transaction
+TXN0427,2026-05-31,Amazon Online Order,Shopping,415.0,UPI,1,0.049748,Normal Transaction
+TXN0429,2026-06-01,Coursera Certification Fee,Education,2282.0,Credit Card,1,0.051176,Normal Transaction
+TXN0430,2026-06-01,Gaming Store Purchase,Entertainment,691.0,Debit Card,1,0.09981,Normal Transaction
+TXN0431,2026-06-01,Chai & Snacks Stall,Food,58.48,Cash,1,0.066923,Normal Transaction
+TXN0432,2026-06-01,FASTag Toll Recharge,Travel,864.12,UPI,1,0.08036,Normal Transaction
+TXN0433,2026-06-02,Blinkit Grocery Order,Food,1332.0,UPI,1,0.110111,Normal Transaction
+TXN0434,2026-06-02,Fresh Fruits & Vegetables,Food,236.55,UPI,1,0.125171,Normal Transaction
+TXN0435,2026-06-02,Metro Card Recharge,Travel,734.27,Debit Card,1,0.074717,Normal Transaction
+TXN0436,2026-06-02,Petrol Pump Fuel Refill,Travel,1455.0,UPI,1,0.073547,Normal Transaction
+TXN0437,2026-06-03,Local Restaurant Dinner,Food,754.0,Credit Card,1,0.09927,Normal Transaction
+TXN0438,2026-06-03,Bakery & Breakfast,Food,96.0,UPI,1,0.107106,Normal Transaction
+TXN0439,2026-06-03,Doctor Consultation Fee,Healthcare,879.94,UPI,1,0.10034,Normal Transaction
+TXN0440,2026-06-03,Myntra Apparel Purchase,Shopping,969.0,Debit Card,1,0.082992,Normal Transaction
+TXN0441,2026-06-04,Monthly Hostel / PG Rent,Bills,9500.0,Net Banking,1,0.008294,Normal Transaction
+TXN0442,2026-06-04,Metro Card Recharge,Travel,309.0,UPI,1,0.107839,Normal Transaction
+TXN0443,2026-06-05,Water Utility Bill,Bills,398.88,Debit Card,1,0.058173,Normal Transaction
+TXN0444,2026-06-05,Cafe Coffee Day,Food,244.22,UPI,1,0.119075,Normal Transaction
+TXN0445,2026-06-05,Ola Auto / Mini Ride,Travel,510.0,Debit Card,1,0.085917,Normal Transaction
+TXN0446,2026-06-05,Two-Wheeler Parking Fee,Travel,89.34,Cash,1,0.052192,Normal Transaction
+TXN0448,2026-06-06,Zudio Clothing Store,Shopping,810.63,Credit Card,1,0.060607,Normal Transaction
+TXN0449,2026-06-07,Gaming Store Purchase,Entertainment,641.0,UPI,1,0.075116,Normal Transaction
+TXN0450,2026-06-07,Diagnostic Lab Blood Test,Healthcare,1775.0,Debit Card,1,0.050472,Normal Transaction
+TXN0451,2026-06-08,Broadband Wi-Fi Bill,Bills,943.0,UPI,1,0.093077,Normal Transaction
+TXN0452,2026-06-08,Udemy Online Course,Education,553.15,Credit Card,1,0.100251,Normal Transaction
+TXN0453,2026-06-08,BookMyShow Movie Tickets,Entertainment,862.0,UPI,1,0.13095,Normal Transaction
+TXN0454,2026-06-08,Gaming Store Purchase,Entertainment,882.0,Debit Card,1,0.124108,Normal Transaction
+TXN0455,2026-06-08,Personal Care & Toiletries,Shopping,802.83,Cash,1,0.070985,Normal Transaction
+TXN0456,2026-06-09,Bakery & Breakfast,Food,117.0,Cash,1,0.108582,Normal Transaction
+TXN0457,2026-06-09,College Canteen Lunch,Food,90.0,Cash,1,0.107786,Normal Transaction
+TXN0458,2026-06-09,Chai & Snacks Stall,Food,153.0,UPI,1,0.142405,Normal Transaction
+TXN0459,2026-06-09,Bakery & Breakfast,Food,244.0,Cash,1,0.110859,Normal Transaction
+TXN0460,2026-06-09,Personal Care & Toiletries,Shopping,580.14,UPI,1,0.119717,Normal Transaction
+TXN0461,2026-06-10,Udemy Online Course,Education,670.0,Debit Card,1,0.090163,Normal Transaction
+TXN0462,2026-06-10,Flipkart Electronics Accessories,Shopping,1367.51,Credit Card,1,0.096231,Normal Transaction
+TXN0463,2026-06-10,Amazon Online Order,Shopping,2697.0,Credit Card,1,0.065287,Normal Transaction
+TXN0464,2026-06-10,Petrol Pump Fuel Refill,Travel,941.0,UPI,1,0.08956,Normal Transaction
+TXN0465,2026-06-10,Auto Rickshaw Ride,Travel,88.93,Cash,1,0.058543,Normal Transaction
+TXN0466,2026-06-11,Badminton Court Booking,Entertainment,826.0,UPI,1,0.133449,Normal Transaction
+TXN0467,2026-06-11,City Bus Ticket,Travel,33.0,UPI,1,0.110752,Normal Transaction
+TXN0469,2026-06-12,Courier & Parcel Charges,Others,458.0,Cash,1,0.079987,Normal Transaction
+TXN0470,2026-06-12,Personal Care & Toiletries,Shopping,448.22,Credit Card,1,0.099864,Normal Transaction
+TXN0471,2026-06-12,Petrol Pump Fuel Refill,Travel,1606.0,UPI,1,0.086737,Normal Transaction
+TXN0472,2026-06-12,Intercity Volvo Bus Ticket,Travel,2040.0,Credit Card,1,0.066742,Normal Transaction
+TXN0474,2026-06-13,Personal Care & Toiletries,Shopping,382.0,UPI,1,0.072103,Normal Transaction
+TXN0475,2026-06-13,Uber Cab Ride,Travel,813.0,Credit Card,1,0.06036,Normal Transaction
+TXN0476,2026-06-14,Home Appliance - Split AC,Shopping,39700.0,Debit Card,-1,-0.047207,Unusual Transaction
+TXN0477,2026-06-15,Flipkart Electronics Accessories,Shopping,1119.91,UPI,1,0.120867,Normal Transaction
+TXN0478,2026-06-15,IRCTC Train Ticket,Travel,1728.0,UPI,1,0.101332,Normal Transaction
+TXN0479,2026-06-16,BookMyShow Movie Tickets,Entertainment,706.39,UPI,1,0.138504,Normal Transaction
+TXN0480,2026-06-16,Bakery & Breakfast,Food,266.0,Cash,1,0.11431,Normal Transaction
+TXN0481,2026-06-16,College Canteen Lunch,Food,78.0,UPI,1,0.146436,Normal Transaction
+TXN0482,2026-06-16,FASTag Toll Recharge,Travel,654.0,UPI,1,0.12029,Normal Transaction
+TXN0483,2026-06-17,Society Maintenance Charges,Bills,1389.81,UPI,1,0.08635,Normal Transaction
+TXN0484,2026-06-17,Badminton Court Booking,Entertainment,508.49,Debit Card,1,0.105394,Normal Transaction
+TXN0485,2026-06-17,Personal Care & Toiletries,Shopping,583.0,Cash,1,0.073069,Normal Transaction
+TXN0486,2026-06-18,Fresh Fruits & Vegetables,Food,216.0,UPI,1,0.145873,Normal Transaction
+TXN0487,2026-06-18,Blinkit Grocery Order,Food,258.55,Credit Card,1,0.128157,Normal Transaction
+TXN0488,2026-06-19,BookMyShow Movie Tickets,Entertainment,551.0,UPI,1,0.116116,Normal Transaction
+TXN0489,2026-06-19,Cafe Coffee Day,Food,278.0,UPI,1,0.128486,Normal Transaction
+TXN0490,2026-06-19,Blinkit Grocery Order,Food,1188.0,Credit Card,1,0.111711,Normal Transaction
+TXN0491,2026-06-19,Home Essentials & Decor,Shopping,781.63,Debit Card,1,0.102228,Normal Transaction
+TXN0492,2026-06-19,Footwear Store Purchase,Shopping,2374.0,Credit Card,1,0.076945,Normal Transaction
+TXN0493,2026-06-20,DMart Supermarket Groceries,Food,579.0,Credit Card,1,0.091701,Normal Transaction
+TXN0494,2026-06-23,Electricity Bill Payment,Bills,823.0,Debit Card,1,0.089496,Normal Transaction
+TXN0495,2026-06-23,Cloud Lab & Coding Subscription,Education,588.03,Debit Card,1,0.106091,Normal Transaction
+TXN0496,2026-06-23,Badminton Court Booking,Entertainment,720.98,UPI,1,0.125495,Normal Transaction
+TXN0497,2026-06-23,Spotify Premium Renewal,Entertainment,133.0,Debit Card,1,0.115288,Normal Transaction
+TXN0498,2026-06-24,Local Restaurant Dinner,Food,467.0,Cash,1,0.070262,Normal Transaction
+TXN0499,2026-06-24,Flipkart Electronics Accessories,Shopping,2145.0,Debit Card,1,0.066749,Normal Transaction
+TXN0502,2026-06-25,Local Restaurant Dinner,Food,1365.0,UPI,1,0.118119,Normal Transaction
+TXN0503,2026-06-26,Zomato Dinner Order,Food,556.8,Credit Card,1,0.10671,Normal Transaction
+TXN0504,2026-06-27,Workshop / Hackathon Fee,Education,796.0,UPI,1,0.053709,Normal Transaction
+TXN0505,2026-06-27,Gaming Store Purchase,Entertainment,1055.0,Credit Card,1,0.061769,Normal Transaction
+TXN0506,2026-06-28,Bowling / Arcade Outing,Entertainment,826.0,Credit Card,1,0.053125,Normal Transaction
+TXN0507,2026-06-28,Swiggy Food Delivery,Food,466.45,Debit Card,1,0.060684,Normal Transaction
+TXN0508,2026-06-28,Petrol Pump Fuel Refill,Travel,752.0,UPI,1,0.055929,Normal Transaction
+TXN0509,2026-06-29,Cloud Lab & Coding Subscription,Education,1041.84,Credit Card,1,0.069863,Normal Transaction
+TXN0510,2026-06-29,College Canteen Lunch,Food,192.0,Cash,1,0.079172,Normal Transaction
+TXN0511,2026-06-29,DMart Supermarket Groceries,Food,1746.0,UPI,1,0.09891,Normal Transaction
+TXN0512,2026-06-30,Blinkit Grocery Order,Food,1221.0,UPI,1,0.099192,Normal Transaction
+TXN0513,2026-06-30,Fresh Fruits & Vegetables,Food,341.0,Cash,1,0.068311,Normal Transaction
+TXN0514,2026-06-30,Doctor Consultation Fee,Healthcare,409.19,UPI,1,0.096808,Normal Transaction
+TXN0515,2026-06-30,Auto Rickshaw Ride,Travel,102.0,UPI,1,0.072431,Normal Transaction
+TXN0516,2026-06-30,Auto Rickshaw Ride,Travel,182.26,UPI,1,0.074169,Normal Transaction
+TXN0517,2026-07-01,Netflix Monthly Subscription,Entertainment,489.0,Debit Card,1,0.076223,Normal Transaction
+TXN0518,2026-07-01,Petrol Pump Fuel Refill,Travel,1925.0,Cash,1,0.008209,Normal Transaction
+TXN0520,2026-07-02,Zomato Dinner Order,Food,847.0,UPI,1,0.123841,Normal Transaction
+TXN0521,2026-07-02,Bank SMS / Annual Card Fee,Others,361.0,Credit Card,1,0.087804,Normal Transaction
+TXN0522,2026-07-02,Myntra Apparel Purchase,Shopping,1915.0,Debit Card,1,0.073702,Normal Transaction
+TXN0523,2026-07-02,City Bus Ticket,Travel,61.0,Cash,1,0.055247,Normal Transaction
+TXN0525,2026-07-03,Society Maintenance Charges,Bills,1436.0,Net Banking,1,0.033468,Normal Transaction
+TXN0526,2026-07-03,Doctor Consultation Fee,Healthcare,529.0,UPI,1,0.101578,Normal Transaction
+TXN0527,2026-07-03,Home Essentials & Decor,Shopping,2337.0,UPI,1,0.065737,Normal Transaction
+TXN0528,2026-07-03,Auto Rickshaw Ride,Travel,147.0,Cash,1,0.043593,Normal Transaction
+TXN0529,2026-07-04,Project Hardware Components,Education,634.0,UPI,1,0.050218,Normal Transaction
+TXN0530,2026-07-04,Vitamins & Supplements,Healthcare,354.0,Debit Card,1,0.065835,Normal Transaction
+TXN0531,2026-07-04,Gym Monthly Membership,Others,1905.0,Debit Card,1,0.045005,Normal Transaction
+TXN0532,2026-07-04,Uber Cab Ride,Travel,510.0,UPI,1,0.062114,Normal Transaction
+TXN0533,2026-07-05,Monthly Hostel / PG Rent,Bills,9500.0,Net Banking,-1,-0.039494,Unusual Transaction
+TXN0534,2026-07-06,Udemy Online Course,Education,491.2,UPI,1,0.108496,Normal Transaction
+TXN0536,2026-07-07,Swiggy Food Delivery,Food,883.0,UPI,1,0.145631,Normal Transaction
+TXN0537,2026-07-07,IRCTC Train Ticket,Travel,1496.0,UPI,1,0.098178,Normal Transaction
+TXN0538,2026-07-08,Mobile Phone Case & Charger,Shopping,1610.0,Cash,1,0.055743,Normal Transaction
+TXN0539,2026-07-09,Swiggy Food Delivery,Food,235.0,UPI,1,0.143185,Normal Transaction
+TXN0540,2026-07-09,Zudio Clothing Store,Shopping,1472.0,UPI,1,0.113251,Normal Transaction
+TXN0541,2026-07-10,Mobile Phone Case & Charger,Shopping,411.0,UPI,1,0.103694,Normal Transaction
+TXN0542,2026-07-11,Workshop / Hackathon Fee,Education,267.0,UPI,1,0.064012,Normal Transaction
+TXN0543,2026-07-11,Bakery & Breakfast,Food,254.0,UPI,1,0.093552,Normal Transaction
+TXN0544,2026-07-11,Doctor Consultation Fee,Healthcare,989.0,Cash,1,0.042137,Normal Transaction
+TXN0546,2026-07-13,Coursera Certification Fee,Education,4087.0,UPI,1,0.061841,Normal Transaction
+TXN0547,2026-07-13,Cafe Coffee Day,Food,405.89,UPI,1,0.147057,Normal Transaction
+TXN0549,2026-07-14,Broadband Wi-Fi Bill,Bills,943.0,Net Banking,1,0.079844,Normal Transaction
+TXN0550,2026-07-14,Fresh Fruits & Vegetables,Food,150.0,Cash,1,0.114703,Normal Transaction
+TXN0551,2026-07-14,Apollo Pharmacy Medicines,Healthcare,774.0,Debit Card,1,0.128635,Normal Transaction
+TXN0552,2026-07-14,Salon / Haircut Service,Others,470.0,Debit Card,1,0.123805,Normal Transaction
+TXN0553,2026-07-14,Personal Care & Toiletries,Shopping,852.0,Credit Card,1,0.117783,Normal Transaction
+TXN0554,2026-07-15,College Canteen Lunch,Food,199.74,Cash,1,0.088583,Normal Transaction
+TXN0555,2026-07-15,Zomato Dinner Order,Food,755.0,UPI,1,0.136634,Normal Transaction
+TXN0556,2026-07-15,Amazon Online Order,Shopping,947.0,UPI,1,0.106922,Normal Transaction
+TXN0557,2026-07-15,Ola Auto / Mini Ride,Travel,100.0,UPI,1,0.093072,Normal Transaction
+TXN0558,2026-07-16,Coursera Certification Fee,Education,1409.0,Debit Card,1,0.102299,Normal Transaction
+TXN0559,2026-07-16,Laundry & Dry Cleaning,Others,323.45,Cash,1,0.096312,Normal Transaction
+TXN0560,2026-07-16,IRCTC Train Ticket,Travel,1246.0,Credit Card,1,0.094588,Normal Transaction
+TXN0561,2026-07-17,Jio / Airtel Mobile Recharge,Bills,728.02,UPI,1,0.07649,Normal Transaction
+TXN0562,2026-07-17,Fresh Fruits & Vegetables,Food,160.08,UPI,1,0.129926,Normal Transaction
+TXN0563,2026-07-17,Zudio Clothing Store,Shopping,1314.0,Credit Card,1,0.097522,Normal Transaction
+TXN0564,2026-07-17,FASTag Toll Recharge,Travel,393.0,Debit Card,1,0.094652,Normal Transaction
+TXN0565,2026-07-18,Udemy Online Course,Education,1021.0,Credit Card,1,0.060154,Normal Transaction
+TXN0566,2026-07-18,Amazon Prime Subscription,Entertainment,1287.0,Debit Card,1,0.074044,Normal Transaction
+TXN0567,2026-07-18,Swiggy Food Delivery,Food,262.0,UPI,1,0.094862,Normal Transaction
+TXN0568,2026-07-18,Zudio Clothing Store,Shopping,1120.0,UPI,1,0.07522,Normal Transaction
+TXN0569,2026-07-19,Stationery & Notebooks,Shopping,196.38,UPI,1,0.07843,Normal Transaction
+TXN0570,2026-07-20,Badminton Court Booking,Entertainment,400.39,Credit Card,1,0.118804,Normal Transaction
+TXN0571,2026-07-20,Gaming Store Purchase,Entertainment,1142.0,UPI,1,0.124748,Normal Transaction
+TXN0572,2026-07-20,Chai & Snacks Stall,Food,59.0,Cash,1,0.099452,Normal Transaction
+TXN0573,2026-07-20,Cafe Coffee Day,Food,431.0,Debit Card,1,0.129244,Normal Transaction
+TXN0574,2026-07-20,Chai & Snacks Stall,Food,175.0,Cash,1,0.102249,Normal Transaction
+TXN0575,2026-07-21,Badminton Court Booking,Entertainment,800.83,Cash,1,0.089338,Normal Transaction
+TXN0576,2026-07-21,Swiggy Food Delivery,Food,842.32,Debit Card,1,0.131501,Normal Transaction
+TXN0577,2026-07-21,Local Chemist Purchase,Healthcare,263.53,UPI,1,0.128831,Normal Transaction
+TXN0578,2026-07-22,Society Maintenance Charges,Bills,1853.0,UPI,1,0.070906,Normal Transaction
+TXN0579,2026-07-22,Reference Textbooks Purchase,Education,1381.0,Debit Card,1,0.07946,Normal Transaction
+TXN0580,2026-07-22,College Canteen Lunch,Food,219.0,UPI,1,0.120103,Normal Transaction
+TXN0581,2026-07-23,BookMyShow Movie Tickets,Entertainment,791.88,Credit Card,1,0.112675,Normal Transaction
+TXN0582,2026-07-23,Cafe Coffee Day,Food,281.65,Credit Card,1,0.119374,Normal Transaction
+TXN0583,2026-07-23,Stationery & Notebooks,Shopping,374.9,UPI,1,0.116097,Normal Transaction
+TXN0584,2026-07-24,DMart Supermarket Groceries,Food,2054.0,UPI,1,0.090909,Normal Transaction
+TXN0585,2026-07-24,City Bus Ticket,Travel,49.0,UPI,1,0.088411,Normal Transaction
+TXN0586,2026-07-25,Data Science Bootcamp Fee,Education,53600.0,Net Banking,-1,-0.081372,Unusual Transaction
+TXN0587,2026-07-25,Petrol Pump Fuel Refill,Travel,1810.0,Debit Card,1,0.042253,Normal Transaction
+TXN0588,2026-07-25,Uber Cab Ride,Travel,272.0,UPI,1,0.061323,Normal Transaction
+TXN0590,2026-07-26,IRCTC Train Ticket,Travel,1752.0,UPI,1,0.04505,Normal Transaction
+TXN0591,2026-07-27,Local Restaurant Dinner,Food,600.0,Debit Card,1,0.113875,Normal Transaction
+TXN0592,2026-07-27,Wedding Gift & Gold Coin Purchase,Others,41500.0,Debit Card,-1,-0.039513,Unusual Transaction
+TXN0593,2026-07-28,Bakery & Breakfast,Food,223.12,UPI,1,0.114979,Normal Transaction
+TXN0594,2026-07-28,Footwear Store Purchase,Shopping,1271.0,Credit Card,1,0.082693,Normal Transaction
+TXN0595,2026-07-28,Auto Rickshaw Ride,Travel,70.57,Cash,1,0.048001,Normal Transaction
+TXN0597,2026-07-29,Cloud Lab & Coding Subscription,Education,1557.0,Credit Card,1,0.042946,Normal Transaction
+TXN0598,2026-07-31,Zomato Dinner Order,Food,1129.85,Credit Card,1,0.072988,Normal Transaction
+TXN0599,2026-07-31,Gym Monthly Membership,Others,1317.0,Debit Card,1,0.061936,Normal Transaction
+TXN0600,2026-07-31,Stationery & Notebooks,Shopping,572.21,Debit Card,1,0.060922,Normal Transaction
+TXN0601,2026-07-31,IRCTC Train Ticket,Travel,1003.24,Credit Card,1,0.050287,Normal Transaction
+TXN0603,2026-08-02,Footwear Store Purchase,Shopping,2853.0,Credit Card,1,0.011567,Normal Transaction
+TXN0605,2026-08-03,College Canteen Lunch,Food,117.0,UPI,1,0.117519,Normal Transaction
+TXN0606,2026-08-03,Metro Card Recharge,Travel,279.77,Debit Card,1,0.090025,Normal Transaction
+TXN0607,2026-08-03,Auto Rickshaw Ride,Travel,97.0,UPI,1,0.088925,Normal Transaction
+TXN0608,2026-08-04,Monthly Hostel / PG Rent,Bills,9500.0,UPI,1,0.006449,Normal Transaction
+TXN0609,2026-08-04,Live Music Festival VIP Pass & Trip,Entertainment,27800.0,Credit Card,-1,-0.005714,Unusual Transaction
+TXN0610,2026-08-04,Stand-up Comedy Show Ticket,Entertainment,796.0,Debit Card,1,0.112911,Normal Transaction
+TXN0611,2026-08-04,Zudio Clothing Store,Shopping,1146.0,Credit Card,1,0.098373,Normal Transaction
+TXN0612,2026-08-04,IRCTC Train Ticket,Travel,1795.0,Credit Card,1,0.067098,Normal Transaction
+TXN0613,2026-08-05,Cafe Coffee Day,Food,542.68,UPI,1,0.114839,Normal Transaction
+TXN0614,2026-08-07,Petrol Pump Fuel Refill,Travel,783.0,Debit Card,1,0.088442,Normal Transaction
+TXN0616,2026-08-08,BookMyShow Movie Tickets,Entertainment,676.0,Debit Card,1,0.0784,Normal Transaction
+TXN0617,2026-08-08,Two-Wheeler Parking Fee,Travel,57.0,UPI,1,0.057735,Normal Transaction
+TXN0618,2026-08-09,Broadband Wi-Fi Bill,Bills,943.0,UPI,1,0.041318,Normal Transaction
+TXN0619,2026-08-09,Salon / Haircut Service,Others,492.68,UPI,1,0.078891,Normal Transaction
+TXN0621,2026-08-10,Stand-up Comedy Show Ticket,Entertainment,1008.0,Debit Card,1,0.117019,Normal Transaction
+TXN0622,2026-08-10,Blinkit Grocery Order,Food,350.0,Debit Card,1,0.123218,Normal Transaction
+TXN0623,2026-08-10,Auto Rickshaw Ride,Travel,86.46,Cash,1,0.06473,Normal Transaction
+TXN0624,2026-08-10,Petrol Pump Fuel Refill,Travel,351.0,Cash,1,0.069616,Normal Transaction
+TXN0627,2026-08-11,Chai & Snacks Stall,Food,47.0,UPI,1,0.138449,Normal Transaction
+TXN0628,2026-08-12,Jio / Airtel Mobile Recharge,Bills,263.0,UPI,1,0.078302,Normal Transaction
+TXN0629,2026-08-12,College Canteen Lunch,Food,167.24,UPI,1,0.121725,Normal Transaction
+TXN0630,2026-08-13,College Canteen Lunch,Food,117.0,Cash,1,0.104687,Normal Transaction
+TXN0631,2026-08-13,Myntra Apparel Purchase,Shopping,1880.0,UPI,1,0.103422,Normal Transaction
+TXN0632,2026-08-13,IRCTC Train Ticket,Travel,1662.55,Net Banking,1,0.083483,Normal Transaction
+TXN0633,2026-08-14,Fresh Fruits & Vegetables,Food,525.0,UPI,1,0.126989,Normal Transaction
+TXN0634,2026-08-14,FASTag Toll Recharge,Travel,1006.0,Credit Card,1,0.085482,Normal Transaction
+TXN0635,2026-08-15,Dental Checkup & Cleaning,Healthcare,1574.0,Debit Card,1,0.075326,Normal Transaction
+TXN0636,2026-08-15,Intercity Volvo Bus Ticket,Travel,1630.0,Net Banking,1,0.044908,Normal Transaction
+TXN0637,2026-08-16,Badminton Court Booking,Entertainment,641.0,UPI,1,0.083458,Normal Transaction
+TXN0638,2026-08-16,Stationery & Notebooks,Shopping,567.0,UPI,1,0.085864,Normal Transaction
+TXN0639,2026-08-16,Auto Rickshaw Ride,Travel,175.0,Cash,1,0.029361,Normal Transaction
+TXN0640,2026-08-17,Stationery & Notebooks,Shopping,554.0,UPI,1,0.12229,Normal Transaction
+TXN0642,2026-08-19,Coursera Certification Fee,Education,3288.0,UPI,1,0.055029,Normal Transaction
+TXN0643,2026-08-19,College Exam Registration Fee,Education,1858.86,UPI,1,0.088195,Normal Transaction
+TXN0644,2026-08-19,College Canteen Lunch,Food,85.08,UPI,1,0.118158,Normal Transaction
+TXN0645,2026-08-19,Blinkit Grocery Order,Food,1592.0,UPI,1,0.113489,Normal Transaction
+TXN0646,2026-08-20,Swiggy Food Delivery,Food,231.69,Debit Card,1,0.11997,Normal Transaction
+TXN0647,2026-08-20,City Bus Ticket,Travel,92.0,UPI,1,0.114337,Normal Transaction
+TXN0648,2026-08-20,Metro Card Recharge,Travel,639.0,UPI,1,0.116012,Normal Transaction
+TXN0649,2026-08-21,Project Hardware Components,Education,524.53,Cash,1,0.047376,Normal Transaction
+TXN0650,2026-08-21,Chai & Snacks Stall,Food,125.58,UPI,1,0.115463,Normal Transaction
+TXN0651,2026-08-21,Uber Cab Ride,Travel,459.55,Debit Card,1,0.090585,Normal Transaction
+TXN0652,2026-08-21,Intercity Volvo Bus Ticket,Travel,725.0,UPI,1,0.096988,Normal Transaction
+TXN0654,2026-08-22,Bowling / Arcade Outing,Entertainment,610.9,UPI,1,0.081196,Normal Transaction
+TXN0655,2026-08-22,Local Restaurant Dinner,Food,799.42,Credit Card,1,0.087303,Normal Transaction
+TXN0656,2026-08-23,Metro Card Recharge,Travel,583.0,UPI,1,0.078064,Normal Transaction
+TXN0657,2026-08-24,Zudio Clothing Store,Shopping,1194.0,Debit Card,1,0.097832,Normal Transaction
+TXN0658,2026-08-24,Two-Wheeler Parking Fee,Travel,29.0,Cash,1,0.061244,Normal Transaction
+TXN0659,2026-08-25,Jio / Airtel Mobile Recharge,Bills,467.0,UPI,1,0.081794,Normal Transaction
+TXN0660,2026-08-26,Workshop / Hackathon Fee,Education,680.0,UPI,1,0.085349,Normal Transaction
+TXN0661,2026-08-27,Jio / Airtel Mobile Recharge,Bills,673.23,Debit Card,1,0.062663,Normal Transaction
+TXN0663,2026-08-28,Spotify Premium Renewal,Entertainment,136.0,Debit Card,1,0.079048,Normal Transaction
+TXN0664,2026-08-28,Zomato Dinner Order,Food,736.0,Credit Card,1,0.090688,Normal Transaction
+TXN0665,2026-08-28,Petrol Pump Fuel Refill,Travel,1326.0,Debit Card,1,0.06735,Normal Transaction
+TXN0666,2026-08-29,Spotify Premium Renewal,Entertainment,125.0,Debit Card,1,0.046909,Normal Transaction
+TXN0667,2026-08-29,Bank SMS / Annual Card Fee,Others,731.0,Credit Card,1,0.05624,Normal Transaction
+TXN0668,2026-08-30,Chai & Snacks Stall,Food,56.0,UPI,1,0.057328,Normal Transaction
+TXN0669,2026-08-30,Zomato Dinner Order,Food,724.0,Credit Card,1,0.051706,Normal Transaction
+TXN0670,2026-08-30,Amazon Online Order,Shopping,1337.0,Credit Card,1,0.03624,Normal Transaction
+TXN0671,2026-08-31,FASTag Toll Recharge,Travel,668.0,UPI,1,0.07292,Normal Transaction
+TXN0672,2026-09-01,Jio / Airtel Mobile Recharge,Bills,582.0,UPI,1,0.066556,Normal Transaction
+TXN0673,2026-09-01,Petrol Pump Fuel Refill,Travel,1212.11,UPI,1,0.061679,Normal Transaction
+TXN0676,2026-09-03,Monthly Hostel / PG Rent,Bills,9500.0,Net Banking,-1,-0.004573,Unusual Transaction
+TXN0677,2026-09-03,LPG Gas Cylinder Refill,Bills,895.0,Cash,1,0.03131,Normal Transaction
+TXN0678,2026-09-03,Gaming Store Purchase,Entertainment,1118.0,UPI,1,0.103386,Normal Transaction
+TXN0679,2026-09-03,Fresh Fruits & Vegetables,Food,360.0,Cash,1,0.086492,Normal Transaction
+TXN0680,2026-09-04,Bank SMS / Annual Card Fee,Others,374.0,Debit Card,1,0.080782,Normal Transaction
+TXN0681,2026-09-04,Metro Card Recharge,Travel,435.4,UPI,1,0.080775,Normal Transaction
+TXN0682,2026-09-04,Two-Wheeler Parking Fee,Travel,76.0,UPI,1,0.070221,Normal Transaction
+TXN0684,2026-09-05,Swiggy Food Delivery,Food,531.0,UPI,1,0.080081,Normal Transaction
+TXN0685,2026-09-05,DMart Supermarket Groceries,Food,1224.04,Credit Card,1,0.07386,Normal Transaction
+TXN0686,2026-09-05,Swiggy Food Delivery,Food,440.0,UPI,1,0.080274,Normal Transaction
+TXN0687,2026-09-05,Optical Store / Spectacles,Healthcare,2137.55,Credit Card,1,0.046738,Normal Transaction
+TXN0688,2026-09-05,Goa Group Resort & Flight Booking,Travel,35300.0,Credit Card,-1,-0.055371,Unusual Transaction
+TXN0689,2026-09-06,Stationery & Notebooks,Shopping,642.0,Cash,1,0.029055,Normal Transaction
+TXN0691,2026-09-07,Jio / Airtel Mobile Recharge,Bills,884.0,Credit Card,1,0.064807,Normal Transaction
+TXN0692,2026-09-07,Coursera Certification Fee,Education,2402.0,UPI,1,0.078543,Normal Transaction
+TXN0693,2026-09-07,Doctor Consultation Fee,Healthcare,432.0,Cash,1,0.076017,Normal Transaction
+TXN0694,2026-09-08,Workshop / Hackathon Fee,Education,859.37,UPI,1,0.110086,Normal Transaction
+TXN0695,2026-09-08,Laundry & Dry Cleaning,Others,322.0,UPI,1,0.109753,Normal Transaction
+TXN0696,2026-09-08,Salon / Haircut Service,Others,453.0,Cash,1,0.086293,Normal Transaction
+TXN0697,2026-09-08,Personal Care & Toiletries,Shopping,850.0,Debit Card,1,0.103722,Normal Transaction
+TXN0698,2026-09-10,Gaming Store Purchase,Entertainment,1925.0,Credit Card,1,0.097395,Normal Transaction
+TXN0699,2026-09-10,Personal Care & Toiletries,Shopping,558.0,Debit Card,1,0.10797,Normal Transaction
+TXN0700,2026-09-11,Broadband Wi-Fi Bill,Bills,943.0,UPI,1,0.063366,Normal Transaction
+TXN0701,2026-09-11,Netflix Monthly Subscription,Entertainment,504.0,Credit Card,1,0.092364,Normal Transaction
+TXN0702,2026-09-11,Blinkit Grocery Order,Food,1321.66,UPI,1,0.101606,Normal Transaction
+TXN0703,2026-09-11,Cafe Coffee Day,Food,534.62,Cash,1,0.079741,Normal Transaction
+TXN0704,2026-09-12,BookMyShow Movie Tickets,Entertainment,413.0,Credit Card,1,0.075415,Normal Transaction
+TXN0705,2026-09-12,Amazon Online Order,Shopping,985.0,Credit Card,1,0.067889,Normal Transaction
+TXN0706,2026-09-12,Ola Auto / Mini Ride,Travel,564.31,UPI,1,0.07368,Normal Transaction
+TXN0707,2026-09-13,College Exam Registration Fee,Education,1769.0,Net Banking,1,0.033612,Normal Transaction
+TXN0708,2026-09-14,Amazon Prime Subscription,Entertainment,438.0,Debit Card,1,0.118472,Normal Transaction
+TXN0709,2026-09-14,Metro Card Recharge,Travel,888.0,UPI,1,0.112037,Normal Transaction
+TXN0710,2026-09-15,Local Restaurant Dinner,Food,1134.0,Credit Card,1,0.121251,Normal Transaction
+TXN0711,2026-09-15,Bakery & Breakfast,Food,171.0,Debit Card,1,0.123649,Normal Transaction
+TXN0712,2026-09-15,DMart Supermarket Groceries,Food,1055.0,Credit Card,1,0.123384,Normal Transaction
+TXN0713,2026-09-16,Laundry & Dry Cleaning,Others,670.8,UPI,1,0.104377,Normal Transaction
+TXN0714,2026-09-18,Amazon Online Order,Shopping,1615.0,UPI,1,0.091993,Normal Transaction
+TXN0716,2026-09-19,College Exam Registration Fee,Education,2418.0,UPI,1,0.035342,Normal Transaction
+TXN0717,2026-09-20,Gym Monthly Membership,Others,1911.9,Debit Card,1,0.051369,Normal Transaction
+TXN0718,2026-09-20,Bank SMS / Annual Card Fee,Others,321.56,Net Banking,1,0.05636,Normal Transaction
+TXN0719,2026-09-20,Auto Rickshaw Ride,Travel,69.08,UPI,1,0.067874,Normal Transaction
+TXN0720,2026-09-21,Udemy Online Course,Education,608.0,Credit Card,1,0.090974,Normal Transaction
+TXN0721,2026-09-21,Zomato Dinner Order,Food,1104.0,UPI,1,0.125728,Normal Transaction
+TXN0722,2026-09-21,City Bus Ticket,Travel,76.0,UPI,1,0.103897,Normal Transaction
+TXN0723,2026-09-21,FASTag Toll Recharge,Travel,918.36,UPI,1,0.10771,Normal Transaction
+TXN0724,2026-09-21,Two-Wheeler Parking Fee,Travel,54.0,UPI,1,0.10357,Normal Transaction
+TXN0726,2026-09-22,Society Maintenance Charges,Bills,2439.0,Net Banking,1,0.04737,Normal Transaction
+TXN0727,2026-09-22,Cafe Coffee Day,Food,496.56,UPI,1,0.136838,Normal Transaction
+TXN0728,2026-09-22,Chai & Snacks Stall,Food,80.41,UPI,1,0.126437,Normal Transaction
+TXN0729,2026-09-22,College Canteen Lunch,Food,193.0,Cash,1,0.093628,Normal Transaction
+TXN0730,2026-09-23,Cloud Lab & Coding Subscription,Education,864.42,Credit Card,1,0.068907,Normal Transaction
+TXN0731,2026-09-23,Spotify Premium Renewal,Entertainment,172.0,UPI,1,0.095909,Normal Transaction
+TXN0732,2026-09-23,Dental Checkup & Cleaning,Healthcare,2089.0,Credit Card,1,0.061133,Normal Transaction
+TXN0733,2026-09-24,Gaming Store Purchase,Entertainment,304.92,UPI,1,0.115589,Normal Transaction
+TXN0734,2026-09-24,Cafe Coffee Day,Food,329.75,UPI,1,0.130913,Normal Transaction
+TXN0735,2026-09-24,Gym Monthly Membership,Others,2724.39,Debit Card,1,0.069145,Normal Transaction
+TXN0736,2026-09-24,Two-Wheeler Parking Fee,Travel,31.0,UPI,1,0.098984,Normal Transaction
+TXN0738,2026-09-25,Society Maintenance Charges,Bills,2471.75,UPI,1,0.025088,Normal Transaction
+TXN0739,2026-09-25,Gym Monthly Membership,Others,1763.0,Debit Card,1,0.071676,Normal Transaction
+TXN0740,2026-09-25,Stationery & Notebooks,Shopping,364.0,UPI,1,0.09052,Normal Transaction
+TXN0742,2026-09-26,Water Utility Bill,Bills,359.32,Net Banking,1,0.023391,Normal Transaction
+TXN0743,2026-09-26,Bank SMS / Annual Card Fee,Others,629.92,Credit Card,1,0.066711,Normal Transaction
+TXN0744,2026-09-26,Zudio Clothing Store,Shopping,2097.0,Debit Card,1,0.043686,Normal Transaction
+TXN0745,2026-09-26,FASTag Toll Recharge,Travel,771.0,UPI,1,0.063573,Normal Transaction
+TXN0746,2026-09-27,Photocopy & Lab Printouts,Education,170.0,Cash,1,0.00781,Normal Transaction
+TXN0747,2026-09-27,Bakery & Breakfast,Food,325.0,Cash,1,0.035754,Normal Transaction
+TXN0748,2026-09-27,Local Restaurant Dinner,Food,729.11,UPI,1,0.082608,Normal Transaction
+TXN0749,2026-09-28,Cafe Coffee Day,Food,178.0,Debit Card,1,0.100015,Normal Transaction
+TXN0750,2026-09-28,Fresh Fruits & Vegetables,Food,240.28,UPI,1,0.113535,Normal Transaction
+TXN0751,2026-09-28,Bakery & Breakfast,Food,242.0,Cash,1,0.073445,Normal Transaction
+TXN0752,2026-09-28,Chai & Snacks Stall,Food,113.0,Cash,1,0.071969,Normal Transaction
+TXN0753,2026-09-28,Fresh Fruits & Vegetables,Food,518.0,UPI,1,0.11527,Normal Transaction
+TXN0754,2026-09-30,Local Restaurant Dinner,Food,1208.0,UPI,1,0.082368,Normal Transaction
+TXN0755,2026-09-30,Blinkit Grocery Order,Food,889.0,UPI,1,0.085983,Normal Transaction
+TXN0756,2026-09-30,Two-Wheeler Parking Fee,Travel,33.0,Cash,1,0.015221,Normal Transaction
+TXN0760,2026-10-01,Water Utility Bill,Bills,411.53,UPI,1,0.059047,Normal Transaction
+TXN0761,2026-10-01,College Exam Registration Fee,Education,1664.0,Net Banking,1,0.041108,Normal Transaction
+TXN0762,2026-10-01,Cafe Coffee Day,Food,527.0,Credit Card,1,0.083639,Normal Transaction
+TXN0763,2026-10-02,Project Hardware Components,Education,873.16,Cash,1,0.016304,Normal Transaction
+TXN0764,2026-10-02,Myntra Apparel Purchase,Shopping,2095.0,Credit Card,1,0.036879,Normal Transaction
+TXN0766,2026-10-03,Intercity Volvo Bus Ticket,Travel,1472.95,Credit Card,1,0.025809,Normal Transaction
+TXN0767,2026-10-04,Chai & Snacks Stall,Food,86.0,UPI,1,0.072206,Normal Transaction
+TXN0768,2026-10-04,Fresh Fruits & Vegetables,Food,419.0,UPI,1,0.080356,Normal Transaction
+TXN0769,2026-10-04,Bakery & Breakfast,Food,361.82,UPI,1,0.080091,Normal Transaction
+TXN0770,2026-10-04,Bakery & Breakfast,Food,149.0,UPI,1,0.074841,Normal Transaction
+TXN0771,2026-10-04,City Bus Ticket,Travel,43.0,UPI,1,0.04755,Normal Transaction
+TXN0772,2026-10-05,Workshop / Hackathon Fee,Education,499.75,UPI,1,0.091562,Normal Transaction
+TXN0773,2026-10-05,Spotify Premium Renewal,Entertainment,176.0,UPI,1,0.104066,Normal Transaction
+TXN0774,2026-10-05,Bowling / Arcade Outing,Entertainment,499.43,Credit Card,1,0.098423,Normal Transaction
+TXN0775,2026-10-05,Netflix Monthly Subscription,Entertainment,549.8,Credit Card,1,0.098918,Normal Transaction
+TXN0776,2026-10-06,Monthly Hostel / PG Rent,Bills,9500.0,UPI,-1,-0.001305,Unusual Transaction
+TXN0777,2026-10-06,Amazon Prime Subscription,Entertainment,1070.59,Credit Card,1,0.100168,Normal Transaction
+TXN0778,2026-10-06,Cafe Coffee Day,Food,583.88,UPI,1,0.128334,Normal Transaction
+TXN0779,2026-10-06,Fresh Fruits & Vegetables,Food,486.54,Cash,1,0.089809,Normal Transaction
+TXN0780,2026-10-06,Swiggy Food Delivery,Food,687.75,UPI,1,0.127763,Normal Transaction
+TXN0781,2026-10-07,DMart Supermarket Groceries,Food,1765.0,Credit Card,1,0.073234,Normal Transaction
+TXN0782,2026-10-08,Doctor Consultation Fee,Healthcare,727.0,Debit Card,1,0.105965,Normal Transaction
+TXN0783,2026-10-09,Bakery & Breakfast,Food,314.0,Cash,1,0.072759,Normal Transaction
+TXN0785,2026-10-10,Udemy Online Course,Education,829.88,Debit Card,1,0.05407,Normal Transaction
+TXN0786,2026-10-10,DMart Supermarket Groceries,Food,1239.0,Debit Card,1,0.081293,Normal Transaction
+TXN0787,2026-10-10,Fresh Fruits & Vegetables,Food,183.0,UPI,1,0.083378,Normal Transaction
+TXN0788,2026-10-11,Broadband Wi-Fi Bill,Bills,943.0,UPI,1,0.034494,Normal Transaction
+TXN0789,2026-10-11,College Exam Registration Fee,Education,1300.0,Net Banking,1,0.036938,Normal Transaction
+TXN0790,2026-10-11,Bowling / Arcade Outing,Entertainment,558.0,Debit Card,1,0.070964,Normal Transaction
+TXN0791,2026-10-11,Cafe Coffee Day,Food,305.0,Cash,1,0.045153,Normal Transaction
+TXN0792,2026-10-11,IRCTC Train Ticket,Travel,2352.0,Debit Card,1,0.034148,Normal Transaction
+TXN0793,2026-10-12,Optical Store / Spectacles,Healthcare,2999.0,Credit Card,1,0.06282,Normal Transaction
+TXN0794,2026-10-12,Courier & Parcel Charges,Others,140.0,UPI,1,0.100879,Normal Transaction
+TXN0795,2026-10-13,Ola Auto / Mini Ride,Travel,412.0,UPI,1,0.104928,Normal Transaction
+TXN0796,2026-10-13,Auto Rickshaw Ride,Travel,46.0,Cash,1,0.065473,Normal Transaction
+TXN0797,2026-10-14,Myntra Apparel Purchase,Shopping,1155.0,Credit Card,1,0.076956,Normal Transaction
+TXN0798,2026-10-16,Bank SMS / Annual Card Fee,Others,546.0,Debit Card,1,0.090946,Normal Transaction
+TXN0799,2026-10-17,Local Restaurant Dinner,Food,798.73,Credit Card,1,0.087694,Normal Transaction
+TXN0800,2026-10-17,Doctor Consultation Fee,Healthcare,807.0,Debit Card,1,0.078225,Normal Transaction
+TXN0801,2026-10-18,YouTube Premium Plan,Entertainment,252.37,UPI,1,0.07888,Normal Transaction
+TXN0802,2026-10-18,Local Restaurant Dinner,Food,1815.0,UPI,1,0.065242,Normal Transaction
+TXN0803,2026-10-18,Charity / Temple Donation,Others,806.0,Cash,1,0.034713,Normal Transaction
+TXN0804,2026-10-18,FASTag Toll Recharge,Travel,505.0,UPI,1,0.081425,Normal Transaction
+TXN0805,2026-10-19,Blinkit Grocery Order,Food,369.0,Credit Card,1,0.111985,Normal Transaction
+TXN0806,2026-10-19,Petrol Pump Fuel Refill,Travel,1977.47,UPI,1,0.08437,Normal Transaction
+TXN0807,2026-10-19,Auto Rickshaw Ride,Travel,173.98,UPI,1,0.103588,Normal Transaction
+TXN0808,2026-10-20,Uber Cab Ride,Travel,365.78,UPI,1,0.098211,Normal Transaction
+TXN0809,2026-10-21,Water Utility Bill,Bills,516.0,Net Banking,1,0.048575,Normal Transaction
+TXN0810,2026-10-21,YouTube Premium Plan,Entertainment,215.92,UPI,1,0.091655,Normal Transaction
+TXN0811,2026-10-21,Footwear Store Purchase,Shopping,2505.0,Debit Card,1,0.050351,Normal Transaction
+TXN0813,2026-10-22,Workshop / Hackathon Fee,Education,923.0,UPI,1,0.096262,Normal Transaction
+TXN0814,2026-10-22,Amazon Prime Subscription,Entertainment,854.0,UPI,1,0.112944,Normal Transaction
+TXN0815,2026-10-22,DMart Supermarket Groceries,Food,1602.0,Credit Card,1,0.089095,Normal Transaction
+TXN0816,2026-10-22,Fresh Fruits & Vegetables,Food,316.31,UPI,1,0.126409,Normal Transaction
+TXN0817,2026-10-22,Cafe Coffee Day,Food,597.0,UPI,1,0.126305,Normal Transaction
+TXN0818,2026-10-22,Stationery & Notebooks,Shopping,393.78,UPI,1,0.102816,Normal Transaction
+TXN0819,2026-10-23,Optical Store / Spectacles,Healthcare,3711.0,Credit Card,1,0.04296,Normal Transaction
+TXN0820,2026-10-23,Gym Monthly Membership,Others,1072.0,UPI,1,0.083306,Normal Transaction
+TXN0821,2026-10-24,Udemy Online Course,Education,964.0,Debit Card,1,0.054195,Normal Transaction
+TXN0822,2026-10-24,City Bus Ticket,Travel,82.0,Cash,1,0.009569,Normal Transaction
+TXN0823,2026-10-25,Two-Wheeler Parking Fee,Travel,45.46,UPI,1,0.061124,Normal Transaction
+TXN0824,2026-10-26,College Exam Registration Fee,Education,1949.0,Net Banking,1,0.049419,Normal Transaction
+TXN0825,2026-10-26,Dental Checkup & Cleaning,Healthcare,511.22,Credit Card,1,0.087176,Normal Transaction
+TXN0826,2026-10-26,Flagship Smartphone Purchase,Shopping,59600.0,Credit Card,-1,-0.071341,Unusual Transaction
+TXN0827,2026-10-26,Stationery & Notebooks,Shopping,391.03,UPI,1,0.093571,Normal Transaction
+TXN0829,2026-10-27,Bowling / Arcade Outing,Entertainment,1606.48,UPI,1,0.077965,Normal Transaction
+TXN0830,2026-10-27,Fresh Fruits & Vegetables,Food,376.0,Cash,1,0.072582,Normal Transaction
+TXN0831,2026-10-27,Intercity Volvo Bus Ticket,Travel,772.69,UPI,1,0.075371,Normal Transaction
+TXN0832,2026-10-28,Electricity Bill Payment,Bills,2379.0,UPI,1,0.021395,Normal Transaction
+TXN0833,2026-10-28,College Canteen Lunch,Food,100.0,UPI,1,0.078273,Normal Transaction
+TXN0834,2026-10-29,Two-Wheeler Parking Fee,Travel,97.0,Cash,1,0.036446,Normal Transaction
+TXN0835,2026-10-30,Project Hardware Components,Education,426.0,Credit Card,1,0.041981,Normal Transaction
+TXN0836,2026-10-30,Amazon Prime Subscription,Entertainment,641.69,UPI,1,0.069939,Normal Transaction
+TXN0837,2026-10-30,Stand-up Comedy Show Ticket,Entertainment,1419.52,Debit Card,1,0.057302,Normal Transaction
+TXN0838,2026-10-30,Gaming Store Purchase,Entertainment,643.0,Credit Card,1,0.064759,Normal Transaction
+TXN0839,2026-10-30,Fresh Fruits & Vegetables,Food,257.0,UPI,1,0.083543,Normal Transaction
+TXN0840,2026-10-30,DMart Supermarket Groceries,Food,1564.69,Cash,1,0.022172,Normal Transaction
+TXN0841,2026-10-31,Workshop / Hackathon Fee,Education,1444.0,Debit Card,1,0.024909,Normal Transaction
+TXN0842,2026-10-31,Cafe Coffee Day,Food,593.0,UPI,1,0.06674,Normal Transaction
+TXN0843,2026-10-31,Zudio Clothing Store,Shopping,1936.42,Credit Card,1,0.030043,Normal Transaction
+TXN0844,2026-11-01,Swiggy Food Delivery,Food,708.66,Credit Card,1,0.035911,Normal Transaction
+TXN0845,2026-11-02,Metro Card Recharge,Travel,324.0,UPI,1,0.065174,Normal Transaction
+TXN0846,2026-11-03,Photocopy & Lab Printouts,Education,128.96,Cash,1,0.04123,Normal Transaction
+TXN0847,2026-11-03,Cafe Coffee Day,Food,346.15,UPI,1,0.105149,Normal Transaction
+TXN0848,2026-11-03,Chai & Snacks Stall,Food,169.74,UPI,1,0.101208,Normal Transaction
+TXN0849,2026-11-03,Uber Cab Ride,Travel,748.35,Credit Card,1,0.059249,Normal Transaction
+TXN0850,2026-11-03,Two-Wheeler Parking Fee,Travel,39.0,Cash,1,0.040306,Normal Transaction
+TXN0851,2026-11-04,Monthly Hostel / PG Rent,Bills,9500.0,UPI,-1,-0.030094,Unusual Transaction
+TXN0852,2026-11-04,Zomato Dinner Order,Food,645.0,UPI,1,0.091759,Normal Transaction
+TXN0853,2026-11-05,Blinkit Grocery Order,Food,806.0,Debit Card,1,0.09938,Normal Transaction
+TXN0855,2026-11-06,Workshop / Hackathon Fee,Education,918.0,Net Banking,1,0.047124,Normal Transaction
+TXN0856,2026-11-06,Bowling / Arcade Outing,Entertainment,522.0,Credit Card,1,0.077811,Normal Transaction
+TXN0857,2026-11-06,Fresh Fruits & Vegetables,Food,250.0,UPI,1,0.094248,Normal Transaction
+TXN0858,2026-11-06,DMart Supermarket Groceries,Food,1650.0,Debit Card,1,0.071437,Normal Transaction
+TXN0859,2026-11-06,Fresh Fruits & Vegetables,Food,148.0,Cash,1,0.055103,Normal Transaction
+TXN0860,2026-11-06,Courier & Parcel Charges,Others,201.0,Cash,1,0.043334,Normal Transaction
+TXN0861,2026-11-07,Spotify Premium Renewal,Entertainment,158.0,Debit Card,1,0.056904,Normal Transaction
+TXN0862,2026-11-07,College Canteen Lunch,Food,144.12,UPI,1,0.078107,Normal Transaction
+TXN0863,2026-11-07,Cafe Coffee Day,Food,509.19,UPI,1,0.084281,Normal Transaction
+TXN0864,2026-11-08,Local Restaurant Dinner,Food,1263.0,UPI,1,0.068669,Normal Transaction
+TXN0865,2026-11-08,Cafe Coffee Day,Food,619.0,UPI,1,0.08512,Normal Transaction
+TXN0866,2026-11-08,Flipkart Electronics Accessories,Shopping,2198.0,Credit Card,1,0.030953,Normal Transaction
+TXN0867,2026-11-09,Water Utility Bill,Bills,348.0,UPI,1,0.066084,Normal Transaction
+TXN0868,2026-11-09,Optical Store / Spectacles,Healthcare,2395.0,Debit Card,1,0.070264,Normal Transaction
+TXN0869,2026-11-10,Water Utility Bill,Bills,588.0,Net Banking,1,0.057271,Normal Transaction
+TXN0870,2026-11-10,Project Hardware Components,Education,631.0,UPI,1,0.094309,Normal Transaction
+TXN0871,2026-11-10,Personal Care & Toiletries,Shopping,1221.0,UPI,1,0.089905,Normal Transaction
+TXN0872,2026-11-10,International Flight Booking,Travel,76100.0,Credit Card,-1,-0.08096,Unusual Transaction
+TXN0873,2026-11-10,Metro Card Recharge,Travel,666.86,UPI,1,0.091441,Normal Transaction
+TXN0874,2026-11-11,Amazon Online Order,Shopping,372.0,UPI,1,0.074373,Normal Transaction
+TXN0875,2026-11-12,Broadband Wi-Fi Bill,Bills,943.0,Net Banking,1,0.059422,Normal Transaction
+TXN0876,2026-11-12,Petrol Pump Fuel Refill,Travel,2090.0,Debit Card,1,0.065362,Normal Transaction
+TXN0877,2026-11-12,FASTag Toll Recharge,Travel,309.0,UPI,1,0.099198,Normal Transaction
+TXN0878,2026-11-13,BookMyShow Movie Tickets,Entertainment,458.0,UPI,1,0.097622,Normal Transaction
+TXN0879,2026-11-13,Dental Checkup & Cleaning,Healthcare,1407.43,Debit Card,1,0.080306,Normal Transaction
+TXN0881,2026-11-14,Udemy Online Course,Education,992.57,Credit Card,1,0.04856,Normal Transaction
+TXN0882,2026-11-14,Swiggy Food Delivery,Food,933.0,Credit Card,1,0.082731,Normal Transaction
+TXN0883,2026-11-14,DMart Supermarket Groceries,Food,1647.0,Cash,1,0.029386,Normal Transaction
+TXN0884,2026-11-15,Ola Auto / Mini Ride,Travel,239.0,UPI,1,0.065813,Normal Transaction
+TXN0885,2026-11-16,Electricity Bill Payment,Bills,2378.0,Debit Card,1,0.042125,Normal Transaction
+TXN0886,2026-11-16,Water Utility Bill,Bills,275.0,Net Banking,1,0.053506,Normal Transaction
+TXN0887,2026-11-16,Cloud Lab & Coding Subscription,Education,1324.0,Debit Card,1,0.076987,Normal Transaction
+TXN0888,2026-11-16,Personal Care & Toiletries,Shopping,621.0,UPI,1,0.104624,Normal Transaction
+TXN0889,2026-11-16,Myntra Apparel Purchase,Shopping,2226.11,Debit Card,1,0.075041,Normal Transaction
+TXN0890,2026-11-17,YouTube Premium Plan,Entertainment,183.0,Credit Card,1,0.097769,Normal Transaction
+TXN0891,2026-11-17,Fresh Fruits & Vegetables,Food,361.0,Cash,1,0.092277,Normal Transaction
+TXN0892,2026-11-17,Dental Checkup & Cleaning,Healthcare,1915.0,Credit Card,1,0.078046,Normal Transaction
+TXN0893,2026-11-17,Local Chemist Purchase,Healthcare,281.49,Cash,1,0.078954,Normal Transaction
+TXN0894,2026-11-17,Stationery & Notebooks,Shopping,240.0,UPI,1,0.09988,Normal Transaction
+TXN0895,2026-11-18,Spotify Premium Renewal,Entertainment,178.0,Credit Card,1,0.076448,Normal Transaction
+TXN0896,2026-11-18,College Canteen Lunch,Food,184.0,Cash,1,0.070707,Normal Transaction
+TXN0897,2026-11-18,Bakery & Breakfast,Food,144.0,UPI,1,0.100533,Normal Transaction
+TXN0898,2026-11-18,Charity / Temple Donation,Others,1009.0,Cash,1,0.048001,Normal Transaction
+TXN0899,2026-11-18,Two-Wheeler Parking Fee,Travel,74.0,Cash,1,0.040863,Normal Transaction
+TXN0900,2026-11-18,Intercity Volvo Bus Ticket,Travel,1923.0,Credit Card,1,0.041775,Normal Transaction
+TXN0901,2026-11-18,Metro Card Recharge,Travel,257.0,UPI,1,0.073981,Normal Transaction
+TXN0902,2026-11-19,Spotify Premium Renewal,Entertainment,146.0,UPI,1,0.110508,Normal Transaction
+TXN0903,2026-11-19,City Bus Ticket,Travel,118.0,Cash,1,0.061825,Normal Transaction
+TXN0905,2026-11-20,Bakery & Breakfast,Food,312.0,Cash,1,0.0612,Normal Transaction
+TXN0906,2026-11-20,Cafe Coffee Day,Food,528.0,UPI,1,0.103532,Normal Transaction
+TXN0907,2026-11-20,Chai & Snacks Stall,Food,157.0,Cash,1,0.059088,Normal Transaction
+TXN0908,2026-11-20,Vitamins & Supplements,Healthcare,506.05,UPI,1,0.093948,Normal Transaction
+TXN0909,2026-11-20,Metro Card Recharge,Travel,214.0,Credit Card,1,0.05818,Normal Transaction
+TXN0910,2026-11-21,Society Maintenance Charges,Bills,2274.36,Net Banking,1,0.006131,Normal Transaction
+TXN0911,2026-11-21,Bowling / Arcade Outing,Entertainment,758.0,Credit Card,1,0.067472,Normal Transaction
+TXN0912,2026-11-21,Swiggy Food Delivery,Food,927.0,UPI,1,0.079973,Normal Transaction
+TXN0913,2026-11-21,Vitamins & Supplements,Healthcare,402.0,Credit Card,1,0.069587,Normal Transaction
+TXN0914,2026-11-21,Myntra Apparel Purchase,Shopping,956.0,Credit Card,1,0.064952,Normal Transaction
+TXN0915,2026-11-22,Project Hardware Components,Education,2208.0,UPI,1,0.026661,Normal Transaction
+TXN0916,2026-11-22,Diagnostic Lab Blood Test,Healthcare,1258.99,UPI,1,0.066237,Normal Transaction
+TXN0917,2026-11-22,Birthday Gift for Friend,Others,796.0,UPI,1,0.070777,Normal Transaction
+TXN0918,2026-11-22,Amazon Online Order,Shopping,3424.0,UPI,1,0.033212,Normal Transaction
+TXN0919,2026-11-23,Society Maintenance Charges,Bills,1981.0,Net Banking,1,0.035397,Normal Transaction
+TXN0920,2026-11-23,Stand-up Comedy Show Ticket,Entertainment,618.0,Credit Card,1,0.091859,Normal Transaction
+TXN0921,2026-11-23,Amazon Online Order,Shopping,2514.0,Credit Card,1,0.053026,Normal Transaction
+TXN0922,2026-11-24,Reference Textbooks Purchase,Education,626.0,Debit Card,1,0.076967,Normal Transaction
+TXN0923,2026-11-24,College Canteen Lunch,Food,134.0,UPI,1,0.108229,Normal Transaction
+TXN0924,2026-11-24,Chai & Snacks Stall,Food,54.0,UPI,1,0.104359,Normal Transaction
+TXN0925,2026-11-25,Jio / Airtel Mobile Recharge,Bills,685.0,UPI,1,0.050602,Normal Transaction
+TXN0926,2026-11-25,Zomato Dinner Order,Food,529.0,Credit Card,1,0.072745,Normal Transaction
+TXN0927,2026-11-25,Myntra Apparel Purchase,Shopping,1884.63,UPI,1,0.044016,Normal Transaction
+TXN0928,2026-11-26,Dental Checkup & Cleaning,Healthcare,1061.56,UPI,1,0.092719,Normal Transaction
+TXN0929,2026-11-27,Society Maintenance Charges,Bills,1693.0,Debit Card,1,0.011034,Normal Transaction
+TXN0930,2026-11-28,Electricity Bill Payment,Bills,1909.97,Net Banking,1,0.000655,Normal Transaction
+TXN0931,2026-11-28,DMart Supermarket Groceries,Food,853.21,UPI,1,0.074372,Normal Transaction
+TXN0932,2026-11-28,Zudio Clothing Store,Shopping,2401.0,UPI,1,0.037839,Normal Transaction
+TXN0933,2026-11-28,Myntra Apparel Purchase,Shopping,666.0,Credit Card,1,0.050247,Normal Transaction
+TXN0934,2026-11-29,Coursera Certification Fee,Education,1577.0,Debit Card,1,0.015828,Normal Transaction
+TXN0935,2026-11-29,Fresh Fruits & Vegetables,Food,302.0,UPI,1,0.069659,Normal Transaction
+TXN0936,2026-11-29,Personal Care & Toiletries,Shopping,1198.0,UPI,1,0.051928,Normal Transaction
+TXN0937,2026-11-29,Mobile Phone Case & Charger,Shopping,482.0,Cash,1,0.018378,Normal Transaction
+TXN0939,2026-11-30,Amazon Online Order,Shopping,3759.0,Net Banking,1,0.016976,Normal Transaction
+TXN0940,2026-11-30,Auto Rickshaw Ride,Travel,160.07,Cash,1,0.022391,Normal Transaction
+TXN0941,2026-12-01,Zomato Dinner Order,Food,1131.35,Credit Card,1,0.052876,Normal Transaction
+TXN0942,2026-12-01,Uber Cab Ride,Travel,176.0,UPI,1,0.042516,Normal Transaction
+TXN0943,2026-12-02,Badminton Court Booking,Entertainment,302.47,UPI,1,0.047194,Normal Transaction
+TXN0944,2026-12-02,Blinkit Grocery Order,Food,687.79,UPI,1,0.061721,Normal Transaction
+TXN0945,2026-12-02,Bank SMS / Annual Card Fee,Others,329.3,Credit Card,1,0.033685,Normal Transaction
+TXN0946,2026-12-03,Badminton Court Booking,Entertainment,489.0,UPI,1,0.078052,Normal Transaction
+TXN0947,2026-12-03,Optical Store / Spectacles,Healthcare,2783.0,Credit Card,1,0.033456,Normal Transaction
+TXN0948,2026-12-04,Cloud Lab & Coding Subscription,Education,596.0,Credit Card,1,0.037186,Normal Transaction
+TXN0949,2026-12-04,Zomato Dinner Order,Food,575.0,UPI,1,0.078329,Normal Transaction
+TXN0950,2026-12-04,Zomato Dinner Order,Food,1113.93,UPI,1,0.070423,Normal Transaction
+TXN0951,2026-12-04,Laundry & Dry Cleaning,Others,410.0,UPI,1,0.061674,Normal Transaction
+TXN0952,2026-12-04,Zudio Clothing Store,Shopping,2084.71,Debit Card,1,0.031056,Normal Transaction
+TXN0953,2026-12-04,FASTag Toll Recharge,Travel,485.0,UPI,1,0.054333,Normal Transaction
+TXN0954,2026-12-05,Monthly Hostel / PG Rent,Bills,9500.0,UPI,-1,-0.040093,Unusual Transaction
+TXN0955,2026-12-05,Society Maintenance Charges,Bills,1214.24,UPI,1,0.009356,Normal Transaction
+TXN0956,2026-12-05,Cafe Coffee Day,Food,373.34,UPI,1,0.062468,Normal Transaction
+TXN0957,2026-12-05,Swiggy Food Delivery,Food,372.93,Credit Card,1,0.053918,Normal Transaction
+TXN0958,2026-12-05,Diagnostic Lab Blood Test,Healthcare,2450.0,UPI,1,0.018046,Normal Transaction
+TXN0960,2026-12-06,Fresh Fruits & Vegetables,Food,265.15,Cash,1,0.022508,Normal Transaction
+TXN0961,2026-12-06,Uber Cab Ride,Travel,470.0,Credit Card,1,0.031092,Normal Transaction
+TXN0962,2026-12-06,Intercity Volvo Bus Ticket,Travel,702.24,Credit Card,1,0.030404,Normal Transaction
+TXN0963,2026-12-07,Udemy Online Course,Education,707.58,UPI,1,0.072208,Normal Transaction
+TXN0964,2026-12-07,DMart Supermarket Groceries,Food,1166.3,UPI,1,0.092429,Normal Transaction
+TXN0965,2026-12-08,Chai & Snacks Stall,Food,123.0,UPI,1,0.096497,Normal Transaction
+TXN0966,2026-12-08,Courier & Parcel Charges,Others,376.0,Cash,1,0.050296,Normal Transaction
+TXN0967,2026-12-08,Miscellaneous Household Item,Others,912.0,Cash,1,0.047999,Normal Transaction
+TXN0968,2026-12-09,DMart Supermarket Groceries,Food,2053.56,UPI,1,0.061632,Normal Transaction
+TXN0969,2026-12-09,Stationery & Notebooks,Shopping,136.9,Cash,1,0.030456,Normal Transaction
+TXN0970,2026-12-10,College Exam Registration Fee,Education,1595.0,Debit Card,1,0.055109,Normal Transaction
+TXN0971,2026-12-10,Dental Checkup & Cleaning,Healthcare,1796.0,Credit Card,1,0.062376,Normal Transaction
+TXN0972,2026-12-10,Apollo Pharmacy Medicines,Healthcare,982.61,UPI,1,0.090597,Normal Transaction
+TXN0973,2026-12-10,Myntra Apparel Purchase,Shopping,3375.95,UPI,1,0.038766,Normal Transaction
+TXN0974,2026-12-11,Netflix Monthly Subscription,Entertainment,334.0,Debit Card,1,0.059189,Normal Transaction
+TXN0975,2026-12-11,Flipkart Electronics Accessories,Shopping,2409.3,UPI,1,0.043382,Normal Transaction
+TXN0976,2026-12-12,Reference Textbooks Purchase,Education,1585.0,UPI,1,0.027178,Normal Transaction
+TXN0977,2026-12-12,Cloud Lab & Coding Subscription,Education,1207.0,Debit Card,1,0.038846,Normal Transaction
+TXN0978,2026-12-12,Amazon Prime Subscription,Entertainment,1024.0,Credit Card,1,0.052594,Normal Transaction
+TXN0979,2026-12-12,Bakery & Breakfast,Food,270.0,Cash,1,0.02346,Normal Transaction
+TXN0980,2026-12-12,Two-Wheeler Parking Fee,Travel,51.0,UPI,1,0.042738,Normal Transaction
+TXN0981,2026-12-13,Local Restaurant Dinner,Food,887.0,Debit Card,1,0.063054,Normal Transaction
+TXN0982,2026-12-13,Diagnostic Lab Blood Test,Healthcare,1874.0,Net Banking,1,0.028456,Normal Transaction
+TXN0983,2026-12-14,Broadband Wi-Fi Bill,Bills,943.0,Credit Card,1,0.036785,Normal Transaction
+TXN0984,2026-12-14,DTH / Cable TV Recharge,Bills,371.0,Credit Card,1,0.03699,Normal Transaction
+TXN0985,2026-12-14,Cafe Coffee Day,Food,529.0,UPI,1,0.107317,Normal Transaction
+TXN0986,2026-12-14,Zomato Dinner Order,Food,917.0,Debit Card,1,0.088152,Normal Transaction
+TXN0987,2026-12-14,Two-Wheeler Parking Fee,Travel,48.0,UPI,1,0.07579,Normal Transaction
+TXN0988,2026-12-15,LPG Gas Cylinder Refill,Bills,1049.57,Cash,1,0.009344,Normal Transaction
+TXN0989,2026-12-15,Library Membership Renewal,Education,1090.0,Cash,1,0.033874,Normal Transaction
+TXN0990,2026-12-15,Bakery & Breakfast,Food,271.0,UPI,1,0.109171,Normal Transaction
+TXN0991,2026-12-15,Optical Store / Spectacles,Healthcare,2489.0,UPI,1,0.059709,Normal Transaction
+TXN0992,2026-12-15,FASTag Toll Recharge,Travel,708.0,UPI,1,0.081302,Normal Transaction
+TXN0993,2026-12-16,Blinkit Grocery Order,Food,540.19,Credit Card,1,0.067954,Normal Transaction
+TXN0994,2026-12-16,Fresh Fruits & Vegetables,Food,451.0,Cash,1,0.056028,Normal Transaction
+TXN0995,2026-12-16,Auto Rickshaw Ride,Travel,92.0,Cash,1,0.030485,Normal Transaction
+TXN0996,2026-12-17,College Canteen Lunch,Food,137.0,UPI,1,0.109687,Normal Transaction
+TXN0997,2026-12-18,Local Chemist Purchase,Healthcare,111.0,UPI,1,0.068952,Normal Transaction
+TXN0998,2026-12-18,Mobile Phone Case & Charger,Shopping,776.0,UPI,1,0.073896,Normal Transaction
+TXN0999,2026-12-19,Metro Card Recharge,Travel,292.07,UPI,1,0.050436,Normal Transaction
+TXN1000,2026-12-20,Swiggy Food Delivery,Food,220.0,UPI,1,0.070854,Normal Transaction

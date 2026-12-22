@@ -1,0 +1,80 @@
+======================================================================
+AI PERSONAL EXPENSE & SPENDING PATTERN ANALYZER
+DATASET METADATA & SUMMARY (STEP 1)
+======================================================================
+
+1. GENERAL INFORMATION
+----------------------------------------------------------------------
+Dataset File           : dataset/expense_dataset.csv
+Data Type              : 100% Synthetic (No real banking data used)
+Currency               : Indian Rupee (INR)
+Random Seed            : 42
+Total Records          : 1,000
+Total Columns          : 7
+Date Range             : 2025-12-21 to 2026-12-20
+Injected Large Outliers: 15 unusual expense records (for future ML anomaly detection)
+
+2. COLUMN DESCRIPTIONS
+----------------------------------------------------------------------
+Transaction_ID   : Unique identifier (TXN0001 to TXN1000, sorted by date)
+Date             : Transaction date in YYYY-MM-DD format
+Description      : Brief merchant/purpose description
+Category         : One of 8 categories (Income rows are categorized under 'Others')
+Amount           : Strictly positive transaction amount in INR
+Payment_Method   : UPI, Cash, Debit Card, Credit Card, or Net Banking
+Transaction_Type : Income or Expense
+
+3. TRANSACTION TYPE SUMMARY
+----------------------------------------------------------------------
+Income Transactions    : 70 (7.0%)
+Expense Transactions   : 930 (93.0%)
+Total Income           : INR 1,675,316.49
+Total Expenses         : INR 1,578,214.99
+Net Balance (Savings)  : INR 97,101.50
+
+4. CATEGORY-WISE TRANSACTION COUNTS
+----------------------------------------------------------------------
+Food           :  264 records ( 26.4%) | Expense Total: INR   157,463.62
+Shopping       :  123 records ( 12.3%) | Expense Total: INR   348,728.99
+Travel         :  172 records ( 17.2%) | Expense Total: INR   225,782.15
+Education      :   79 records (  7.9%) | Expense Total: INR   203,814.93
+Entertainment  :   97 records (  9.7%) | Expense Total: INR    86,329.14
+Healthcare     :   60 records (  6.0%) | Expense Total: INR   185,457.44
+Bills          :   83 records (  8.3%) | Expense Total: INR   260,989.33
+Others         :  122 records ( 12.2%) | Expense Total: INR   109,649.39
+
+5. PAYMENT METHOD DISTRIBUTION
+----------------------------------------------------------------------
+UPI            :  469 records ( 46.9%)
+Cash           :  131 records ( 13.1%)
+Debit Card     :  130 records ( 13.0%)
+Credit Card    :  187 records ( 18.7%)
+Net Banking    :   83 records (  8.3%)
+
+6. EXPENSE AMOUNT STATISTICS (INR)
+----------------------------------------------------------------------
+Minimum Expense        : INR 27.00
+Median Expense         : INR 652.50
+Mean Expense           : INR 1,697.01
+Maximum Expense        : INR 82,700.00
+Q1 (25th Percentile)   : INR 316.98
+Q3 (75th Percentile)   : INR 1,255.99
+IQR Upper Fence        : INR 2,664.51
+
+7. DATASET VALIDATION RESULTS
+----------------------------------------------------------------------
+[PASS] Required columns match           - Columns: ['Transaction_ID', 'Date', 'Description', 'Category', 'Amount', 'Payment_Method', 'Transaction_Type']
+[PASS] Exactly 1,000 records            - Found 1000 records
+[PASS] No missing or blank values       - Nulls=0, Blanks=0
+[PASS] No duplicate Transaction_IDs     - Duplicate IDs found: 0
+[PASS] All categories are valid         - All belong to the 8 defined categories
+[PASS] All payment methods are valid    - All belong to the 5 defined methods
+[PASS] All transaction types are valid  - All are Income or Expense
+[PASS] All dates are valid              - Range: 2025-12-21 to 2026-12-20 (all valid)
+[PASS] All amounts are positive         - Min=INR 27.00, Max=INR 110,000.00
+
+======================================================================
+Note: Income transactions are stored under the 'Others' category to
+strictly satisfy the 8-category project schema. Filter by
+Transaction_Type == 'Expense' before performing expense-only analysis.
+======================================================================

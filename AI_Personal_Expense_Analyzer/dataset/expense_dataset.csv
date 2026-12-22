@@ -1,0 +1,1001 @@
+Transaction_ID,Date,Description,Category,Amount,Payment_Method,Transaction_Type
+TXN0001,2025-12-21,Swiggy Food Delivery,Food,944.0,UPI,Expense
+TXN0002,2025-12-21,Gym Monthly Membership,Others,2307.36,Credit Card,Expense
+TXN0003,2025-12-21,Petrol Pump Fuel Refill,Travel,2105.26,UPI,Expense
+TXN0004,2025-12-22,Intercity Volvo Bus Ticket,Travel,1896.81,UPI,Expense
+TXN0005,2025-12-24,Gaming Store Purchase,Entertainment,1096.0,UPI,Expense
+TXN0006,2025-12-24,Ola Auto / Mini Ride,Travel,396.0,UPI,Expense
+TXN0007,2025-12-25,Reference Textbooks Purchase,Education,1247.0,Credit Card,Expense
+TXN0008,2025-12-25,Swiggy Food Delivery,Food,316.0,UPI,Expense
+TXN0009,2025-12-25,Amazon Online Order,Shopping,626.0,Debit Card,Expense
+TXN0010,2025-12-27,Fresh Fruits & Vegetables,Food,225.0,UPI,Expense
+TXN0011,2025-12-27,Blinkit Grocery Order,Food,420.75,Credit Card,Expense
+TXN0012,2025-12-27,Bakery & Breakfast,Food,241.35,Cash,Expense
+TXN0013,2025-12-27,Footwear Store Purchase,Shopping,1616.0,Credit Card,Expense
+TXN0014,2025-12-27,Stationery & Notebooks,Shopping,616.0,UPI,Expense
+TXN0015,2025-12-28,BookMyShow Movie Tickets,Entertainment,464.0,Debit Card,Expense
+TXN0016,2025-12-28,YouTube Premium Plan,Entertainment,223.0,UPI,Expense
+TXN0017,2025-12-28,Chai & Snacks Stall,Food,169.56,UPI,Expense
+TXN0018,2025-12-28,Swiggy Food Delivery,Food,918.0,UPI,Expense
+TXN0019,2025-12-28,IRCTC Train Ticket,Travel,861.0,UPI,Expense
+TXN0020,2025-12-29,Gaming Store Purchase,Entertainment,876.0,Debit Card,Expense
+TXN0021,2025-12-29,Intercity Volvo Bus Ticket,Travel,694.0,UPI,Expense
+TXN0022,2025-12-29,IRCTC Train Ticket,Travel,1191.0,UPI,Expense
+TXN0023,2025-12-30,Netflix Monthly Subscription,Entertainment,581.0,Credit Card,Expense
+TXN0024,2025-12-31,Optical Store / Spectacles,Healthcare,3384.52,Credit Card,Expense
+TXN0025,2025-12-31,Petrol Pump Fuel Refill,Travel,975.05,Credit Card,Expense
+TXN0026,2026-01-01,Monthly Salary / Stipend Credit,Others,95000.0,Net Banking,Income
+TXN0027,2026-01-02,Spotify Premium Renewal,Entertainment,148.0,UPI,Expense
+TXN0028,2026-01-02,College Canteen Lunch,Food,189.85,UPI,Expense
+TXN0029,2026-01-03,Udemy Online Course,Education,561.0,Credit Card,Expense
+TXN0030,2026-01-03,Optical Store / Spectacles,Healthcare,1143.0,Debit Card,Expense
+TXN0031,2026-01-04,Monthly Hostel / PG Rent,Bills,9500.0,Net Banking,Expense
+TXN0032,2026-01-04,Stationery & Notebooks,Shopping,365.0,UPI,Expense
+TXN0033,2026-01-04,FASTag Toll Recharge,Travel,456.36,Credit Card,Expense
+TXN0034,2026-01-05,Laundry & Dry Cleaning,Others,251.74,Cash,Expense
+TXN0035,2026-01-06,Electricity Bill Payment,Bills,2350.84,UPI,Expense
+TXN0036,2026-01-07,Fresh Fruits & Vegetables,Food,457.0,UPI,Expense
+TXN0037,2026-01-07,Local Restaurant Dinner,Food,648.77,UPI,Expense
+TXN0038,2026-01-08,Uber Cab Ride,Travel,229.63,UPI,Expense
+TXN0039,2026-01-08,Uber Cab Ride,Travel,532.53,UPI,Expense
+TXN0040,2026-01-10,Amazon Prime Subscription,Entertainment,562.0,Credit Card,Expense
+TXN0041,2026-01-10,Uber Cab Ride,Travel,485.0,UPI,Expense
+TXN0042,2026-01-11,Footwear Store Purchase,Shopping,2928.0,Debit Card,Expense
+TXN0043,2026-01-11,Mobile Phone Case & Charger,Shopping,307.0,UPI,Expense
+TXN0044,2026-01-11,City Bus Ticket,Travel,66.0,Cash,Expense
+TXN0045,2026-01-11,FASTag Toll Recharge,Travel,704.76,Net Banking,Expense
+TXN0046,2026-01-11,Ola Auto / Mini Ride,Travel,398.0,UPI,Expense
+TXN0047,2026-01-12,Electricity Bill Payment,Bills,1676.0,UPI,Expense
+TXN0048,2026-01-12,Water Utility Bill,Bills,270.0,UPI,Expense
+TXN0049,2026-01-12,Family Celebration Banquet Dinner,Food,18000.0,Credit Card,Expense
+TXN0050,2026-01-12,Fresh Fruits & Vegetables,Food,479.0,Cash,Expense
+TXN0051,2026-01-13,Broadband Wi-Fi Bill,Bills,943.0,Credit Card,Expense
+TXN0052,2026-01-13,Fresh Fruits & Vegetables,Food,539.0,UPI,Expense
+TXN0053,2026-01-13,Intercity Volvo Bus Ticket,Travel,612.0,Net Banking,Expense
+TXN0054,2026-01-14,Water Utility Bill,Bills,734.76,Debit Card,Expense
+TXN0055,2026-01-14,College Exam Registration Fee,Education,2653.0,Net Banking,Expense
+TXN0056,2026-01-14,Home Essentials & Decor,Shopping,1761.0,UPI,Expense
+TXN0057,2026-01-14,Metro Card Recharge,Travel,508.75,Debit Card,Expense
+TXN0058,2026-01-15,Petrol Pump Fuel Refill,Travel,535.0,UPI,Expense
+TXN0059,2026-01-16,Water Utility Bill,Bills,733.0,Net Banking,Expense
+TXN0060,2026-01-16,Jio / Airtel Mobile Recharge,Bills,809.0,UPI,Expense
+TXN0061,2026-01-16,Annual College Tuition Fee,Education,52400.0,Net Banking,Expense
+TXN0062,2026-01-16,Bakery & Breakfast,Food,283.0,UPI,Expense
+TXN0063,2026-01-16,Two-Wheeler Parking Fee,Travel,32.45,Cash,Expense
+TXN0064,2026-01-17,Fresh Fruits & Vegetables,Food,201.0,UPI,Expense
+TXN0065,2026-01-17,DMart Supermarket Groceries,Food,452.0,Credit Card,Expense
+TXN0066,2026-01-17,Miscellaneous Household Item,Others,135.0,Credit Card,Expense
+TXN0067,2026-01-18,Fresh Fruits & Vegetables,Food,315.0,UPI,Expense
+TXN0068,2026-01-18,Hackathon / Competition Prize,Others,7978.0,Net Banking,Income
+TXN0069,2026-01-19,Jio / Airtel Mobile Recharge,Bills,242.0,UPI,Expense
+TXN0070,2026-01-20,Electricity Bill Payment,Bills,1374.23,UPI,Expense
+TXN0071,2026-01-20,College Canteen Lunch,Food,102.0,Cash,Expense
+TXN0072,2026-01-20,Mobile Phone Case & Charger,Shopping,1085.44,Credit Card,Expense
+TXN0073,2026-01-20,Tutoring / Mentoring Fee Received,Others,4488.12,UPI,Income
+TXN0074,2026-01-20,Shopping Refund Credit,Others,1166.0,Credit Card,Income
+TXN0075,2026-01-21,Library Membership Renewal,Education,860.93,Net Banking,Expense
+TXN0076,2026-01-21,DMart Supermarket Groceries,Food,1752.0,Debit Card,Expense
+TXN0077,2026-01-21,FASTag Toll Recharge,Travel,486.0,UPI,Expense
+TXN0078,2026-01-21,Uber Cab Ride,Travel,729.56,UPI,Expense
+TXN0079,2026-01-22,Bakery & Breakfast,Food,177.0,UPI,Expense
+TXN0080,2026-01-23,Cloud Lab & Coding Subscription,Education,810.0,Credit Card,Expense
+TXN0081,2026-01-23,Zomato Dinner Order,Food,384.68,Credit Card,Expense
+TXN0082,2026-01-23,Flipkart Electronics Accessories,Shopping,1072.0,UPI,Expense
+TXN0083,2026-01-23,Hackathon / Competition Prize,Others,7742.78,Net Banking,Income
+TXN0084,2026-01-24,Society Maintenance Charges,Bills,1339.0,UPI,Expense
+TXN0085,2026-01-24,IRCTC Train Ticket,Travel,1444.0,UPI,Expense
+TXN0086,2026-01-25,YouTube Premium Plan,Entertainment,291.33,UPI,Expense
+TXN0087,2026-01-25,Badminton Court Booking,Entertainment,892.0,Credit Card,Expense
+TXN0088,2026-01-25,Chai & Snacks Stall,Food,169.0,Cash,Expense
+TXN0089,2026-01-25,Mobile Phone Case & Charger,Shopping,651.0,UPI,Expense
+TXN0090,2026-01-25,Tutoring / Mentoring Fee Received,Others,9357.0,UPI,Income
+TXN0091,2026-01-25,Quarterly Bank Interest Credit,Others,2892.0,Net Banking,Income
+TXN0092,2026-01-26,LPG Gas Cylinder Refill,Bills,867.89,Credit Card,Expense
+TXN0093,2026-01-26,Bank SMS / Annual Card Fee,Others,598.0,Credit Card,Expense
+TXN0094,2026-01-27,Reference Textbooks Purchase,Education,924.0,Cash,Expense
+TXN0095,2026-01-27,Photocopy & Lab Printouts,Education,313.0,UPI,Expense
+TXN0096,2026-01-27,Badminton Court Booking,Entertainment,524.15,Debit Card,Expense
+TXN0097,2026-01-27,Blinkit Grocery Order,Food,728.53,Credit Card,Expense
+TXN0098,2026-01-27,Flipkart Electronics Accessories,Shopping,1936.95,UPI,Expense
+TXN0099,2026-01-27,Personal Care & Toiletries,Shopping,929.0,UPI,Expense
+TXN0100,2026-01-27,Amazon Online Order,Shopping,1834.0,Credit Card,Expense
+TXN0101,2026-01-27,IRCTC Train Ticket,Travel,503.19,UPI,Expense
+TXN0102,2026-01-27,Sold Used Electronics / Books,Others,1268.0,UPI,Income
+TXN0103,2026-01-27,Reimbursement - Travel Claim,Others,5532.0,Net Banking,Income
+TXN0104,2026-01-28,Swiggy Food Delivery,Food,324.0,Credit Card,Expense
+TXN0105,2026-01-28,Dental Checkup & Cleaning,Healthcare,1664.0,UPI,Expense
+TXN0106,2026-01-28,Sold Used Electronics / Books,Others,4434.85,UPI,Income
+TXN0107,2026-01-29,Flipkart Electronics Accessories,Shopping,3611.65,Credit Card,Expense
+TXN0108,2026-01-29,City Bus Ticket,Travel,59.31,UPI,Expense
+TXN0109,2026-01-30,Amazon Prime Subscription,Entertainment,322.0,Credit Card,Expense
+TXN0110,2026-01-30,Zomato Dinner Order,Food,1077.67,UPI,Expense
+TXN0111,2026-01-30,Zudio Clothing Store,Shopping,1328.48,Cash,Expense
+TXN0112,2026-01-30,Uber Cab Ride,Travel,573.0,UPI,Expense
+TXN0113,2026-01-31,YouTube Premium Plan,Entertainment,173.0,UPI,Expense
+TXN0114,2026-01-31,Amazon Prime Subscription,Entertainment,686.0,UPI,Expense
+TXN0115,2026-01-31,Freelance Web / Data Project,Others,25027.0,Net Banking,Income
+TXN0116,2026-02-01,Amazon Prime Subscription,Entertainment,977.48,Debit Card,Expense
+TXN0117,2026-02-01,Zomato Dinner Order,Food,483.44,Credit Card,Expense
+TXN0118,2026-02-01,Optical Store / Spectacles,Healthcare,3009.0,UPI,Expense
+TXN0119,2026-02-01,Zudio Clothing Store,Shopping,1062.0,Debit Card,Expense
+TXN0120,2026-02-02,DMart Supermarket Groceries,Food,1434.0,Credit Card,Expense
+TXN0121,2026-02-03,YouTube Premium Plan,Entertainment,288.0,UPI,Expense
+TXN0122,2026-02-03,Birthday Gift for Friend,Others,472.0,Cash,Expense
+TXN0123,2026-02-03,Gym Monthly Membership,Others,1790.33,UPI,Expense
+TXN0124,2026-02-03,Monthly Salary / Stipend Credit,Others,98000.0,Net Banking,Income
+TXN0125,2026-02-04,Monthly Hostel / PG Rent,Bills,9500.0,Net Banking,Expense
+TXN0126,2026-02-04,Spotify Premium Renewal,Entertainment,134.0,UPI,Expense
+TXN0127,2026-02-04,College Canteen Lunch,Food,180.0,UPI,Expense
+TXN0128,2026-02-04,IRCTC Train Ticket,Travel,2245.0,UPI,Expense
+TXN0129,2026-02-05,Blinkit Grocery Order,Food,1111.0,UPI,Expense
+TXN0130,2026-02-05,Fresh Fruits & Vegetables,Food,460.47,UPI,Expense
+TXN0131,2026-02-06,College Canteen Lunch,Food,120.69,UPI,Expense
+TXN0132,2026-02-06,Birthday Gift for Friend,Others,431.0,Debit Card,Expense
+TXN0133,2026-02-07,LPG Gas Cylinder Refill,Bills,1017.0,UPI,Expense
+TXN0134,2026-02-07,Intercity Volvo Bus Ticket,Travel,1034.0,UPI,Expense
+TXN0135,2026-02-08,Broadband Wi-Fi Bill,Bills,943.0,UPI,Expense
+TXN0136,2026-02-08,Netflix Monthly Subscription,Entertainment,376.26,UPI,Expense
+TXN0137,2026-02-08,Bakery & Breakfast,Food,98.0,UPI,Expense
+TXN0138,2026-02-09,Stand-up Comedy Show Ticket,Entertainment,758.0,UPI,Expense
+TXN0139,2026-02-09,Zomato Dinner Order,Food,1000.0,UPI,Expense
+TXN0140,2026-02-09,Local Chemist Purchase,Healthcare,418.14,UPI,Expense
+TXN0141,2026-02-10,Netflix Monthly Subscription,Entertainment,606.0,Credit Card,Expense
+TXN0142,2026-02-10,Doctor Consultation Fee,Healthcare,716.0,UPI,Expense
+TXN0143,2026-02-11,DMart Supermarket Groceries,Food,1198.0,UPI,Expense
+TXN0144,2026-02-11,Footwear Store Purchase,Shopping,2792.0,Debit Card,Expense
+TXN0145,2026-02-11,Footwear Store Purchase,Shopping,3304.0,UPI,Expense
+TXN0146,2026-02-12,DTH / Cable TV Recharge,Bills,455.0,UPI,Expense
+TXN0147,2026-02-13,Chai & Snacks Stall,Food,149.0,Cash,Expense
+TXN0148,2026-02-13,Bakery & Breakfast,Food,144.0,UPI,Expense
+TXN0149,2026-02-13,Bakery & Breakfast,Food,130.0,UPI,Expense
+TXN0150,2026-02-13,Dental Root Canal & Crown Surgery,Healthcare,41400.0,Credit Card,Expense
+TXN0151,2026-02-13,IRCTC Train Ticket,Travel,932.0,UPI,Expense
+TXN0152,2026-02-14,DTH / Cable TV Recharge,Bills,257.63,UPI,Expense
+TXN0153,2026-02-14,Spotify Premium Renewal,Entertainment,153.72,Credit Card,Expense
+TXN0154,2026-02-15,Coursera Certification Fee,Education,3111.0,UPI,Expense
+TXN0155,2026-02-15,Reference Textbooks Purchase,Education,914.0,UPI,Expense
+TXN0156,2026-02-15,Bakery & Breakfast,Food,346.0,UPI,Expense
+TXN0157,2026-02-16,Jio / Airtel Mobile Recharge,Bills,398.0,UPI,Expense
+TXN0158,2026-02-16,Laptop Motherboard Replacement,Others,23200.0,UPI,Expense
+TXN0159,2026-02-16,Home Essentials & Decor,Shopping,1810.0,Debit Card,Expense
+TXN0160,2026-02-16,FASTag Toll Recharge,Travel,637.0,UPI,Expense
+TXN0161,2026-02-17,Swiggy Food Delivery,Food,614.0,UPI,Expense
+TXN0162,2026-02-17,Miscellaneous Household Item,Others,556.0,UPI,Expense
+TXN0163,2026-02-17,Footwear Store Purchase,Shopping,1072.0,Credit Card,Expense
+TXN0164,2026-02-17,Footwear Store Purchase,Shopping,2720.0,Credit Card,Expense
+TXN0165,2026-02-17,Ola Auto / Mini Ride,Travel,273.0,Debit Card,Expense
+TXN0166,2026-02-18,Workshop / Hackathon Fee,Education,1346.0,Credit Card,Expense
+TXN0167,2026-02-18,College Canteen Lunch,Food,116.0,UPI,Expense
+TXN0168,2026-02-18,Two-Wheeler Parking Fee,Travel,51.0,Cash,Expense
+TXN0169,2026-02-19,Bakery & Breakfast,Food,308.0,Cash,Expense
+TXN0170,2026-02-19,Fresh Fruits & Vegetables,Food,160.0,Cash,Expense
+TXN0171,2026-02-19,College Canteen Lunch,Food,97.62,UPI,Expense
+TXN0172,2026-02-19,Chai & Snacks Stall,Food,143.0,UPI,Expense
+TXN0173,2026-02-19,Auto Rickshaw Ride,Travel,118.0,UPI,Expense
+TXN0174,2026-02-20,College Canteen Lunch,Food,145.31,UPI,Expense
+TXN0175,2026-02-20,Auto Rickshaw Ride,Travel,188.0,Cash,Expense
+TXN0176,2026-02-21,LPG Gas Cylinder Refill,Bills,1145.54,Cash,Expense
+TXN0177,2026-02-22,College Canteen Lunch,Food,158.0,UPI,Expense
+TXN0178,2026-02-23,DMart Supermarket Groceries,Food,1985.0,UPI,Expense
+TXN0179,2026-02-23,Fresh Fruits & Vegetables,Food,330.0,Cash,Expense
+TXN0180,2026-02-24,Coursera Certification Fee,Education,4142.0,Credit Card,Expense
+TXN0181,2026-02-25,Annual Vehicle & Health Insurance,Bills,35500.0,Net Banking,Expense
+TXN0182,2026-02-25,Local Chemist Purchase,Healthcare,341.0,Cash,Expense
+TXN0183,2026-02-25,IRCTC Train Ticket,Travel,2107.0,Net Banking,Expense
+TXN0184,2026-02-25,Two-Wheeler Parking Fee,Travel,47.0,UPI,Expense
+TXN0185,2026-02-26,Zomato Dinner Order,Food,772.0,UPI,Expense
+TXN0186,2026-02-26,Two-Wheeler Parking Fee,Travel,27.0,UPI,Expense
+TXN0187,2026-02-26,Intercity Volvo Bus Ticket,Travel,2068.0,UPI,Expense
+TXN0188,2026-02-27,Emergency Hospitalization Bill,Healthcare,65700.0,Credit Card,Expense
+TXN0189,2026-02-27,Courier & Parcel Charges,Others,145.0,UPI,Expense
+TXN0190,2026-02-27,Home Essentials & Decor,Shopping,2520.0,Credit Card,Expense
+TXN0191,2026-02-27,Personal Care & Toiletries,Shopping,573.01,Credit Card,Expense
+TXN0192,2026-02-27,Petrol Pump Fuel Refill,Travel,1537.0,UPI,Expense
+TXN0193,2026-02-28,Chai & Snacks Stall,Food,88.0,UPI,Expense
+TXN0194,2026-03-01,Zomato Dinner Order,Food,1032.0,Credit Card,Expense
+TXN0195,2026-03-01,Chai & Snacks Stall,Food,133.0,UPI,Expense
+TXN0196,2026-03-01,Shopping Refund Credit,Others,2666.0,Net Banking,Income
+TXN0197,2026-03-02,Electricity Bill Payment,Bills,2923.0,Net Banking,Expense
+TXN0198,2026-03-02,Personal Care & Toiletries,Shopping,1028.39,UPI,Expense
+TXN0199,2026-03-02,Monthly Salary / Stipend Credit,Others,98000.0,Net Banking,Income
+TXN0200,2026-03-02,Sold Used Electronics / Books,Others,3000.0,UPI,Income
+TXN0201,2026-03-03,Monthly Hostel / PG Rent,Bills,9500.0,Net Banking,Expense
+TXN0202,2026-03-03,Apollo Pharmacy Medicines,Healthcare,583.0,UPI,Expense
+TXN0203,2026-03-03,Flipkart Electronics Accessories,Shopping,1526.0,Credit Card,Expense
+TXN0204,2026-03-04,Amazon Prime Subscription,Entertainment,578.0,Credit Card,Expense
+TXN0205,2026-03-04,Footwear Store Purchase,Shopping,3560.0,UPI,Expense
+TXN0206,2026-03-04,Ola Auto / Mini Ride,Travel,546.0,Credit Card,Expense
+TXN0207,2026-03-05,BookMyShow Movie Tickets,Entertainment,1138.0,UPI,Expense
+TXN0208,2026-03-05,Spotify Premium Renewal,Entertainment,134.0,UPI,Expense
+TXN0209,2026-03-05,Dental Checkup & Cleaning,Healthcare,1616.0,Credit Card,Expense
+TXN0210,2026-03-05,Personal Care & Toiletries,Shopping,519.0,Debit Card,Expense
+TXN0211,2026-03-06,Workshop / Hackathon Fee,Education,983.26,UPI,Expense
+TXN0212,2026-03-07,Personal Care & Toiletries,Shopping,373.0,UPI,Expense
+TXN0213,2026-03-07,Mobile Phone Case & Charger,Shopping,848.0,UPI,Expense
+TXN0214,2026-03-09,Zomato Dinner Order,Food,877.0,UPI,Expense
+TXN0215,2026-03-09,FASTag Toll Recharge,Travel,349.0,Credit Card,Expense
+TXN0216,2026-03-09,Freelance Web / Data Project,Others,20548.92,Net Banking,Income
+TXN0217,2026-03-10,MacBook / Laptop Purchase,Shopping,82700.0,Credit Card,Expense
+TXN0218,2026-03-10,Two-Wheeler Parking Fee,Travel,73.0,Cash,Expense
+TXN0219,2026-03-11,Broadband Wi-Fi Bill,Bills,943.0,Credit Card,Expense
+TXN0220,2026-03-11,Fresh Fruits & Vegetables,Food,294.97,Cash,Expense
+TXN0221,2026-03-11,Stationery & Notebooks,Shopping,568.44,Cash,Expense
+TXN0222,2026-03-12,Spotify Premium Renewal,Entertainment,148.37,Debit Card,Expense
+TXN0223,2026-03-12,Chai & Snacks Stall,Food,54.52,Cash,Expense
+TXN0224,2026-03-12,College Canteen Lunch,Food,132.0,Cash,Expense
+TXN0225,2026-03-12,Local Chemist Purchase,Healthcare,115.43,UPI,Expense
+TXN0226,2026-03-12,Freelance Web / Data Project,Others,21963.0,Net Banking,Income
+TXN0227,2026-03-13,IRCTC Train Ticket,Travel,1129.0,Credit Card,Expense
+TXN0228,2026-03-14,FASTag Toll Recharge,Travel,1054.0,UPI,Expense
+TXN0229,2026-03-15,Local Restaurant Dinner,Food,462.0,Credit Card,Expense
+TXN0230,2026-03-16,Local Restaurant Dinner,Food,1808.25,UPI,Expense
+TXN0231,2026-03-16,Cafe Coffee Day,Food,549.0,UPI,Expense
+TXN0232,2026-03-17,Ola Auto / Mini Ride,Travel,439.0,UPI,Expense
+TXN0233,2026-03-18,Home Essentials & Decor,Shopping,909.0,Credit Card,Expense
+TXN0234,2026-03-18,IRCTC Train Ticket,Travel,2288.25,Debit Card,Expense
+TXN0235,2026-03-18,Tutoring / Mentoring Fee Received,Others,6472.0,UPI,Income
+TXN0236,2026-03-19,Society Maintenance Charges,Bills,1935.0,Debit Card,Expense
+TXN0237,2026-03-19,Footwear Store Purchase,Shopping,2935.4,Debit Card,Expense
+TXN0238,2026-03-20,BookMyShow Movie Tickets,Entertainment,815.0,Credit Card,Expense
+TXN0239,2026-03-20,Gym Monthly Membership,Others,2273.0,Debit Card,Expense
+TXN0240,2026-03-21,Birthday Gift for Friend,Others,2078.0,UPI,Expense
+TXN0241,2026-03-21,Mobile Phone Case & Charger,Shopping,1337.0,Debit Card,Expense
+TXN0242,2026-03-21,Ola Auto / Mini Ride,Travel,601.22,UPI,Expense
+TXN0243,2026-03-21,Uber Cab Ride,Travel,478.0,Debit Card,Expense
+TXN0244,2026-03-22,LPG Gas Cylinder Refill,Bills,993.0,UPI,Expense
+TXN0245,2026-03-22,Personal Care & Toiletries,Shopping,330.0,Debit Card,Expense
+TXN0246,2026-03-22,Credit Card Cashback Reward,Others,1037.0,Net Banking,Income
+TXN0247,2026-03-23,Amazon Prime Subscription,Entertainment,440.0,UPI,Expense
+TXN0248,2026-03-23,Dental Checkup & Cleaning,Healthcare,1824.0,UPI,Expense
+TXN0249,2026-03-24,Project Hardware Components,Education,2066.0,Debit Card,Expense
+TXN0250,2026-03-24,Bakery & Breakfast,Food,296.0,Cash,Expense
+TXN0251,2026-03-25,Local Restaurant Dinner,Food,1798.0,UPI,Expense
+TXN0252,2026-03-25,Annual Performance Bonus Credit,Others,50600.0,Net Banking,Income
+TXN0253,2026-03-26,Local Restaurant Dinner,Food,1165.0,UPI,Expense
+TXN0254,2026-03-26,City Bus Ticket,Travel,72.0,UPI,Expense
+TXN0255,2026-03-26,IRCTC Train Ticket,Travel,1004.0,UPI,Expense
+TXN0256,2026-03-26,Two-Wheeler Parking Fee,Travel,35.91,Cash,Expense
+TXN0257,2026-03-27,Gaming Store Purchase,Entertainment,432.0,UPI,Expense
+TXN0258,2026-03-27,Home Essentials & Decor,Shopping,2851.0,Credit Card,Expense
+TXN0259,2026-03-28,Electricity Bill Payment,Bills,3118.93,UPI,Expense
+TXN0260,2026-03-28,Fresh Fruits & Vegetables,Food,516.0,UPI,Expense
+TXN0261,2026-03-28,College Canteen Lunch,Food,131.0,UPI,Expense
+TXN0262,2026-03-28,Cafe Coffee Day,Food,511.0,UPI,Expense
+TXN0263,2026-03-28,Zomato Dinner Order,Food,400.0,UPI,Expense
+TXN0264,2026-03-28,Sold Used Electronics / Books,Others,1889.0,Cash,Income
+TXN0265,2026-03-29,Doctor Consultation Fee,Healthcare,369.0,UPI,Expense
+TXN0266,2026-03-29,Stationery & Notebooks,Shopping,723.0,Cash,Expense
+TXN0267,2026-03-29,Stationery & Notebooks,Shopping,322.0,Cash,Expense
+TXN0268,2026-03-29,Petrol Pump Fuel Refill,Travel,1127.83,Debit Card,Expense
+TXN0269,2026-03-30,BookMyShow Movie Tickets,Entertainment,527.0,Credit Card,Expense
+TXN0270,2026-03-30,College Canteen Lunch,Food,206.0,UPI,Expense
+TXN0271,2026-03-30,Gym Monthly Membership,Others,1662.11,Credit Card,Expense
+TXN0272,2026-03-31,Amazon Prime Subscription,Entertainment,848.0,Credit Card,Expense
+TXN0273,2026-03-31,Badminton Court Booking,Entertainment,765.69,Cash,Expense
+TXN0274,2026-04-01,Amazon Prime Subscription,Entertainment,1498.25,Credit Card,Expense
+TXN0275,2026-04-01,Bakery & Breakfast,Food,230.0,Cash,Expense
+TXN0276,2026-04-01,College Canteen Lunch,Food,179.0,UPI,Expense
+TXN0277,2026-04-01,Swiggy Food Delivery,Food,556.0,UPI,Expense
+TXN0278,2026-04-01,Personal Care & Toiletries,Shopping,298.0,UPI,Expense
+TXN0279,2026-04-01,IRCTC Train Ticket,Travel,1748.0,Credit Card,Expense
+TXN0280,2026-04-01,Monthly Salary / Stipend Credit,Others,110000.0,Net Banking,Income
+TXN0281,2026-04-02,Badminton Court Booking,Entertainment,425.83,UPI,Expense
+TXN0282,2026-04-02,Swiggy Food Delivery,Food,443.86,UPI,Expense
+TXN0283,2026-04-03,Monthly Hostel / PG Rent,Bills,9500.0,UPI,Expense
+TXN0284,2026-04-03,Fresh Fruits & Vegetables,Food,366.0,Cash,Expense
+TXN0285,2026-04-04,Amazon Prime Subscription,Entertainment,619.0,Credit Card,Expense
+TXN0286,2026-04-04,College Canteen Lunch,Food,216.0,UPI,Expense
+TXN0287,2026-04-05,Stand-up Comedy Show Ticket,Entertainment,1036.75,Credit Card,Expense
+TXN0288,2026-04-05,Auto Rickshaw Ride,Travel,78.14,Cash,Expense
+TXN0289,2026-04-05,Two-Wheeler Parking Fee,Travel,75.0,Cash,Expense
+TXN0290,2026-04-06,College Canteen Lunch,Food,168.36,UPI,Expense
+TXN0291,2026-04-06,Mobile Phone Case & Charger,Shopping,372.0,Debit Card,Expense
+TXN0292,2026-04-06,FASTag Toll Recharge,Travel,707.0,UPI,Expense
+TXN0293,2026-04-07,Bakery & Breakfast,Food,343.0,UPI,Expense
+TXN0294,2026-04-08,Cloud Lab & Coding Subscription,Education,1669.0,Credit Card,Expense
+TXN0295,2026-04-08,DMart Supermarket Groceries,Food,1142.0,UPI,Expense
+TXN0296,2026-04-08,Zudio Clothing Store,Shopping,1538.0,Credit Card,Expense
+TXN0297,2026-04-10,Project Hardware Components,Education,2170.0,UPI,Expense
+TXN0298,2026-04-10,Fresh Fruits & Vegetables,Food,304.93,Cash,Expense
+TXN0299,2026-04-10,Intercity Volvo Bus Ticket,Travel,1454.0,Net Banking,Expense
+TXN0300,2026-04-12,Reference Textbooks Purchase,Education,1415.03,Debit Card,Expense
+TXN0301,2026-04-12,Chai & Snacks Stall,Food,43.0,UPI,Expense
+TXN0302,2026-04-13,LPG Gas Cylinder Refill,Bills,916.0,UPI,Expense
+TXN0303,2026-04-13,Udemy Online Course,Education,1143.2,Credit Card,Expense
+TXN0304,2026-04-13,Coursera Certification Fee,Education,3051.0,Debit Card,Expense
+TXN0305,2026-04-13,Zudio Clothing Store,Shopping,1941.0,UPI,Expense
+TXN0306,2026-04-14,Broadband Wi-Fi Bill,Bills,943.0,Net Banking,Expense
+TXN0307,2026-04-14,Society Maintenance Charges,Bills,1603.82,Net Banking,Expense
+TXN0308,2026-04-14,Project Hardware Components,Education,1488.0,UPI,Expense
+TXN0309,2026-04-14,Blinkit Grocery Order,Food,1021.0,UPI,Expense
+TXN0310,2026-04-14,Optical Store / Spectacles,Healthcare,2830.04,Credit Card,Expense
+TXN0311,2026-04-14,Uber Cab Ride,Travel,732.72,Debit Card,Expense
+TXN0312,2026-04-15,Fresh Fruits & Vegetables,Food,249.32,UPI,Expense
+TXN0313,2026-04-16,Metro Card Recharge,Travel,798.14,Debit Card,Expense
+TXN0314,2026-04-17,Jio / Airtel Mobile Recharge,Bills,767.0,UPI,Expense
+TXN0315,2026-04-17,Fresh Fruits & Vegetables,Food,210.91,Cash,Expense
+TXN0316,2026-04-17,Petrol Pump Fuel Refill,Travel,2129.54,UPI,Expense
+TXN0317,2026-04-18,Apollo Pharmacy Medicines,Healthcare,831.75,Cash,Expense
+TXN0318,2026-04-18,City Bus Ticket,Travel,101.0,Cash,Expense
+TXN0319,2026-04-19,Blinkit Grocery Order,Food,851.0,Debit Card,Expense
+TXN0320,2026-04-19,Myntra Apparel Purchase,Shopping,3150.91,Credit Card,Expense
+TXN0321,2026-04-20,Society Maintenance Charges,Bills,2276.0,UPI,Expense
+TXN0322,2026-04-20,Uber Cab Ride,Travel,211.0,Debit Card,Expense
+TXN0323,2026-04-20,IRCTC Train Ticket,Travel,773.0,Debit Card,Expense
+TXN0324,2026-04-20,Tutoring / Mentoring Fee Received,Others,5624.54,UPI,Income
+TXN0325,2026-04-21,Cafe Coffee Day,Food,342.08,UPI,Expense
+TXN0326,2026-04-21,Ola Auto / Mini Ride,Travel,312.5,UPI,Expense
+TXN0327,2026-04-21,Hackathon / Competition Prize,Others,8620.0,UPI,Income
+TXN0328,2026-04-21,Tutoring / Mentoring Fee Received,Others,4081.0,Net Banking,Income
+TXN0329,2026-04-23,Vitamins & Supplements,Healthcare,1065.0,UPI,Expense
+TXN0330,2026-04-23,Credit Card Cashback Reward,Others,1610.91,UPI,Income
+TXN0331,2026-04-24,DTH / Cable TV Recharge,Bills,456.0,Credit Card,Expense
+TXN0332,2026-04-24,Fresh Fruits & Vegetables,Food,366.0,Cash,Expense
+TXN0333,2026-04-24,Local Restaurant Dinner,Food,839.0,Credit Card,Expense
+TXN0334,2026-04-24,Blinkit Grocery Order,Food,899.0,Debit Card,Expense
+TXN0335,2026-04-25,College Exam Registration Fee,Education,2461.0,Debit Card,Expense
+TXN0336,2026-04-25,Bakery & Breakfast,Food,304.0,Cash,Expense
+TXN0337,2026-04-26,Salon / Haircut Service,Others,300.0,Cash,Expense
+TXN0338,2026-04-26,Miscellaneous Household Item,Others,433.0,Cash,Expense
+TXN0339,2026-04-27,Stand-up Comedy Show Ticket,Entertainment,915.26,UPI,Expense
+TXN0340,2026-04-27,Swiggy Food Delivery,Food,185.0,UPI,Expense
+TXN0341,2026-04-27,Flipkart Electronics Accessories,Shopping,2636.0,UPI,Expense
+TXN0342,2026-04-29,Zomato Dinner Order,Food,978.0,Debit Card,Expense
+TXN0343,2026-04-29,Fresh Fruits & Vegetables,Food,545.0,Cash,Expense
+TXN0344,2026-04-30,Zomato Dinner Order,Food,955.0,Debit Card,Expense
+TXN0345,2026-05-01,Stationery & Notebooks,Shopping,695.85,Cash,Expense
+TXN0346,2026-05-01,Two-Wheeler Parking Fee,Travel,85.0,UPI,Expense
+TXN0347,2026-05-01,Monthly Salary / Stipend Credit,Others,110000.0,Net Banking,Income
+TXN0348,2026-05-02,College Canteen Lunch,Food,179.0,UPI,Expense
+TXN0349,2026-05-03,Vitamins & Supplements,Healthcare,1038.0,UPI,Expense
+TXN0350,2026-05-03,Dental Checkup & Cleaning,Healthcare,1613.0,UPI,Expense
+TXN0351,2026-05-03,Uber Cab Ride,Travel,744.15,UPI,Expense
+TXN0352,2026-05-04,Home Security Deposit Top-Up,Bills,34000.0,Net Banking,Expense
+TXN0353,2026-05-04,Monthly Hostel / PG Rent,Bills,9500.0,Net Banking,Expense
+TXN0354,2026-05-04,Uber Cab Ride,Travel,452.0,UPI,Expense
+TXN0355,2026-05-04,FASTag Toll Recharge,Travel,523.0,UPI,Expense
+TXN0356,2026-05-05,Workshop / Hackathon Fee,Education,315.5,UPI,Expense
+TXN0357,2026-05-05,Bowling / Arcade Outing,Entertainment,702.0,UPI,Expense
+TXN0358,2026-05-05,YouTube Premium Plan,Entertainment,180.0,Credit Card,Expense
+TXN0359,2026-05-05,College Canteen Lunch,Food,179.13,UPI,Expense
+TXN0360,2026-05-05,Diagnostic Lab Blood Test,Healthcare,1274.0,Credit Card,Expense
+TXN0361,2026-05-06,Zomato Dinner Order,Food,638.0,UPI,Expense
+TXN0362,2026-05-07,Photocopy & Lab Printouts,Education,183.0,Cash,Expense
+TXN0363,2026-05-07,Spotify Premium Renewal,Entertainment,163.0,UPI,Expense
+TXN0364,2026-05-07,Uber Cab Ride,Travel,490.0,UPI,Expense
+TXN0365,2026-05-07,Intercity Volvo Bus Ticket,Travel,1912.0,Net Banking,Expense
+TXN0366,2026-05-08,Gym Monthly Membership,Others,1184.0,UPI,Expense
+TXN0367,2026-05-09,College Canteen Lunch,Food,137.0,Cash,Expense
+TXN0368,2026-05-09,Diagnostic Lab Blood Test,Healthcare,1576.0,Credit Card,Expense
+TXN0369,2026-05-09,IRCTC Train Ticket,Travel,910.3,UPI,Expense
+TXN0370,2026-05-10,Fresh Fruits & Vegetables,Food,479.0,Cash,Expense
+TXN0371,2026-05-10,Amazon Online Order,Shopping,2573.0,UPI,Expense
+TXN0372,2026-05-10,IRCTC Train Ticket,Travel,1033.0,Debit Card,Expense
+TXN0373,2026-05-11,Broadband Wi-Fi Bill,Bills,943.0,Net Banking,Expense
+TXN0374,2026-05-11,Bakery & Breakfast,Food,273.0,Cash,Expense
+TXN0375,2026-05-11,Local Restaurant Dinner,Food,632.72,UPI,Expense
+TXN0376,2026-05-11,Cafe Coffee Day,Food,585.0,Credit Card,Expense
+TXN0377,2026-05-11,College Canteen Lunch,Food,166.09,UPI,Expense
+TXN0378,2026-05-12,Fresh Fruits & Vegetables,Food,366.86,UPI,Expense
+TXN0379,2026-05-12,Personal Care & Toiletries,Shopping,793.0,UPI,Expense
+TXN0380,2026-05-12,Metro Card Recharge,Travel,755.76,UPI,Expense
+TXN0381,2026-05-13,Dental Checkup & Cleaning,Healthcare,1151.0,UPI,Expense
+TXN0382,2026-05-13,Salon / Haircut Service,Others,319.0,Debit Card,Expense
+TXN0383,2026-05-14,Badminton Court Booking,Entertainment,494.0,UPI,Expense
+TXN0384,2026-05-14,Blinkit Grocery Order,Food,1321.0,Debit Card,Expense
+TXN0385,2026-05-14,Optical Store / Spectacles,Healthcare,2004.0,Cash,Expense
+TXN0386,2026-05-14,Optical Store / Spectacles,Healthcare,1762.0,UPI,Expense
+TXN0387,2026-05-14,Myntra Apparel Purchase,Shopping,1569.1,Net Banking,Expense
+TXN0388,2026-05-15,Vitamins & Supplements,Healthcare,1578.0,Debit Card,Expense
+TXN0389,2026-05-15,Diagnostic Lab Blood Test,Healthcare,1403.0,UPI,Expense
+TXN0390,2026-05-16,Gym Monthly Membership,Others,2396.0,Credit Card,Expense
+TXN0391,2026-05-17,Dental Checkup & Cleaning,Healthcare,1046.0,Debit Card,Expense
+TXN0392,2026-05-18,Library Membership Renewal,Education,1377.0,UPI,Expense
+TXN0393,2026-05-18,Chai & Snacks Stall,Food,72.78,UPI,Expense
+TXN0394,2026-05-18,Chai & Snacks Stall,Food,104.0,UPI,Expense
+TXN0395,2026-05-18,Freelance Web / Data Project,Others,27704.43,Net Banking,Income
+TXN0396,2026-05-19,DMart Supermarket Groceries,Food,1518.0,Credit Card,Expense
+TXN0397,2026-05-20,Library Membership Renewal,Education,1113.0,UPI,Expense
+TXN0398,2026-05-21,College Canteen Lunch,Food,104.0,Cash,Expense
+TXN0399,2026-05-21,Swiggy Food Delivery,Food,830.0,UPI,Expense
+TXN0400,2026-05-22,Chai & Snacks Stall,Food,157.0,UPI,Expense
+TXN0401,2026-05-22,Auto Rickshaw Ride,Travel,151.79,Cash,Expense
+TXN0402,2026-05-23,DTH / Cable TV Recharge,Bills,453.0,Credit Card,Expense
+TXN0403,2026-05-23,Udemy Online Course,Education,480.77,Credit Card,Expense
+TXN0404,2026-05-23,Cafe Coffee Day,Food,240.0,Credit Card,Expense
+TXN0405,2026-05-23,Miscellaneous Household Item,Others,403.6,Cash,Expense
+TXN0406,2026-05-23,Amazon Online Order,Shopping,1689.71,UPI,Expense
+TXN0407,2026-05-24,Jio / Airtel Mobile Recharge,Bills,507.01,UPI,Expense
+TXN0408,2026-05-24,Electricity Bill Payment,Bills,2818.0,Credit Card,Expense
+TXN0409,2026-05-24,Salon / Haircut Service,Others,858.99,UPI,Expense
+TXN0410,2026-05-24,Birthday Gift for Friend,Others,644.11,Credit Card,Expense
+TXN0411,2026-05-24,Mobile Phone Case & Charger,Shopping,308.86,UPI,Expense
+TXN0412,2026-05-24,Petrol Pump Fuel Refill,Travel,1428.0,Credit Card,Expense
+TXN0413,2026-05-26,Dental Checkup & Cleaning,Healthcare,1328.0,Cash,Expense
+TXN0414,2026-05-27,Gym Monthly Membership,Others,1895.0,UPI,Expense
+TXN0415,2026-05-27,Myntra Apparel Purchase,Shopping,3139.0,Credit Card,Expense
+TXN0416,2026-05-28,Reference Textbooks Purchase,Education,1303.46,UPI,Expense
+TXN0417,2026-05-28,Library Membership Renewal,Education,1184.48,UPI,Expense
+TXN0418,2026-05-28,Zudio Clothing Store,Shopping,1945.61,Credit Card,Expense
+TXN0419,2026-05-29,Photocopy & Lab Printouts,Education,250.0,UPI,Expense
+TXN0420,2026-05-29,Amazon Prime Subscription,Entertainment,698.0,Credit Card,Expense
+TXN0421,2026-05-29,Stationery & Notebooks,Shopping,522.0,UPI,Expense
+TXN0422,2026-05-30,DMart Supermarket Groceries,Food,820.0,Credit Card,Expense
+TXN0423,2026-05-30,Swiggy Food Delivery,Food,424.0,UPI,Expense
+TXN0424,2026-05-30,Mobile Phone Case & Charger,Shopping,1274.0,UPI,Expense
+TXN0425,2026-05-31,Zomato Dinner Order,Food,600.0,Debit Card,Expense
+TXN0426,2026-05-31,Gym Monthly Membership,Others,1990.15,Credit Card,Expense
+TXN0427,2026-05-31,Amazon Online Order,Shopping,415.0,UPI,Expense
+TXN0428,2026-05-31,Reimbursement - Travel Claim,Others,8510.0,Net Banking,Income
+TXN0429,2026-06-01,Coursera Certification Fee,Education,2282.0,Credit Card,Expense
+TXN0430,2026-06-01,Gaming Store Purchase,Entertainment,691.0,Debit Card,Expense
+TXN0431,2026-06-01,Chai & Snacks Stall,Food,58.48,Cash,Expense
+TXN0432,2026-06-01,FASTag Toll Recharge,Travel,864.12,UPI,Expense
+TXN0433,2026-06-02,Blinkit Grocery Order,Food,1332.0,UPI,Expense
+TXN0434,2026-06-02,Fresh Fruits & Vegetables,Food,236.55,UPI,Expense
+TXN0435,2026-06-02,Metro Card Recharge,Travel,734.27,Debit Card,Expense
+TXN0436,2026-06-02,Petrol Pump Fuel Refill,Travel,1455.0,UPI,Expense
+TXN0437,2026-06-03,Local Restaurant Dinner,Food,754.0,Credit Card,Expense
+TXN0438,2026-06-03,Bakery & Breakfast,Food,96.0,UPI,Expense
+TXN0439,2026-06-03,Doctor Consultation Fee,Healthcare,879.94,UPI,Expense
+TXN0440,2026-06-03,Myntra Apparel Purchase,Shopping,969.0,Debit Card,Expense
+TXN0441,2026-06-04,Monthly Hostel / PG Rent,Bills,9500.0,Net Banking,Expense
+TXN0442,2026-06-04,Metro Card Recharge,Travel,309.0,UPI,Expense
+TXN0443,2026-06-05,Water Utility Bill,Bills,398.88,Debit Card,Expense
+TXN0444,2026-06-05,Cafe Coffee Day,Food,244.22,UPI,Expense
+TXN0445,2026-06-05,Ola Auto / Mini Ride,Travel,510.0,Debit Card,Expense
+TXN0446,2026-06-05,Two-Wheeler Parking Fee,Travel,89.34,Cash,Expense
+TXN0447,2026-06-05,Monthly Salary / Stipend Credit,Others,95000.0,Net Banking,Income
+TXN0448,2026-06-06,Zudio Clothing Store,Shopping,810.63,Credit Card,Expense
+TXN0449,2026-06-07,Gaming Store Purchase,Entertainment,641.0,UPI,Expense
+TXN0450,2026-06-07,Diagnostic Lab Blood Test,Healthcare,1775.0,Debit Card,Expense
+TXN0451,2026-06-08,Broadband Wi-Fi Bill,Bills,943.0,UPI,Expense
+TXN0452,2026-06-08,Udemy Online Course,Education,553.15,Credit Card,Expense
+TXN0453,2026-06-08,BookMyShow Movie Tickets,Entertainment,862.0,UPI,Expense
+TXN0454,2026-06-08,Gaming Store Purchase,Entertainment,882.0,Debit Card,Expense
+TXN0455,2026-06-08,Personal Care & Toiletries,Shopping,802.83,Cash,Expense
+TXN0456,2026-06-09,Bakery & Breakfast,Food,117.0,Cash,Expense
+TXN0457,2026-06-09,College Canteen Lunch,Food,90.0,Cash,Expense
+TXN0458,2026-06-09,Chai & Snacks Stall,Food,153.0,UPI,Expense
+TXN0459,2026-06-09,Bakery & Breakfast,Food,244.0,Cash,Expense
+TXN0460,2026-06-09,Personal Care & Toiletries,Shopping,580.14,UPI,Expense
+TXN0461,2026-06-10,Udemy Online Course,Education,670.0,Debit Card,Expense
+TXN0462,2026-06-10,Flipkart Electronics Accessories,Shopping,1367.51,Credit Card,Expense
+TXN0463,2026-06-10,Amazon Online Order,Shopping,2697.0,Credit Card,Expense
+TXN0464,2026-06-10,Petrol Pump Fuel Refill,Travel,941.0,UPI,Expense
+TXN0465,2026-06-10,Auto Rickshaw Ride,Travel,88.93,Cash,Expense
+TXN0466,2026-06-11,Badminton Court Booking,Entertainment,826.0,UPI,Expense
+TXN0467,2026-06-11,City Bus Ticket,Travel,33.0,UPI,Expense
+TXN0468,2026-06-11,Quarterly Bank Interest Credit,Others,911.0,Net Banking,Income
+TXN0469,2026-06-12,Courier & Parcel Charges,Others,458.0,Cash,Expense
+TXN0470,2026-06-12,Personal Care & Toiletries,Shopping,448.22,Credit Card,Expense
+TXN0471,2026-06-12,Petrol Pump Fuel Refill,Travel,1606.0,UPI,Expense
+TXN0472,2026-06-12,Intercity Volvo Bus Ticket,Travel,2040.0,Credit Card,Expense
+TXN0473,2026-06-12,Tutoring / Mentoring Fee Received,Others,8204.0,UPI,Income
+TXN0474,2026-06-13,Personal Care & Toiletries,Shopping,382.0,UPI,Expense
+TXN0475,2026-06-13,Uber Cab Ride,Travel,813.0,Credit Card,Expense
+TXN0476,2026-06-14,Home Appliance - Split AC,Shopping,39700.0,Debit Card,Expense
+TXN0477,2026-06-15,Flipkart Electronics Accessories,Shopping,1119.91,UPI,Expense
+TXN0478,2026-06-15,IRCTC Train Ticket,Travel,1728.0,UPI,Expense
+TXN0479,2026-06-16,BookMyShow Movie Tickets,Entertainment,706.39,UPI,Expense
+TXN0480,2026-06-16,Bakery & Breakfast,Food,266.0,Cash,Expense
+TXN0481,2026-06-16,College Canteen Lunch,Food,78.0,UPI,Expense
+TXN0482,2026-06-16,FASTag Toll Recharge,Travel,654.0,UPI,Expense
+TXN0483,2026-06-17,Society Maintenance Charges,Bills,1389.81,UPI,Expense
+TXN0484,2026-06-17,Badminton Court Booking,Entertainment,508.49,Debit Card,Expense
+TXN0485,2026-06-17,Personal Care & Toiletries,Shopping,583.0,Cash,Expense
+TXN0486,2026-06-18,Fresh Fruits & Vegetables,Food,216.0,UPI,Expense
+TXN0487,2026-06-18,Blinkit Grocery Order,Food,258.55,Credit Card,Expense
+TXN0488,2026-06-19,BookMyShow Movie Tickets,Entertainment,551.0,UPI,Expense
+TXN0489,2026-06-19,Cafe Coffee Day,Food,278.0,UPI,Expense
+TXN0490,2026-06-19,Blinkit Grocery Order,Food,1188.0,Credit Card,Expense
+TXN0491,2026-06-19,Home Essentials & Decor,Shopping,781.63,Debit Card,Expense
+TXN0492,2026-06-19,Footwear Store Purchase,Shopping,2374.0,Credit Card,Expense
+TXN0493,2026-06-20,DMart Supermarket Groceries,Food,579.0,Credit Card,Expense
+TXN0494,2026-06-23,Electricity Bill Payment,Bills,823.0,Debit Card,Expense
+TXN0495,2026-06-23,Cloud Lab & Coding Subscription,Education,588.03,Debit Card,Expense
+TXN0496,2026-06-23,Badminton Court Booking,Entertainment,720.98,UPI,Expense
+TXN0497,2026-06-23,Spotify Premium Renewal,Entertainment,133.0,Debit Card,Expense
+TXN0498,2026-06-24,Local Restaurant Dinner,Food,467.0,Cash,Expense
+TXN0499,2026-06-24,Flipkart Electronics Accessories,Shopping,2145.0,Debit Card,Expense
+TXN0500,2026-06-24,Reimbursement - Travel Claim,Others,5830.14,Net Banking,Income
+TXN0501,2026-06-24,Sold Used Electronics / Books,Others,7614.67,UPI,Income
+TXN0502,2026-06-25,Local Restaurant Dinner,Food,1365.0,UPI,Expense
+TXN0503,2026-06-26,Zomato Dinner Order,Food,556.8,Credit Card,Expense
+TXN0504,2026-06-27,Workshop / Hackathon Fee,Education,796.0,UPI,Expense
+TXN0505,2026-06-27,Gaming Store Purchase,Entertainment,1055.0,Credit Card,Expense
+TXN0506,2026-06-28,Bowling / Arcade Outing,Entertainment,826.0,Credit Card,Expense
+TXN0507,2026-06-28,Swiggy Food Delivery,Food,466.45,Debit Card,Expense
+TXN0508,2026-06-28,Petrol Pump Fuel Refill,Travel,752.0,UPI,Expense
+TXN0509,2026-06-29,Cloud Lab & Coding Subscription,Education,1041.84,Credit Card,Expense
+TXN0510,2026-06-29,College Canteen Lunch,Food,192.0,Cash,Expense
+TXN0511,2026-06-29,DMart Supermarket Groceries,Food,1746.0,UPI,Expense
+TXN0512,2026-06-30,Blinkit Grocery Order,Food,1221.0,UPI,Expense
+TXN0513,2026-06-30,Fresh Fruits & Vegetables,Food,341.0,Cash,Expense
+TXN0514,2026-06-30,Doctor Consultation Fee,Healthcare,409.19,UPI,Expense
+TXN0515,2026-06-30,Auto Rickshaw Ride,Travel,102.0,UPI,Expense
+TXN0516,2026-06-30,Auto Rickshaw Ride,Travel,182.26,UPI,Expense
+TXN0517,2026-07-01,Netflix Monthly Subscription,Entertainment,489.0,Debit Card,Expense
+TXN0518,2026-07-01,Petrol Pump Fuel Refill,Travel,1925.0,Cash,Expense
+TXN0519,2026-07-01,Monthly Salary / Stipend Credit,Others,95000.0,Net Banking,Income
+TXN0520,2026-07-02,Zomato Dinner Order,Food,847.0,UPI,Expense
+TXN0521,2026-07-02,Bank SMS / Annual Card Fee,Others,361.0,Credit Card,Expense
+TXN0522,2026-07-02,Myntra Apparel Purchase,Shopping,1915.0,Debit Card,Expense
+TXN0523,2026-07-02,City Bus Ticket,Travel,61.0,Cash,Expense
+TXN0524,2026-07-02,Sold Used Electronics / Books,Others,1775.0,UPI,Income
+TXN0525,2026-07-03,Society Maintenance Charges,Bills,1436.0,Net Banking,Expense
+TXN0526,2026-07-03,Doctor Consultation Fee,Healthcare,529.0,UPI,Expense
+TXN0527,2026-07-03,Home Essentials & Decor,Shopping,2337.0,UPI,Expense
+TXN0528,2026-07-03,Auto Rickshaw Ride,Travel,147.0,Cash,Expense
+TXN0529,2026-07-04,Project Hardware Components,Education,634.0,UPI,Expense
+TXN0530,2026-07-04,Vitamins & Supplements,Healthcare,354.0,Debit Card,Expense
+TXN0531,2026-07-04,Gym Monthly Membership,Others,1905.0,Debit Card,Expense
+TXN0532,2026-07-04,Uber Cab Ride,Travel,510.0,UPI,Expense
+TXN0533,2026-07-05,Monthly Hostel / PG Rent,Bills,9500.0,Net Banking,Expense
+TXN0534,2026-07-06,Udemy Online Course,Education,491.2,UPI,Expense
+TXN0535,2026-07-06,Mutual Fund Dividend Credit,Others,2159.34,Net Banking,Income
+TXN0536,2026-07-07,Swiggy Food Delivery,Food,883.0,UPI,Expense
+TXN0537,2026-07-07,IRCTC Train Ticket,Travel,1496.0,UPI,Expense
+TXN0538,2026-07-08,Mobile Phone Case & Charger,Shopping,1610.0,Cash,Expense
+TXN0539,2026-07-09,Swiggy Food Delivery,Food,235.0,UPI,Expense
+TXN0540,2026-07-09,Zudio Clothing Store,Shopping,1472.0,UPI,Expense
+TXN0541,2026-07-10,Mobile Phone Case & Charger,Shopping,411.0,UPI,Expense
+TXN0542,2026-07-11,Workshop / Hackathon Fee,Education,267.0,UPI,Expense
+TXN0543,2026-07-11,Bakery & Breakfast,Food,254.0,UPI,Expense
+TXN0544,2026-07-11,Doctor Consultation Fee,Healthcare,989.0,Cash,Expense
+TXN0545,2026-07-11,Hackathon / Competition Prize,Others,6701.0,UPI,Income
+TXN0546,2026-07-13,Coursera Certification Fee,Education,4087.0,UPI,Expense
+TXN0547,2026-07-13,Cafe Coffee Day,Food,405.89,UPI,Expense
+TXN0548,2026-07-13,Shopping Refund Credit,Others,4779.0,Credit Card,Income
+TXN0549,2026-07-14,Broadband Wi-Fi Bill,Bills,943.0,Net Banking,Expense
+TXN0550,2026-07-14,Fresh Fruits & Vegetables,Food,150.0,Cash,Expense
+TXN0551,2026-07-14,Apollo Pharmacy Medicines,Healthcare,774.0,Debit Card,Expense
+TXN0552,2026-07-14,Salon / Haircut Service,Others,470.0,Debit Card,Expense
+TXN0553,2026-07-14,Personal Care & Toiletries,Shopping,852.0,Credit Card,Expense
+TXN0554,2026-07-15,College Canteen Lunch,Food,199.74,Cash,Expense
+TXN0555,2026-07-15,Zomato Dinner Order,Food,755.0,UPI,Expense
+TXN0556,2026-07-15,Amazon Online Order,Shopping,947.0,UPI,Expense
+TXN0557,2026-07-15,Ola Auto / Mini Ride,Travel,100.0,UPI,Expense
+TXN0558,2026-07-16,Coursera Certification Fee,Education,1409.0,Debit Card,Expense
+TXN0559,2026-07-16,Laundry & Dry Cleaning,Others,323.45,Cash,Expense
+TXN0560,2026-07-16,IRCTC Train Ticket,Travel,1246.0,Credit Card,Expense
+TXN0561,2026-07-17,Jio / Airtel Mobile Recharge,Bills,728.02,UPI,Expense
+TXN0562,2026-07-17,Fresh Fruits & Vegetables,Food,160.08,UPI,Expense
+TXN0563,2026-07-17,Zudio Clothing Store,Shopping,1314.0,Credit Card,Expense
+TXN0564,2026-07-17,FASTag Toll Recharge,Travel,393.0,Debit Card,Expense
+TXN0565,2026-07-18,Udemy Online Course,Education,1021.0,Credit Card,Expense
+TXN0566,2026-07-18,Amazon Prime Subscription,Entertainment,1287.0,Debit Card,Expense
+TXN0567,2026-07-18,Swiggy Food Delivery,Food,262.0,UPI,Expense
+TXN0568,2026-07-18,Zudio Clothing Store,Shopping,1120.0,UPI,Expense
+TXN0569,2026-07-19,Stationery & Notebooks,Shopping,196.38,UPI,Expense
+TXN0570,2026-07-20,Badminton Court Booking,Entertainment,400.39,Credit Card,Expense
+TXN0571,2026-07-20,Gaming Store Purchase,Entertainment,1142.0,UPI,Expense
+TXN0572,2026-07-20,Chai & Snacks Stall,Food,59.0,Cash,Expense
+TXN0573,2026-07-20,Cafe Coffee Day,Food,431.0,Debit Card,Expense
+TXN0574,2026-07-20,Chai & Snacks Stall,Food,175.0,Cash,Expense
+TXN0575,2026-07-21,Badminton Court Booking,Entertainment,800.83,Cash,Expense
+TXN0576,2026-07-21,Swiggy Food Delivery,Food,842.32,Debit Card,Expense
+TXN0577,2026-07-21,Local Chemist Purchase,Healthcare,263.53,UPI,Expense
+TXN0578,2026-07-22,Society Maintenance Charges,Bills,1853.0,UPI,Expense
+TXN0579,2026-07-22,Reference Textbooks Purchase,Education,1381.0,Debit Card,Expense
+TXN0580,2026-07-22,College Canteen Lunch,Food,219.0,UPI,Expense
+TXN0581,2026-07-23,BookMyShow Movie Tickets,Entertainment,791.88,Credit Card,Expense
+TXN0582,2026-07-23,Cafe Coffee Day,Food,281.65,Credit Card,Expense
+TXN0583,2026-07-23,Stationery & Notebooks,Shopping,374.9,UPI,Expense
+TXN0584,2026-07-24,DMart Supermarket Groceries,Food,2054.0,UPI,Expense
+TXN0585,2026-07-24,City Bus Ticket,Travel,49.0,UPI,Expense
+TXN0586,2026-07-25,Data Science Bootcamp Fee,Education,53600.0,Net Banking,Expense
+TXN0587,2026-07-25,Petrol Pump Fuel Refill,Travel,1810.0,Debit Card,Expense
+TXN0588,2026-07-25,Uber Cab Ride,Travel,272.0,UPI,Expense
+TXN0589,2026-07-25,Family Gift / Festival Money,Others,9714.9,Net Banking,Income
+TXN0590,2026-07-26,IRCTC Train Ticket,Travel,1752.0,UPI,Expense
+TXN0591,2026-07-27,Local Restaurant Dinner,Food,600.0,Debit Card,Expense
+TXN0592,2026-07-27,Wedding Gift & Gold Coin Purchase,Others,41500.0,Debit Card,Expense
+TXN0593,2026-07-28,Bakery & Breakfast,Food,223.12,UPI,Expense
+TXN0594,2026-07-28,Footwear Store Purchase,Shopping,1271.0,Credit Card,Expense
+TXN0595,2026-07-28,Auto Rickshaw Ride,Travel,70.57,Cash,Expense
+TXN0596,2026-07-28,Credit Card Cashback Reward,Others,1642.0,Credit Card,Income
+TXN0597,2026-07-29,Cloud Lab & Coding Subscription,Education,1557.0,Credit Card,Expense
+TXN0598,2026-07-31,Zomato Dinner Order,Food,1129.85,Credit Card,Expense
+TXN0599,2026-07-31,Gym Monthly Membership,Others,1317.0,Debit Card,Expense
+TXN0600,2026-07-31,Stationery & Notebooks,Shopping,572.21,Debit Card,Expense
+TXN0601,2026-07-31,IRCTC Train Ticket,Travel,1003.24,Credit Card,Expense
+TXN0602,2026-07-31,Hackathon / Competition Prize,Others,7056.0,UPI,Income
+TXN0603,2026-08-02,Footwear Store Purchase,Shopping,2853.0,Credit Card,Expense
+TXN0604,2026-08-02,Monthly Salary / Stipend Credit,Others,98000.0,Net Banking,Income
+TXN0605,2026-08-03,College Canteen Lunch,Food,117.0,UPI,Expense
+TXN0606,2026-08-03,Metro Card Recharge,Travel,279.77,Debit Card,Expense
+TXN0607,2026-08-03,Auto Rickshaw Ride,Travel,97.0,UPI,Expense
+TXN0608,2026-08-04,Monthly Hostel / PG Rent,Bills,9500.0,UPI,Expense
+TXN0609,2026-08-04,Live Music Festival VIP Pass & Trip,Entertainment,27800.0,Credit Card,Expense
+TXN0610,2026-08-04,Stand-up Comedy Show Ticket,Entertainment,796.0,Debit Card,Expense
+TXN0611,2026-08-04,Zudio Clothing Store,Shopping,1146.0,Credit Card,Expense
+TXN0612,2026-08-04,IRCTC Train Ticket,Travel,1795.0,Credit Card,Expense
+TXN0613,2026-08-05,Cafe Coffee Day,Food,542.68,UPI,Expense
+TXN0614,2026-08-07,Petrol Pump Fuel Refill,Travel,783.0,Debit Card,Expense
+TXN0615,2026-08-07,Shopping Refund Credit,Others,1060.0,UPI,Income
+TXN0616,2026-08-08,BookMyShow Movie Tickets,Entertainment,676.0,Debit Card,Expense
+TXN0617,2026-08-08,Two-Wheeler Parking Fee,Travel,57.0,UPI,Expense
+TXN0618,2026-08-09,Broadband Wi-Fi Bill,Bills,943.0,UPI,Expense
+TXN0619,2026-08-09,Salon / Haircut Service,Others,492.68,UPI,Expense
+TXN0620,2026-08-09,Sold Used Electronics / Books,Others,2083.0,Cash,Income
+TXN0621,2026-08-10,Stand-up Comedy Show Ticket,Entertainment,1008.0,Debit Card,Expense
+TXN0622,2026-08-10,Blinkit Grocery Order,Food,350.0,Debit Card,Expense
+TXN0623,2026-08-10,Auto Rickshaw Ride,Travel,86.46,Cash,Expense
+TXN0624,2026-08-10,Petrol Pump Fuel Refill,Travel,351.0,Cash,Expense
+TXN0625,2026-08-10,Tutoring / Mentoring Fee Received,Others,7132.0,UPI,Income
+TXN0626,2026-08-10,Mutual Fund Dividend Credit,Others,1841.0,Net Banking,Income
+TXN0627,2026-08-11,Chai & Snacks Stall,Food,47.0,UPI,Expense
+TXN0628,2026-08-12,Jio / Airtel Mobile Recharge,Bills,263.0,UPI,Expense
+TXN0629,2026-08-12,College Canteen Lunch,Food,167.24,UPI,Expense
+TXN0630,2026-08-13,College Canteen Lunch,Food,117.0,Cash,Expense
+TXN0631,2026-08-13,Myntra Apparel Purchase,Shopping,1880.0,UPI,Expense
+TXN0632,2026-08-13,IRCTC Train Ticket,Travel,1662.55,Net Banking,Expense
+TXN0633,2026-08-14,Fresh Fruits & Vegetables,Food,525.0,UPI,Expense
+TXN0634,2026-08-14,FASTag Toll Recharge,Travel,1006.0,Credit Card,Expense
+TXN0635,2026-08-15,Dental Checkup & Cleaning,Healthcare,1574.0,Debit Card,Expense
+TXN0636,2026-08-15,Intercity Volvo Bus Ticket,Travel,1630.0,Net Banking,Expense
+TXN0637,2026-08-16,Badminton Court Booking,Entertainment,641.0,UPI,Expense
+TXN0638,2026-08-16,Stationery & Notebooks,Shopping,567.0,UPI,Expense
+TXN0639,2026-08-16,Auto Rickshaw Ride,Travel,175.0,Cash,Expense
+TXN0640,2026-08-17,Stationery & Notebooks,Shopping,554.0,UPI,Expense
+TXN0641,2026-08-17,Hackathon / Competition Prize,Others,16230.0,Net Banking,Income
+TXN0642,2026-08-19,Coursera Certification Fee,Education,3288.0,UPI,Expense
+TXN0643,2026-08-19,College Exam Registration Fee,Education,1858.86,UPI,Expense
+TXN0644,2026-08-19,College Canteen Lunch,Food,85.08,UPI,Expense
+TXN0645,2026-08-19,Blinkit Grocery Order,Food,1592.0,UPI,Expense
+TXN0646,2026-08-20,Swiggy Food Delivery,Food,231.69,Debit Card,Expense
+TXN0647,2026-08-20,City Bus Ticket,Travel,92.0,UPI,Expense
+TXN0648,2026-08-20,Metro Card Recharge,Travel,639.0,UPI,Expense
+TXN0649,2026-08-21,Project Hardware Components,Education,524.53,Cash,Expense
+TXN0650,2026-08-21,Chai & Snacks Stall,Food,125.58,UPI,Expense
+TXN0651,2026-08-21,Uber Cab Ride,Travel,459.55,Debit Card,Expense
+TXN0652,2026-08-21,Intercity Volvo Bus Ticket,Travel,725.0,UPI,Expense
+TXN0653,2026-08-21,Quarterly Bank Interest Credit,Others,3064.0,Net Banking,Income
+TXN0654,2026-08-22,Bowling / Arcade Outing,Entertainment,610.9,UPI,Expense
+TXN0655,2026-08-22,Local Restaurant Dinner,Food,799.42,Credit Card,Expense
+TXN0656,2026-08-23,Metro Card Recharge,Travel,583.0,UPI,Expense
+TXN0657,2026-08-24,Zudio Clothing Store,Shopping,1194.0,Debit Card,Expense
+TXN0658,2026-08-24,Two-Wheeler Parking Fee,Travel,29.0,Cash,Expense
+TXN0659,2026-08-25,Jio / Airtel Mobile Recharge,Bills,467.0,UPI,Expense
+TXN0660,2026-08-26,Workshop / Hackathon Fee,Education,680.0,UPI,Expense
+TXN0661,2026-08-27,Jio / Airtel Mobile Recharge,Bills,673.23,Debit Card,Expense
+TXN0662,2026-08-27,Family Gift / Festival Money,Others,3238.0,Cash,Income
+TXN0663,2026-08-28,Spotify Premium Renewal,Entertainment,136.0,Debit Card,Expense
+TXN0664,2026-08-28,Zomato Dinner Order,Food,736.0,Credit Card,Expense
+TXN0665,2026-08-28,Petrol Pump Fuel Refill,Travel,1326.0,Debit Card,Expense
+TXN0666,2026-08-29,Spotify Premium Renewal,Entertainment,125.0,Debit Card,Expense
+TXN0667,2026-08-29,Bank SMS / Annual Card Fee,Others,731.0,Credit Card,Expense
+TXN0668,2026-08-30,Chai & Snacks Stall,Food,56.0,UPI,Expense
+TXN0669,2026-08-30,Zomato Dinner Order,Food,724.0,Credit Card,Expense
+TXN0670,2026-08-30,Amazon Online Order,Shopping,1337.0,Credit Card,Expense
+TXN0671,2026-08-31,FASTag Toll Recharge,Travel,668.0,UPI,Expense
+TXN0672,2026-09-01,Jio / Airtel Mobile Recharge,Bills,582.0,UPI,Expense
+TXN0673,2026-09-01,Petrol Pump Fuel Refill,Travel,1212.11,UPI,Expense
+TXN0674,2026-09-01,Monthly Salary / Stipend Credit,Others,110000.0,Net Banking,Income
+TXN0675,2026-09-02,Hackathon / Competition Prize,Others,10143.21,UPI,Income
+TXN0676,2026-09-03,Monthly Hostel / PG Rent,Bills,9500.0,Net Banking,Expense
+TXN0677,2026-09-03,LPG Gas Cylinder Refill,Bills,895.0,Cash,Expense
+TXN0678,2026-09-03,Gaming Store Purchase,Entertainment,1118.0,UPI,Expense
+TXN0679,2026-09-03,Fresh Fruits & Vegetables,Food,360.0,Cash,Expense
+TXN0680,2026-09-04,Bank SMS / Annual Card Fee,Others,374.0,Debit Card,Expense
+TXN0681,2026-09-04,Metro Card Recharge,Travel,435.4,UPI,Expense
+TXN0682,2026-09-04,Two-Wheeler Parking Fee,Travel,76.0,UPI,Expense
+TXN0683,2026-09-04,Freelance Web / Data Project,Others,26388.0,Net Banking,Income
+TXN0684,2026-09-05,Swiggy Food Delivery,Food,531.0,UPI,Expense
+TXN0685,2026-09-05,DMart Supermarket Groceries,Food,1224.04,Credit Card,Expense
+TXN0686,2026-09-05,Swiggy Food Delivery,Food,440.0,UPI,Expense
+TXN0687,2026-09-05,Optical Store / Spectacles,Healthcare,2137.55,Credit Card,Expense
+TXN0688,2026-09-05,Goa Group Resort & Flight Booking,Travel,35300.0,Credit Card,Expense
+TXN0689,2026-09-06,Stationery & Notebooks,Shopping,642.0,Cash,Expense
+TXN0690,2026-09-06,Credit Card Cashback Reward,Others,1194.0,Credit Card,Income
+TXN0691,2026-09-07,Jio / Airtel Mobile Recharge,Bills,884.0,Credit Card,Expense
+TXN0692,2026-09-07,Coursera Certification Fee,Education,2402.0,UPI,Expense
+TXN0693,2026-09-07,Doctor Consultation Fee,Healthcare,432.0,Cash,Expense
+TXN0694,2026-09-08,Workshop / Hackathon Fee,Education,859.37,UPI,Expense
+TXN0695,2026-09-08,Laundry & Dry Cleaning,Others,322.0,UPI,Expense
+TXN0696,2026-09-08,Salon / Haircut Service,Others,453.0,Cash,Expense
+TXN0697,2026-09-08,Personal Care & Toiletries,Shopping,850.0,Debit Card,Expense
+TXN0698,2026-09-10,Gaming Store Purchase,Entertainment,1925.0,Credit Card,Expense
+TXN0699,2026-09-10,Personal Care & Toiletries,Shopping,558.0,Debit Card,Expense
+TXN0700,2026-09-11,Broadband Wi-Fi Bill,Bills,943.0,UPI,Expense
+TXN0701,2026-09-11,Netflix Monthly Subscription,Entertainment,504.0,Credit Card,Expense
+TXN0702,2026-09-11,Blinkit Grocery Order,Food,1321.66,UPI,Expense
+TXN0703,2026-09-11,Cafe Coffee Day,Food,534.62,Cash,Expense
+TXN0704,2026-09-12,BookMyShow Movie Tickets,Entertainment,413.0,Credit Card,Expense
+TXN0705,2026-09-12,Amazon Online Order,Shopping,985.0,Credit Card,Expense
+TXN0706,2026-09-12,Ola Auto / Mini Ride,Travel,564.31,UPI,Expense
+TXN0707,2026-09-13,College Exam Registration Fee,Education,1769.0,Net Banking,Expense
+TXN0708,2026-09-14,Amazon Prime Subscription,Entertainment,438.0,Debit Card,Expense
+TXN0709,2026-09-14,Metro Card Recharge,Travel,888.0,UPI,Expense
+TXN0710,2026-09-15,Local Restaurant Dinner,Food,1134.0,Credit Card,Expense
+TXN0711,2026-09-15,Bakery & Breakfast,Food,171.0,Debit Card,Expense
+TXN0712,2026-09-15,DMart Supermarket Groceries,Food,1055.0,Credit Card,Expense
+TXN0713,2026-09-16,Laundry & Dry Cleaning,Others,670.8,UPI,Expense
+TXN0714,2026-09-18,Amazon Online Order,Shopping,1615.0,UPI,Expense
+TXN0715,2026-09-18,Quarterly Bank Interest Credit,Others,2992.0,Net Banking,Income
+TXN0716,2026-09-19,College Exam Registration Fee,Education,2418.0,UPI,Expense
+TXN0717,2026-09-20,Gym Monthly Membership,Others,1911.9,Debit Card,Expense
+TXN0718,2026-09-20,Bank SMS / Annual Card Fee,Others,321.56,Net Banking,Expense
+TXN0719,2026-09-20,Auto Rickshaw Ride,Travel,69.08,UPI,Expense
+TXN0720,2026-09-21,Udemy Online Course,Education,608.0,Credit Card,Expense
+TXN0721,2026-09-21,Zomato Dinner Order,Food,1104.0,UPI,Expense
+TXN0722,2026-09-21,City Bus Ticket,Travel,76.0,UPI,Expense
+TXN0723,2026-09-21,FASTag Toll Recharge,Travel,918.36,UPI,Expense
+TXN0724,2026-09-21,Two-Wheeler Parking Fee,Travel,54.0,UPI,Expense
+TXN0725,2026-09-21,Tutoring / Mentoring Fee Received,Others,7880.71,UPI,Income
+TXN0726,2026-09-22,Society Maintenance Charges,Bills,2439.0,Net Banking,Expense
+TXN0727,2026-09-22,Cafe Coffee Day,Food,496.56,UPI,Expense
+TXN0728,2026-09-22,Chai & Snacks Stall,Food,80.41,UPI,Expense
+TXN0729,2026-09-22,College Canteen Lunch,Food,193.0,Cash,Expense
+TXN0730,2026-09-23,Cloud Lab & Coding Subscription,Education,864.42,Credit Card,Expense
+TXN0731,2026-09-23,Spotify Premium Renewal,Entertainment,172.0,UPI,Expense
+TXN0732,2026-09-23,Dental Checkup & Cleaning,Healthcare,2089.0,Credit Card,Expense
+TXN0733,2026-09-24,Gaming Store Purchase,Entertainment,304.92,UPI,Expense
+TXN0734,2026-09-24,Cafe Coffee Day,Food,329.75,UPI,Expense
+TXN0735,2026-09-24,Gym Monthly Membership,Others,2724.39,Debit Card,Expense
+TXN0736,2026-09-24,Two-Wheeler Parking Fee,Travel,31.0,UPI,Expense
+TXN0737,2026-09-24,Freelance Web / Data Project,Others,9219.0,Net Banking,Income
+TXN0738,2026-09-25,Society Maintenance Charges,Bills,2471.75,UPI,Expense
+TXN0739,2026-09-25,Gym Monthly Membership,Others,1763.0,Debit Card,Expense
+TXN0740,2026-09-25,Stationery & Notebooks,Shopping,364.0,UPI,Expense
+TXN0741,2026-09-25,Quarterly Bank Interest Credit,Others,2444.0,Net Banking,Income
+TXN0742,2026-09-26,Water Utility Bill,Bills,359.32,Net Banking,Expense
+TXN0743,2026-09-26,Bank SMS / Annual Card Fee,Others,629.92,Credit Card,Expense
+TXN0744,2026-09-26,Zudio Clothing Store,Shopping,2097.0,Debit Card,Expense
+TXN0745,2026-09-26,FASTag Toll Recharge,Travel,771.0,UPI,Expense
+TXN0746,2026-09-27,Photocopy & Lab Printouts,Education,170.0,Cash,Expense
+TXN0747,2026-09-27,Bakery & Breakfast,Food,325.0,Cash,Expense
+TXN0748,2026-09-27,Local Restaurant Dinner,Food,729.11,UPI,Expense
+TXN0749,2026-09-28,Cafe Coffee Day,Food,178.0,Debit Card,Expense
+TXN0750,2026-09-28,Fresh Fruits & Vegetables,Food,240.28,UPI,Expense
+TXN0751,2026-09-28,Bakery & Breakfast,Food,242.0,Cash,Expense
+TXN0752,2026-09-28,Chai & Snacks Stall,Food,113.0,Cash,Expense
+TXN0753,2026-09-28,Fresh Fruits & Vegetables,Food,518.0,UPI,Expense
+TXN0754,2026-09-30,Local Restaurant Dinner,Food,1208.0,UPI,Expense
+TXN0755,2026-09-30,Blinkit Grocery Order,Food,889.0,UPI,Expense
+TXN0756,2026-09-30,Two-Wheeler Parking Fee,Travel,33.0,Cash,Expense
+TXN0757,2026-09-30,Family Gift / Festival Money,Others,8886.0,UPI,Income
+TXN0758,2026-09-30,Hackathon / Competition Prize,Others,7991.0,UPI,Income
+TXN0759,2026-09-30,Family Gift / Festival Money,Others,4395.0,UPI,Income
+TXN0760,2026-10-01,Water Utility Bill,Bills,411.53,UPI,Expense
+TXN0761,2026-10-01,College Exam Registration Fee,Education,1664.0,Net Banking,Expense
+TXN0762,2026-10-01,Cafe Coffee Day,Food,527.0,Credit Card,Expense
+TXN0763,2026-10-02,Project Hardware Components,Education,873.16,Cash,Expense
+TXN0764,2026-10-02,Myntra Apparel Purchase,Shopping,2095.0,Credit Card,Expense
+TXN0765,2026-10-02,Monthly Salary / Stipend Credit,Others,110000.0,Net Banking,Income
+TXN0766,2026-10-03,Intercity Volvo Bus Ticket,Travel,1472.95,Credit Card,Expense
+TXN0767,2026-10-04,Chai & Snacks Stall,Food,86.0,UPI,Expense
+TXN0768,2026-10-04,Fresh Fruits & Vegetables,Food,419.0,UPI,Expense
+TXN0769,2026-10-04,Bakery & Breakfast,Food,361.82,UPI,Expense
+TXN0770,2026-10-04,Bakery & Breakfast,Food,149.0,UPI,Expense
+TXN0771,2026-10-04,City Bus Ticket,Travel,43.0,UPI,Expense
+TXN0772,2026-10-05,Workshop / Hackathon Fee,Education,499.75,UPI,Expense
+TXN0773,2026-10-05,Spotify Premium Renewal,Entertainment,176.0,UPI,Expense
+TXN0774,2026-10-05,Bowling / Arcade Outing,Entertainment,499.43,Credit Card,Expense
+TXN0775,2026-10-05,Netflix Monthly Subscription,Entertainment,549.8,Credit Card,Expense
+TXN0776,2026-10-06,Monthly Hostel / PG Rent,Bills,9500.0,UPI,Expense
+TXN0777,2026-10-06,Amazon Prime Subscription,Entertainment,1070.59,Credit Card,Expense
+TXN0778,2026-10-06,Cafe Coffee Day,Food,583.88,UPI,Expense
+TXN0779,2026-10-06,Fresh Fruits & Vegetables,Food,486.54,Cash,Expense
+TXN0780,2026-10-06,Swiggy Food Delivery,Food,687.75,UPI,Expense
+TXN0781,2026-10-07,DMart Supermarket Groceries,Food,1765.0,Credit Card,Expense
+TXN0782,2026-10-08,Doctor Consultation Fee,Healthcare,727.0,Debit Card,Expense
+TXN0783,2026-10-09,Bakery & Breakfast,Food,314.0,Cash,Expense
+TXN0784,2026-10-09,Family Gift / Festival Money,Others,6610.0,UPI,Income
+TXN0785,2026-10-10,Udemy Online Course,Education,829.88,Debit Card,Expense
+TXN0786,2026-10-10,DMart Supermarket Groceries,Food,1239.0,Debit Card,Expense
+TXN0787,2026-10-10,Fresh Fruits & Vegetables,Food,183.0,UPI,Expense
+TXN0788,2026-10-11,Broadband Wi-Fi Bill,Bills,943.0,UPI,Expense
+TXN0789,2026-10-11,College Exam Registration Fee,Education,1300.0,Net Banking,Expense
+TXN0790,2026-10-11,Bowling / Arcade Outing,Entertainment,558.0,Debit Card,Expense
+TXN0791,2026-10-11,Cafe Coffee Day,Food,305.0,Cash,Expense
+TXN0792,2026-10-11,IRCTC Train Ticket,Travel,2352.0,Debit Card,Expense
+TXN0793,2026-10-12,Optical Store / Spectacles,Healthcare,2999.0,Credit Card,Expense
+TXN0794,2026-10-12,Courier & Parcel Charges,Others,140.0,UPI,Expense
+TXN0795,2026-10-13,Ola Auto / Mini Ride,Travel,412.0,UPI,Expense
+TXN0796,2026-10-13,Auto Rickshaw Ride,Travel,46.0,Cash,Expense
+TXN0797,2026-10-14,Myntra Apparel Purchase,Shopping,1155.0,Credit Card,Expense
+TXN0798,2026-10-16,Bank SMS / Annual Card Fee,Others,546.0,Debit Card,Expense
+TXN0799,2026-10-17,Local Restaurant Dinner,Food,798.73,Credit Card,Expense
+TXN0800,2026-10-17,Doctor Consultation Fee,Healthcare,807.0,Debit Card,Expense
+TXN0801,2026-10-18,YouTube Premium Plan,Entertainment,252.37,UPI,Expense
+TXN0802,2026-10-18,Local Restaurant Dinner,Food,1815.0,UPI,Expense
+TXN0803,2026-10-18,Charity / Temple Donation,Others,806.0,Cash,Expense
+TXN0804,2026-10-18,FASTag Toll Recharge,Travel,505.0,UPI,Expense
+TXN0805,2026-10-19,Blinkit Grocery Order,Food,369.0,Credit Card,Expense
+TXN0806,2026-10-19,Petrol Pump Fuel Refill,Travel,1977.47,UPI,Expense
+TXN0807,2026-10-19,Auto Rickshaw Ride,Travel,173.98,UPI,Expense
+TXN0808,2026-10-20,Uber Cab Ride,Travel,365.78,UPI,Expense
+TXN0809,2026-10-21,Water Utility Bill,Bills,516.0,Net Banking,Expense
+TXN0810,2026-10-21,YouTube Premium Plan,Entertainment,215.92,UPI,Expense
+TXN0811,2026-10-21,Footwear Store Purchase,Shopping,2505.0,Debit Card,Expense
+TXN0812,2026-10-21,Reimbursement - Travel Claim,Others,1798.0,UPI,Income
+TXN0813,2026-10-22,Workshop / Hackathon Fee,Education,923.0,UPI,Expense
+TXN0814,2026-10-22,Amazon Prime Subscription,Entertainment,854.0,UPI,Expense
+TXN0815,2026-10-22,DMart Supermarket Groceries,Food,1602.0,Credit Card,Expense
+TXN0816,2026-10-22,Fresh Fruits & Vegetables,Food,316.31,UPI,Expense
+TXN0817,2026-10-22,Cafe Coffee Day,Food,597.0,UPI,Expense
+TXN0818,2026-10-22,Stationery & Notebooks,Shopping,393.78,UPI,Expense
+TXN0819,2026-10-23,Optical Store / Spectacles,Healthcare,3711.0,Credit Card,Expense
+TXN0820,2026-10-23,Gym Monthly Membership,Others,1072.0,UPI,Expense
+TXN0821,2026-10-24,Udemy Online Course,Education,964.0,Debit Card,Expense
+TXN0822,2026-10-24,City Bus Ticket,Travel,82.0,Cash,Expense
+TXN0823,2026-10-25,Two-Wheeler Parking Fee,Travel,45.46,UPI,Expense
+TXN0824,2026-10-26,College Exam Registration Fee,Education,1949.0,Net Banking,Expense
+TXN0825,2026-10-26,Dental Checkup & Cleaning,Healthcare,511.22,Credit Card,Expense
+TXN0826,2026-10-26,Flagship Smartphone Purchase,Shopping,59600.0,Credit Card,Expense
+TXN0827,2026-10-26,Stationery & Notebooks,Shopping,391.03,UPI,Expense
+TXN0828,2026-10-26,Hackathon / Competition Prize,Others,8439.0,Net Banking,Income
+TXN0829,2026-10-27,Bowling / Arcade Outing,Entertainment,1606.48,UPI,Expense
+TXN0830,2026-10-27,Fresh Fruits & Vegetables,Food,376.0,Cash,Expense
+TXN0831,2026-10-27,Intercity Volvo Bus Ticket,Travel,772.69,UPI,Expense
+TXN0832,2026-10-28,Electricity Bill Payment,Bills,2379.0,UPI,Expense
+TXN0833,2026-10-28,College Canteen Lunch,Food,100.0,UPI,Expense
+TXN0834,2026-10-29,Two-Wheeler Parking Fee,Travel,97.0,Cash,Expense
+TXN0835,2026-10-30,Project Hardware Components,Education,426.0,Credit Card,Expense
+TXN0836,2026-10-30,Amazon Prime Subscription,Entertainment,641.69,UPI,Expense
+TXN0837,2026-10-30,Stand-up Comedy Show Ticket,Entertainment,1419.52,Debit Card,Expense
+TXN0838,2026-10-30,Gaming Store Purchase,Entertainment,643.0,Credit Card,Expense
+TXN0839,2026-10-30,Fresh Fruits & Vegetables,Food,257.0,UPI,Expense
+TXN0840,2026-10-30,DMart Supermarket Groceries,Food,1564.69,Cash,Expense
+TXN0841,2026-10-31,Workshop / Hackathon Fee,Education,1444.0,Debit Card,Expense
+TXN0842,2026-10-31,Cafe Coffee Day,Food,593.0,UPI,Expense
+TXN0843,2026-10-31,Zudio Clothing Store,Shopping,1936.42,Credit Card,Expense
+TXN0844,2026-11-01,Swiggy Food Delivery,Food,708.66,Credit Card,Expense
+TXN0845,2026-11-02,Metro Card Recharge,Travel,324.0,UPI,Expense
+TXN0846,2026-11-03,Photocopy & Lab Printouts,Education,128.96,Cash,Expense
+TXN0847,2026-11-03,Cafe Coffee Day,Food,346.15,UPI,Expense
+TXN0848,2026-11-03,Chai & Snacks Stall,Food,169.74,UPI,Expense
+TXN0849,2026-11-03,Uber Cab Ride,Travel,748.35,Credit Card,Expense
+TXN0850,2026-11-03,Two-Wheeler Parking Fee,Travel,39.0,Cash,Expense
+TXN0851,2026-11-04,Monthly Hostel / PG Rent,Bills,9500.0,UPI,Expense
+TXN0852,2026-11-04,Zomato Dinner Order,Food,645.0,UPI,Expense
+TXN0853,2026-11-05,Blinkit Grocery Order,Food,806.0,Debit Card,Expense
+TXN0854,2026-11-05,Monthly Salary / Stipend Credit,Others,98000.0,Net Banking,Income
+TXN0855,2026-11-06,Workshop / Hackathon Fee,Education,918.0,Net Banking,Expense
+TXN0856,2026-11-06,Bowling / Arcade Outing,Entertainment,522.0,Credit Card,Expense
+TXN0857,2026-11-06,Fresh Fruits & Vegetables,Food,250.0,UPI,Expense
+TXN0858,2026-11-06,DMart Supermarket Groceries,Food,1650.0,Debit Card,Expense
+TXN0859,2026-11-06,Fresh Fruits & Vegetables,Food,148.0,Cash,Expense
+TXN0860,2026-11-06,Courier & Parcel Charges,Others,201.0,Cash,Expense
+TXN0861,2026-11-07,Spotify Premium Renewal,Entertainment,158.0,Debit Card,Expense
+TXN0862,2026-11-07,College Canteen Lunch,Food,144.12,UPI,Expense
+TXN0863,2026-11-07,Cafe Coffee Day,Food,509.19,UPI,Expense
+TXN0864,2026-11-08,Local Restaurant Dinner,Food,1263.0,UPI,Expense
+TXN0865,2026-11-08,Cafe Coffee Day,Food,619.0,UPI,Expense
+TXN0866,2026-11-08,Flipkart Electronics Accessories,Shopping,2198.0,Credit Card,Expense
+TXN0867,2026-11-09,Water Utility Bill,Bills,348.0,UPI,Expense
+TXN0868,2026-11-09,Optical Store / Spectacles,Healthcare,2395.0,Debit Card,Expense
+TXN0869,2026-11-10,Water Utility Bill,Bills,588.0,Net Banking,Expense
+TXN0870,2026-11-10,Project Hardware Components,Education,631.0,UPI,Expense
+TXN0871,2026-11-10,Personal Care & Toiletries,Shopping,1221.0,UPI,Expense
+TXN0872,2026-11-10,International Flight Booking,Travel,76100.0,Credit Card,Expense
+TXN0873,2026-11-10,Metro Card Recharge,Travel,666.86,UPI,Expense
+TXN0874,2026-11-11,Amazon Online Order,Shopping,372.0,UPI,Expense
+TXN0875,2026-11-12,Broadband Wi-Fi Bill,Bills,943.0,Net Banking,Expense
+TXN0876,2026-11-12,Petrol Pump Fuel Refill,Travel,2090.0,Debit Card,Expense
+TXN0877,2026-11-12,FASTag Toll Recharge,Travel,309.0,UPI,Expense
+TXN0878,2026-11-13,BookMyShow Movie Tickets,Entertainment,458.0,UPI,Expense
+TXN0879,2026-11-13,Dental Checkup & Cleaning,Healthcare,1407.43,Debit Card,Expense
+TXN0880,2026-11-13,Sold Used Electronics / Books,Others,6224.0,UPI,Income
+TXN0881,2026-11-14,Udemy Online Course,Education,992.57,Credit Card,Expense
+TXN0882,2026-11-14,Swiggy Food Delivery,Food,933.0,Credit Card,Expense
+TXN0883,2026-11-14,DMart Supermarket Groceries,Food,1647.0,Cash,Expense
+TXN0884,2026-11-15,Ola Auto / Mini Ride,Travel,239.0,UPI,Expense
+TXN0885,2026-11-16,Electricity Bill Payment,Bills,2378.0,Debit Card,Expense
+TXN0886,2026-11-16,Water Utility Bill,Bills,275.0,Net Banking,Expense
+TXN0887,2026-11-16,Cloud Lab & Coding Subscription,Education,1324.0,Debit Card,Expense
+TXN0888,2026-11-16,Personal Care & Toiletries,Shopping,621.0,UPI,Expense
+TXN0889,2026-11-16,Myntra Apparel Purchase,Shopping,2226.11,Debit Card,Expense
+TXN0890,2026-11-17,YouTube Premium Plan,Entertainment,183.0,Credit Card,Expense
+TXN0891,2026-11-17,Fresh Fruits & Vegetables,Food,361.0,Cash,Expense
+TXN0892,2026-11-17,Dental Checkup & Cleaning,Healthcare,1915.0,Credit Card,Expense
+TXN0893,2026-11-17,Local Chemist Purchase,Healthcare,281.49,Cash,Expense
+TXN0894,2026-11-17,Stationery & Notebooks,Shopping,240.0,UPI,Expense
+TXN0895,2026-11-18,Spotify Premium Renewal,Entertainment,178.0,Credit Card,Expense
+TXN0896,2026-11-18,College Canteen Lunch,Food,184.0,Cash,Expense
+TXN0897,2026-11-18,Bakery & Breakfast,Food,144.0,UPI,Expense
+TXN0898,2026-11-18,Charity / Temple Donation,Others,1009.0,Cash,Expense
+TXN0899,2026-11-18,Two-Wheeler Parking Fee,Travel,74.0,Cash,Expense
+TXN0900,2026-11-18,Intercity Volvo Bus Ticket,Travel,1923.0,Credit Card,Expense
+TXN0901,2026-11-18,Metro Card Recharge,Travel,257.0,UPI,Expense
+TXN0902,2026-11-19,Spotify Premium Renewal,Entertainment,146.0,UPI,Expense
+TXN0903,2026-11-19,City Bus Ticket,Travel,118.0,Cash,Expense
+TXN0904,2026-11-19,Family Gift / Festival Money,Others,9994.26,UPI,Income
+TXN0905,2026-11-20,Bakery & Breakfast,Food,312.0,Cash,Expense
+TXN0906,2026-11-20,Cafe Coffee Day,Food,528.0,UPI,Expense
+TXN0907,2026-11-20,Chai & Snacks Stall,Food,157.0,Cash,Expense
+TXN0908,2026-11-20,Vitamins & Supplements,Healthcare,506.05,UPI,Expense
+TXN0909,2026-11-20,Metro Card Recharge,Travel,214.0,Credit Card,Expense
+TXN0910,2026-11-21,Society Maintenance Charges,Bills,2274.36,Net Banking,Expense
+TXN0911,2026-11-21,Bowling / Arcade Outing,Entertainment,758.0,Credit Card,Expense
+TXN0912,2026-11-21,Swiggy Food Delivery,Food,927.0,UPI,Expense
+TXN0913,2026-11-21,Vitamins & Supplements,Healthcare,402.0,Credit Card,Expense
+TXN0914,2026-11-21,Myntra Apparel Purchase,Shopping,956.0,Credit Card,Expense
+TXN0915,2026-11-22,Project Hardware Components,Education,2208.0,UPI,Expense
+TXN0916,2026-11-22,Diagnostic Lab Blood Test,Healthcare,1258.99,UPI,Expense
+TXN0917,2026-11-22,Birthday Gift for Friend,Others,796.0,UPI,Expense
+TXN0918,2026-11-22,Amazon Online Order,Shopping,3424.0,UPI,Expense
+TXN0919,2026-11-23,Society Maintenance Charges,Bills,1981.0,Net Banking,Expense
+TXN0920,2026-11-23,Stand-up Comedy Show Ticket,Entertainment,618.0,Credit Card,Expense
+TXN0921,2026-11-23,Amazon Online Order,Shopping,2514.0,Credit Card,Expense
+TXN0922,2026-11-24,Reference Textbooks Purchase,Education,626.0,Debit Card,Expense
+TXN0923,2026-11-24,College Canteen Lunch,Food,134.0,UPI,Expense
+TXN0924,2026-11-24,Chai & Snacks Stall,Food,54.0,UPI,Expense
+TXN0925,2026-11-25,Jio / Airtel Mobile Recharge,Bills,685.0,UPI,Expense
+TXN0926,2026-11-25,Zomato Dinner Order,Food,529.0,Credit Card,Expense
+TXN0927,2026-11-25,Myntra Apparel Purchase,Shopping,1884.63,UPI,Expense
+TXN0928,2026-11-26,Dental Checkup & Cleaning,Healthcare,1061.56,UPI,Expense
+TXN0929,2026-11-27,Society Maintenance Charges,Bills,1693.0,Debit Card,Expense
+TXN0930,2026-11-28,Electricity Bill Payment,Bills,1909.97,Net Banking,Expense
+TXN0931,2026-11-28,DMart Supermarket Groceries,Food,853.21,UPI,Expense
+TXN0932,2026-11-28,Zudio Clothing Store,Shopping,2401.0,UPI,Expense
+TXN0933,2026-11-28,Myntra Apparel Purchase,Shopping,666.0,Credit Card,Expense
+TXN0934,2026-11-29,Coursera Certification Fee,Education,1577.0,Debit Card,Expense
+TXN0935,2026-11-29,Fresh Fruits & Vegetables,Food,302.0,UPI,Expense
+TXN0936,2026-11-29,Personal Care & Toiletries,Shopping,1198.0,UPI,Expense
+TXN0937,2026-11-29,Mobile Phone Case & Charger,Shopping,482.0,Cash,Expense
+TXN0938,2026-11-29,Hackathon / Competition Prize,Others,8470.71,Net Banking,Income
+TXN0939,2026-11-30,Amazon Online Order,Shopping,3759.0,Net Banking,Expense
+TXN0940,2026-11-30,Auto Rickshaw Ride,Travel,160.07,Cash,Expense
+TXN0941,2026-12-01,Zomato Dinner Order,Food,1131.35,Credit Card,Expense
+TXN0942,2026-12-01,Uber Cab Ride,Travel,176.0,UPI,Expense
+TXN0943,2026-12-02,Badminton Court Booking,Entertainment,302.47,UPI,Expense
+TXN0944,2026-12-02,Blinkit Grocery Order,Food,687.79,UPI,Expense
+TXN0945,2026-12-02,Bank SMS / Annual Card Fee,Others,329.3,Credit Card,Expense
+TXN0946,2026-12-03,Badminton Court Booking,Entertainment,489.0,UPI,Expense
+TXN0947,2026-12-03,Optical Store / Spectacles,Healthcare,2783.0,Credit Card,Expense
+TXN0948,2026-12-04,Cloud Lab & Coding Subscription,Education,596.0,Credit Card,Expense
+TXN0949,2026-12-04,Zomato Dinner Order,Food,575.0,UPI,Expense
+TXN0950,2026-12-04,Zomato Dinner Order,Food,1113.93,UPI,Expense
+TXN0951,2026-12-04,Laundry & Dry Cleaning,Others,410.0,UPI,Expense
+TXN0952,2026-12-04,Zudio Clothing Store,Shopping,2084.71,Debit Card,Expense
+TXN0953,2026-12-04,FASTag Toll Recharge,Travel,485.0,UPI,Expense
+TXN0954,2026-12-05,Monthly Hostel / PG Rent,Bills,9500.0,UPI,Expense
+TXN0955,2026-12-05,Society Maintenance Charges,Bills,1214.24,UPI,Expense
+TXN0956,2026-12-05,Cafe Coffee Day,Food,373.34,UPI,Expense
+TXN0957,2026-12-05,Swiggy Food Delivery,Food,372.93,Credit Card,Expense
+TXN0958,2026-12-05,Diagnostic Lab Blood Test,Healthcare,2450.0,UPI,Expense
+TXN0959,2026-12-05,Monthly Salary / Stipend Credit,Others,110000.0,Net Banking,Income
+TXN0960,2026-12-06,Fresh Fruits & Vegetables,Food,265.15,Cash,Expense
+TXN0961,2026-12-06,Uber Cab Ride,Travel,470.0,Credit Card,Expense
+TXN0962,2026-12-06,Intercity Volvo Bus Ticket,Travel,702.24,Credit Card,Expense
+TXN0963,2026-12-07,Udemy Online Course,Education,707.58,UPI,Expense
+TXN0964,2026-12-07,DMart Supermarket Groceries,Food,1166.3,UPI,Expense
+TXN0965,2026-12-08,Chai & Snacks Stall,Food,123.0,UPI,Expense
+TXN0966,2026-12-08,Courier & Parcel Charges,Others,376.0,Cash,Expense
+TXN0967,2026-12-08,Miscellaneous Household Item,Others,912.0,Cash,Expense
+TXN0968,2026-12-09,DMart Supermarket Groceries,Food,2053.56,UPI,Expense
+TXN0969,2026-12-09,Stationery & Notebooks,Shopping,136.9,Cash,Expense
+TXN0970,2026-12-10,College Exam Registration Fee,Education,1595.0,Debit Card,Expense
+TXN0971,2026-12-10,Dental Checkup & Cleaning,Healthcare,1796.0,Credit Card,Expense
+TXN0972,2026-12-10,Apollo Pharmacy Medicines,Healthcare,982.61,UPI,Expense
+TXN0973,2026-12-10,Myntra Apparel Purchase,Shopping,3375.95,UPI,Expense
+TXN0974,2026-12-11,Netflix Monthly Subscription,Entertainment,334.0,Debit Card,Expense
+TXN0975,2026-12-11,Flipkart Electronics Accessories,Shopping,2409.3,UPI,Expense
+TXN0976,2026-12-12,Reference Textbooks Purchase,Education,1585.0,UPI,Expense
+TXN0977,2026-12-12,Cloud Lab & Coding Subscription,Education,1207.0,Debit Card,Expense
+TXN0978,2026-12-12,Amazon Prime Subscription,Entertainment,1024.0,Credit Card,Expense
+TXN0979,2026-12-12,Bakery & Breakfast,Food,270.0,Cash,Expense
+TXN0980,2026-12-12,Two-Wheeler Parking Fee,Travel,51.0,UPI,Expense
+TXN0981,2026-12-13,Local Restaurant Dinner,Food,887.0,Debit Card,Expense
+TXN0982,2026-12-13,Diagnostic Lab Blood Test,Healthcare,1874.0,Net Banking,Expense
+TXN0983,2026-12-14,Broadband Wi-Fi Bill,Bills,943.0,Credit Card,Expense
+TXN0984,2026-12-14,DTH / Cable TV Recharge,Bills,371.0,Credit Card,Expense
+TXN0985,2026-12-14,Cafe Coffee Day,Food,529.0,UPI,Expense
+TXN0986,2026-12-14,Zomato Dinner Order,Food,917.0,Debit Card,Expense
+TXN0987,2026-12-14,Two-Wheeler Parking Fee,Travel,48.0,UPI,Expense
+TXN0988,2026-12-15,LPG Gas Cylinder Refill,Bills,1049.57,Cash,Expense
+TXN0989,2026-12-15,Library Membership Renewal,Education,1090.0,Cash,Expense
+TXN0990,2026-12-15,Bakery & Breakfast,Food,271.0,UPI,Expense
+TXN0991,2026-12-15,Optical Store / Spectacles,Healthcare,2489.0,UPI,Expense
+TXN0992,2026-12-15,FASTag Toll Recharge,Travel,708.0,UPI,Expense
+TXN0993,2026-12-16,Blinkit Grocery Order,Food,540.19,Credit Card,Expense
+TXN0994,2026-12-16,Fresh Fruits & Vegetables,Food,451.0,Cash,Expense
+TXN0995,2026-12-16,Auto Rickshaw Ride,Travel,92.0,Cash,Expense
+TXN0996,2026-12-17,College Canteen Lunch,Food,137.0,UPI,Expense
+TXN0997,2026-12-18,Local Chemist Purchase,Healthcare,111.0,UPI,Expense
+TXN0998,2026-12-18,Mobile Phone Case & Charger,Shopping,776.0,UPI,Expense
+TXN0999,2026-12-19,Metro Card Recharge,Travel,292.07,UPI,Expense
+TXN1000,2026-12-20,Swiggy Food Delivery,Food,220.0,UPI,Expense
